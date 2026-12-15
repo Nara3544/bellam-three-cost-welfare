@@ -16,6 +16,8 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **General distributions:** [78.7% lower bound with a frozen certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The sharp unrestricted value remains unknown.
 
+- **[No finite seller can attain the unrestricted worst case](continuous/FINITE-STRICT.md).** Every finite-$k$ guarantee is strictly above the unrestricted one; this does not compare adjacent finite-$k$ values. A worst buyer is [constructible by a convergent threshold tree](continuous/TREE.md). In the one-high-type construction the high buyer [loses some gains below the seller's highest cost](continuous/SUFFIX.md), and [posts the reserve on a nontrivial terminal interval](continuous/TERMINAL.md).
+
 ## Independent review
 
 [Start with the reviewer guide](REVIEW.md) for the exact claim, expected outputs, and mathematical audit checklist.
