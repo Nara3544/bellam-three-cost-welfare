@@ -1,6 +1,10 @@
 # The unrestricted true-welfare guarantee: proof map and replay
 
-**Research status.** Computer-assisted proof independently replayed and analytically cross-checked. Not peer-reviewed or formally verified. The claim here is the exact variational characterization below; a separate numerical enclosure, if supplied, needs its own proof.
+**Research status.** Computer-assisted proof independently replayed and analytically cross-checked. Not peer-reviewed or formally verified. The claim here is the exact variational characterization below, with its numerical enclosure and uniqueness independently certified in a separate proof.
+
+**Sharp guarantee: approximately 80.1503735134186% of first-best expected welfare.** The rigorous [50-decimal bracket and uniqueness proof](FAMILY.md) enclose the attained Bellam-family minimum. Combined with the unrestricted reduction and [classification](CLASSIFICATION.md), this gives a single adverse-tie minimizing pair up to common positive scaling. The infimum is the same under other profit tie rules, though not attained under welfare-maximizing ties.
+
+Run `python3 -IB verify_family.py` and `python3 -IB verify_family_independent.py` separately, with no inputs. These implement integer and independently written 100-digit outward Decimal checks. The latter's SHA-256 is `c625ff4fdb8d09d15fc4445301231e12844f1d70080991f3ba8931d0d7500005`. Both certify the same strict interval of width $10^{-50}$ and uniqueness. See [FAMILY.md](FAMILY.md) for the exact bounds and parameters.
 
 Let seller cost $C$ and buyer value $V$ be independent nonnegative random variables of finite mean with $\mathbf E\max(C,V)>0$. The designer selects a deterministic reserve $R\ge0$. The buyer either opts out or bids $p\ge R$ to maximize $(V-p)F(p)$, where $F$ is the seller CDF. A seller accepts at equality. Use the least-acceptance optimal action, including opt-out when best profit is zero. Welfare is $V$ on trade and $C$ otherwise. Write $\Gamma$ for the infimum over all such pairs of the supremal reserve welfare divided by $\mathbf E\max(C,V)$.
 
@@ -17,13 +21,13 @@ for the flat-loss family of [Bellam v2, §5, Steps 1–6](https://arxiv.org/html
 3. **Bound the range.** [Level bound](S54.md) uses the analytic comparison of the [one-parameter proof](../oneparam-790/PROOF.md) to give $1<S=H-A<54$. This uses Bellam's upper bound $\gamma\le0.8016$; it does not assume a lower guarantee of $0.790$.
 4. **Compare true bids.** [Bridge](BRIDGE.md), §§1–4, and [level projection](LEVEL.md), §§1 and 4. Replace the seller by a posting seller preserving the high buyer's best profit at each surplus level. Compare realized gains, including the high buyer's actual jump over each gap. All gaps beginning at a contact have a strictly favorable integrated comparison. If there is no gap containing level 1, the original seller must already coincide with the projection.
 5. **Exclude the gap containing activation.** [Bridge](BRIDGE.md), §§5–6, uses both the actual low bids available at activation and the price at the far end of this gap. The projected seller uses less mean; [projected dual bounds](PROJECTED.md) quantify the resulting slack for $20\le S\le54$. Below 20 the analytic estimate in §4 suffices. The [startup inequality](STARTUP.md) gives the strict reverse of the necessary inequality (12) on all nine closed bands, including the common endpoints.
-6. **Conclude.** Step 5 leaves full posting; step 2 identifies a minimizing member of the family. Conversely every such family member is an admissible independent pair. This proves equality with an attained minimum. Neither optimality of rounded parameters nor uniqueness of all possible minimizing pairs is implied.
+6. **Conclude.** Step 5 leaves full posting; step 2 identifies a minimizing member of the family. Conversely every such family member is an admissible independent pair. This proves equality with an attained minimum. Uniqueness and the value bracket use the separate family optimization proof, rather than any assertion of optimality of rounded parameters.
 
 No discretized search is treated as an existence proof. In the bridge the signed comparison measure has a possibly negative pad **only** at a reserve with known exact target equality. It is not used as a randomized mechanism. The certificate margins below are for intermediate inequalities, not percentage improvements in welfare.
 
 ## Consequences for all worst pairs and ties
 
-[Every adverse-tie minimizing pair](CLASSIFICATION.md) is a scaled minimizing member of the same family; its seller law uniquely determines its minimizing buyer. [Measurable tie rules share the same infimum](TIES.md), but the infimum is not attained when ties always favor the outcome with greatest welfare. This does not prove uniqueness of the minimizing parameters.
+[Every adverse-tie minimizing pair](CLASSIFICATION.md) is a scaled minimizing member of the same family; its seller law uniquely determines its minimizing buyer. [Measurable tie rules share the same infimum](TIES.md), but the infimum is not attained when ties always favor the outcome with greatest welfare. The [family proof](FAMILY.md) separately proves uniqueness of the minimizing parameters.
 
 ## Reproduce the three finite checks
 

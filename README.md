@@ -8,7 +8,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 ## Sharp unrestricted value
 
-**[The unrestricted ratio equals the attained minimum of Bellam’s two-parameter family](continuous/global/README.md).** This computer-assisted result uses independent replays. It identifies the exact variational problem, not a certified numerical minimizer or uniqueness of the minimizing parameters. A [separate classification](continuous/global/CLASSIFICATION.md) describes every adverse-tie extremizing pair.
+**[The unrestricted ratio equals the attained minimum of Bellam’s two-parameter family](continuous/global/README.md).** The sharp guarantee is approximately **80.1503735134186%**, with a [rigorous 50-decimal bracket and unique minimizing parameters](continuous/global/FAMILY.md). The computer-assisted proofs have independent replays. A [separate classification](continuous/global/CLASSIFICATION.md) describes every adverse-tie extremizing pair.
 
 ## Additional results
 
@@ -18,7 +18,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the exact unrestricted values for k ≥ 5 remain undetermined.
 
-- **General distributions:** [79.0% lower bound with two independent certificate replays](continuous/oneparam-790/README.md), the [earlier 78.7% certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The exact variational characterization is above; its numerical minimum is not certified here.
+- **General distributions:** [79.0% lower bound with two independent certificate replays](continuous/oneparam-790/README.md), the [earlier 78.7% certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The exact variational characterization and certified numerical enclosure are above.
 
 - **[No finite seller can attain the unrestricted worst case](continuous/FINITE-STRICT.md).** Every finite-$k$ guarantee is strictly above the unrestricted one. [Each increase in the allowed number of seller costs also strictly lowers the sharp guarantee](continuous/ADJACENT.md). A worst buyer is [constructible by a convergent threshold tree](continuous/TREE.md). In the one-high-type construction the high buyer [loses some gains below the seller's highest cost](continuous/SUFFIX.md), and [posts the reserve on a nontrivial terminal interval](continuous/TERMINAL.md).
 
