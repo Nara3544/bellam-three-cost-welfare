@@ -1,0 +1,105 @@
+Reproduction record: Lean 4.24.0, Linux x86_64
+================================================
+Fresh project directory, no preexisting project .olean, .ilean, or generated objects.
+Dependencies were reused from a verified v4.24.0 shallow mathlib checkout.
+All nine dependency revisions matched the supplied lake-manifest.json. The official
+mathlib dependency archive cache (938 files) was already populated and was reused.
+The five project modules below were all rebuilt from source. No project artifact
+was imported from an earlier build. The last audit is a separate Lean invocation.
+Command: bash verify.sh
+Exit code: 0
+Output below omits dependency cloning and cache-utility build progress only.
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
+Decompressing 938 file(s)
+Unpacked in 179 ms
+Completed successfully!
+✔ [954/959] Built BernBase (24s)
+ℹ [955/959] Built BellamCore (27s)
+info: BellamCore.lean:353:0: 'Bellam3.n_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:354:0: 'Bellam3.boundary_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:355:0: 'Bellam3.ten_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:356:0: 'Bellam3.nine_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:543:0: 'Bellam3.interior_of_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:899:0: 'Bellam3.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:900:0: 'Bellam3.prop11_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamCore.lean:987:0: 'Bellam3.prop11_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [956/959] Built BernIdentity (26s)
+info: BernIdentity.lean:19:0: 'Bellam3.eq0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BernIdentity.lean:25:0: 'Bellam3.eq17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BernIdentity.lean:44:0: 'Bellam3.active_of_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [957/959] Built BernBoxes (100s)
+info: BernBoxes.lean:104:0: 'Bellam3.all_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [958/959] Built BellamThree (4.7s)
+info: BellamThree.lean:25:0: 'Bellam3.gcert_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamThree.lean:26:0: 'Bellam3.prop11_premises' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BellamThree.lean:102:0: 'Bellam3.sharp_analytic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (959 jobs).
+Bellam3.prop11_premises :
+  (∀ (A B c : ℝ), Bellam3.Seller A B c → Bellam3.N A B c Bellam3.Lstar 1 ≤ 1) ∧
+    Bellam3.Nine Bellam3.Lstar ∧ Bellam3.Ten Bellam3.Lstar
+structure Bellam3.Seller (A B c : ℝ) : Prop
+number of parameters: 3
+fields:
+  Bellam3.Seller.a : 0 < A
+  Bellam3.Seller.ab : A < B
+  Bellam3.Seller.b : B < 1
+  Bellam3.Seller.c0 : 0 < c
+  Bellam3.Seller.c1 : c < 1
+constructor:
+  Bellam3.Seller.mk {A B c : ℝ} (a : 0 < A) (ab : A < B) (b : B < 1) (c0 : 0 < c) (c1 : c < 1) : Bellam3.Seller A B c
+def Bellam3.mean : ℝ → ℝ → ℝ → ℝ :=
+fun A B c => (B - A) * c + 1 - B
+def Bellam3.g : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun A B c u => u - (u - c) * B / A
+def Bellam3.g₂ : ℝ → ℝ → ℝ :=
+fun B v => v - (v - 1) / B
+def Bellam3.g₁ : ℝ → ℝ → ℝ :=
+fun A v => v - (v - 1) / A
+def Bellam3.h : ℝ → ℝ → ℝ :=
+fun B c => (1 - c * B) / (1 - B)
+def Bellam3.loss : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun A B c v =>
+  ((B - A) * (v - c) + (1 - B) * (v - 1)) /
+    (v + (B - A) * (v - c) * (1 + Bellam3.mean A B c / (A * Bellam3.g A B c v)) +
+      (1 - B) * (v - 1) * (1 + Bellam3.mean A B c / (A * c)))
+def Bellam3.Family : Set ℝ :=
+{z | ∃ A B c v, Bellam3.Seller A B c ∧ Bellam3.h B c = v ∧ 0 < Bellam3.g A B c v ∧ z = Bellam3.loss A B c v}
+def Bellam3.Lstar : ℝ :=
+sSup Bellam3.Family
+def Bellam3.T : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun A m L x => if 0 < x then max 0 (1 - L - L * m / (A * x)) else 0
+def Bellam3.psi : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun A B c L u =>
+  1 - L -
+    (L * Bellam3.mean A B c - (B - A) * (u - c) * Bellam3.T A (Bellam3.mean A B c) L (Bellam3.g A B c u)) /
+      (B * u - (B - A) * c)
+def Bellam3.N : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun A B c L y =>
+  if y ≤ c then Bellam3.T A (Bellam3.mean A B c) L y
+  else max (Bellam3.T A (Bellam3.mean A B c) L c) (sSup (Bellam3.psi A B c L '' Set.Ioc c y))
+def Bellam3.Nine : ℝ → Prop :=
+fun L =>
+  ∀ (A B c v : ℝ),
+    Bellam3.Seller A B c →
+      1 < v →
+        v ≤ Bellam3.h B c →
+          (B - A) * (v - c) * Bellam3.N A B c L (Bellam3.g A B c v) +
+              (1 - B) * (v - 1) * Bellam3.N A B c L (Bellam3.g₂ B v) ≤
+            L * v
+def Bellam3.Ten : ℝ → Prop :=
+fun L =>
+  ∀ (A B c v : ℝ),
+    Bellam3.Seller A B c →
+      Bellam3.h B c < v → ((B - A) * (v - c) + (1 - B) * (v - 1)) * Bellam3.N A B c L (Bellam3.g₁ A v) ≤ L * v
+def Bellam3.rho3 : ℝ :=
+sInf ((fun z => 1 - z) '' Bellam3.Family)
+Bellam3.sharp_analytic_test :
+  0 < 1 - Bellam3.rho3 ∧
+    1 - Bellam3.rho3 < 1 ∧
+      (∀ (A B c : ℝ), Bellam3.Seller A B c → Bellam3.N A B c (1 - Bellam3.rho3) 1 ≤ 1) ∧
+        Bellam3.Nine (1 - Bellam3.rho3) ∧
+          Bellam3.Ten (1 - Bellam3.rho3) ∧ ∀ (L : ℝ), Bellam3.Nine L → 1 - Bellam3.rho3 ≤ L
+'Bellam3.sharp_analytic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bellam3.prop11_premises' depends on axioms: [propext, Classical.choice, Quot.sound]

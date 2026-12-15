@@ -2,6 +2,14 @@
 
 The repository is designed to be reviewed without any conversation history. Start with the precise theorem below, then inspect the proof and reproduce both checkers.
 
+## Choose what to review
+
+- [Four-cost counterexample and reproduction](four-cost/REVIEW.md)
+- [Three-cost Lean proof and reproducible build](lean/README.md)
+- [All finite k: finite support theorem](finite-support/THEOREM.md) and [sharpness proof](finite-support/SHARPNESS.md)
+
+The rest of this guide reviews the original three-cost computer-assisted proof.
+
 ## Claim under review
 
 Take independent, nonnegative seller cost and buyer value distributions with finite means and positive expected first-best welfare. Restrict the seller to three distinct costs, each with positive probability. The designer sets a deterministic minimum permissible offer; the buyer makes a profit-maximizing offer or declines to trade. The seller accepts offers at or above her cost. Welfare is the value of the final owner, including the seller's value if no trade occurs.
@@ -31,3 +39,4 @@ Use Python 3.10+ with assertions enabled (do not use `-O` or set `PYTHONOPTIMIZE
 5. Re-derive the upper bound, particularly why perturbing the highest buyer value gives a limit uniform in the reserve. Separate a proof defect from a request for a stronger result.
 
 Report findings with the commit SHA, file/section, and an exact counterexample or reproducible failure if possible. A passing run certifies the coded statements, not that the economics model has been formalized end to end in Lean. No external peer review is claimed.
+
