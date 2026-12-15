@@ -22,6 +22,8 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **[Exact order of the finite-support error](continuous/RATE-UPPER.md).** The gap between the $k$-cost sharp guarantee and the unrestricted guarantee is of order $1/k$: this upper proof matches the [lower bound](continuous/RATE.md). The limiting constant and leading coefficient are not identified.
 
+- **[Conditional rigidity of the worst distribution](continuous/POSTING.md).** If the high buyer posts the reserve everywhere in a global one-high worst case, its seller necessarily has Bellam’s two-parameter shape. Unrestricted optimality of that family remains open.
+
 ## Independent review
 
 [Start with the reviewer guide](REVIEW.md) for the exact claim, expected outputs, and mathematical audit checklist.
