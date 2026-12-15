@@ -4,7 +4,7 @@ The repository is designed to be reviewed without any conversation history. Star
 
 ## Choose what to review
 
-- [Four-cost counterexample and reproduction](four-cost/REVIEW.md)
+- [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Three-cost Lean proof and reproducible build](lean/README.md)
 - [All finite k: finite support theorem](finite-support/THEOREM.md) and [sharpness proof](finite-support/SHARPNESS.md)
 

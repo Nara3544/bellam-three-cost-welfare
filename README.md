@@ -8,7 +8,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 ## Additional results
 
-- **Four costs:** [strict separation from Bellam's proposed four-value family](four-cost/REVIEW.md), including independently replayable exact rational and polynomial checks. This refutes the stated benchmark for four costs; the true four-cost guarantee is not determined.
+- **Four costs:** [strict separation from Bellam's proposed four-value family](four-cost/REVIEW.md), including independently replayable exact rational and polynomial checks. This refutes the stated benchmark. The [exact corrected four-cost guarantee](four-cost/SHARP.md) is approximately 0.83791557714657033313; the proof covers arbitrary independent buyers.
 - **Any finite number of costs:** [finite-support reduction](finite-support/THEOREM.md) and [sharpness](finite-support/SHARPNESS.md). For a fixed seller on k costs, at most 2^(k−1) buyer values suffice, and some sellers require that many in the adverse-welfare tie convention.
 - **Three costs, Lean:** [pinned source and replay](lean/README.md). Lean verifies all analytic premises of Proposition 11 and the sharpness of the analytic test. The economic reduction in Proposition 11 is not formalized here.
 
