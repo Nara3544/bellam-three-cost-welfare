@@ -1,0 +1,33 @@
+# Independent review guide
+
+The repository is designed to be reviewed without any conversation history. Start with the precise theorem below, then inspect the proof and reproduce both checkers.
+
+## Claim under review
+
+Take independent, nonnegative seller cost and buyer value distributions with finite means and positive expected first-best welfare. Restrict the seller to three distinct costs, each with positive probability. The designer sets a deterministic minimum permissible offer; the buyer makes a profit-maximizing offer or declines to trade. The seller accepts offers at or above her cost. Welfare is the value of the final owner, including the seller's value if no trade occurs.
+
+For each pair of distributions take the **supremum over deterministic reserves** of expected welfare divided by expected first-best welfare. Then take the **infimum over distribution pairs**. The result is exactly the three-point benchmark defined in [PROOF.md, section 1](PROOF.md#1-the-constant-as-an-infimum). The decimal 0.8496333061 is illustrative, not the exact input to any check. The upper bound in [AUDIT.md](AUDIT.md) includes an approximation argument for arbitrary buyer tie-breaking. Neither attainment for arbitrary ties nor the case of four or more costs is claimed.
+
+## Reproduce from a clean checkout
+
+```sh
+git rev-parse HEAD
+python3 --version
+python3 -B verify.py
+python3 -B verify_independent.py
+```
+
+Use Python 3.10+ with assertions enabled (do not use `-O` or set `PYTHONOPTIMIZE`). No packages, downloaded inputs, credentials, or network calls are used by the checkers.
+
+- Primary checker: 40 inactive boxes and 49 active boxes, including nine boxes that reduce to the diagonal by a derivative sign. The final line is `All boxes certified.`
+- Independent checker: five certificate groups with 52, 37, 53, 7, and 7 terminal boxes. Each has exact total volume 1. The formulas are derived in [SECOND_DERIVATION.md](SECOND_DERIVATION.md).
+
+## What to audit, not just run
+
+1. Match the normalization, welfare definition, and quantifier order against [Bellam, arXiv:2612.03036v2, Appendix B](https://arxiv.org/html/2612.03036v2#A2). The mathematical arguments and both executables are in this repository; the paper identifies the prior result and its terminology.
+2. Check the lower bound from the distribution of reserves to a deterministic reserve, including the atom at the top cost and tie cases. Verify that all branches of the positive part and every endpoint of the inner supremum are covered.
+3. Re-derive the certificate polynomials from the inequalities, check the sign of every canceled denominator on the actual domain, and check that the diagonal is handled by the exact benchmark instead of by numerical optimization.
+4. Independently check the proof rules for the nonnegative coefficients and the recursive cube subdivisions. Any unsupported branch or failed assertion is a defect, not a numerical tolerance.
+5. Re-derive the upper bound, particularly why perturbing the highest buyer value gives a limit uniform in the reserve. Separate a proof defect from a request for a stronger result.
+
+Report findings with the commit SHA, file/section, and an exact counterexample or reproducible failure if possible. A passing run certifies the coded statements, not that the economics model has been formalized end to end in Lean. No external peer review is claimed.
