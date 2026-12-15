@@ -4,7 +4,7 @@
 $$
                   \liminf_{k\to\infty} k(\gamma_k-\Gamma)>0.
 $$
-In particular there is a constant $c>0$ independent of $k$ with $\gamma_k-\Gamma\ge c/k$ for all $k\ge1$, using strict separation for the finitely many small $k$. This is a one-sided estimate, not a matching upper rate or a value of $\Gamma$. The proof uses adverse buyer ties (least acceptance, opt-out if zero profit is optimal); the same infimum values hold under other measurable profit-maximizing buyer tie rules by downward buyer perturbation.
+In particular there is a constant $c>0$ independent of $k$ with $\gamma_k-\Gamma\ge c/k$ for all $k\ge1$, using strict separation for the finitely many small $k$. This note proves the lower bound. The [matching upper bound](RATE-UPPER.md) establishes order $1/k$ without determining $\Gamma$. The proof uses adverse buyer ties (least acceptance, opt-out if zero profit is optimal); the same infimum values hold under other measurable profit-maximizing buyer tie rules by downward buyer perturbation.
 
 We use the [finite support test](../finite-support/THEOREM.md), [attainment and semicontinuity](ATTAINMENT.md), and §§1–2 of the [adjacent strictness proof](ADJACENT.md). Those sections use only finite-seller attainment and the canonical finite witness; they do not rely on this rate estimate.
 

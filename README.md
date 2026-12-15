@@ -20,7 +20,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **[Equal revenue on a terminal interval](continuous/LOCAL-TAIL.md).** In a globally worst one-high-type instance, the high buyer's profit is constant in the bid on some interval ending at the largest seller cost. This determines the shape of that upper tail, not the full worst seller or the numerical guarantee.
 
-- **[A lower bound on the finite-support error](continuous/RATE.md).** The gap between the $k$-cost sharp guarantee and the unrestricted guarantee is at least $c/k$ for some $c>0$. No matching upper rate or numerical value of $c$ is claimed.
+- **[Exact order of the finite-support error](continuous/RATE-UPPER.md).** The gap between the $k$-cost sharp guarantee and the unrestricted guarantee is of order $1/k$: this upper proof matches the [lower bound](continuous/RATE.md). The limiting constant and leading coefficient are not identified.
 
 ## Independent review
 
