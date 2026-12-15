@@ -14,7 +14,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the exact unrestricted values for k ≥ 5 remain undetermined.
 
-- **General distributions:** [78.7% lower bound with a frozen certificate](continuous/REVIEW.md), and a separate counterexample for the relaxed-welfare question. The sharp unrestricted value remains unknown.
+- **General distributions:** [78.7% lower bound with a frozen certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The sharp unrestricted value remains unknown.
 
 ## Independent review
 
