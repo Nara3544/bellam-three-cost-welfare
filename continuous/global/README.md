@@ -21,6 +21,10 @@ for the flat-loss family of [Bellam v2, §5, Steps 1–6](https://arxiv.org/html
 
 No discretized search is treated as an existence proof. In the bridge the signed comparison measure has a possibly negative pad **only** at a reserve with known exact target equality. It is not used as a randomized mechanism. The certificate margins below are for intermediate inequalities, not percentage improvements in welfare.
 
+## Consequences for all worst pairs and ties
+
+[Every adverse-tie minimizing pair](CLASSIFICATION.md) is a scaled minimizing member of the same family; its seller law uniquely determines its minimizing buyer. [Measurable tie rules share the same infimum](TIES.md), but the infimum is not attained when ties always favor the outcome with greatest welfare. This does not prove uniqueness of the minimizing parameters.
+
 ## Reproduce the three finite checks
 
 Run from the directory containing this file. Use Python 3.10+ (standard library, no optimization flags) and a C++17 compiler supporting signed 128-bit integers. No network, solver or external data is needed.

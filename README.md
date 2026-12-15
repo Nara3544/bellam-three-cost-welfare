@@ -8,7 +8,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 ## Sharp unrestricted value
 
-**[The unrestricted ratio equals the attained minimum of Bellam’s two-parameter family](continuous/global/README.md).** This computer-assisted result uses independent replays. It identifies the exact variational problem, not a certified numerical minimizer or a characterization of every extremizer.
+**[The unrestricted ratio equals the attained minimum of Bellam’s two-parameter family](continuous/global/README.md).** This computer-assisted result uses independent replays. It identifies the exact variational problem, not a certified numerical minimizer or uniqueness of the minimizing parameters. A [separate classification](continuous/global/CLASSIFICATION.md) describes every adverse-tie extremizing pair.
 
 ## Additional results
 
