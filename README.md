@@ -18,6 +18,8 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **[No finite seller can attain the unrestricted worst case](continuous/FINITE-STRICT.md).** Every finite-$k$ guarantee is strictly above the unrestricted one. [Each increase in the allowed number of seller costs also strictly lowers the sharp guarantee](continuous/ADJACENT.md). A worst buyer is [constructible by a convergent threshold tree](continuous/TREE.md). In the one-high-type construction the high buyer [loses some gains below the seller's highest cost](continuous/SUFFIX.md), and [posts the reserve on a nontrivial terminal interval](continuous/TERMINAL.md).
 
+- **[Equal revenue on a terminal interval](continuous/LOCAL-TAIL.md).** In a globally worst one-high-type instance, the high buyer's profit is constant in the bid on some interval ending at the largest seller cost. This determines the shape of that upper tail, not the full worst seller or the numerical guarantee.
+
 ## Independent review
 
 [Start with the reviewer guide](REVIEW.md) for the exact claim, expected outputs, and mathematical audit checklist.
