@@ -6,6 +6,10 @@ For independent, nonnegative buyer and seller values, with the seller supported 
 
 The proof derives the paper’s remaining inequalities and verifies their polynomial certificates over the full real parameter domain using integer arithmetic. The sharp upper bound comes from the original family, with a perturbation argument for arbitrary buyer tie-breaking. The result does not assume any rounded value for the optimum.
 
+## Sharp unrestricted value
+
+**[The unrestricted ratio equals the attained minimum of Bellam’s two-parameter family](continuous/global/README.md).** This computer-assisted result uses independent replays. It identifies the exact variational problem, not a certified numerical minimizer or a characterization of every extremizer.
+
 ## Additional results
 
 - **Four costs:** [strict separation from Bellam's proposed four-value family](four-cost/REVIEW.md), including independently replayable exact rational and polynomial checks. This refutes the stated benchmark. The [exact corrected four-cost guarantee](four-cost/SHARP.md) is approximately 0.83791557714657033313; the proof covers arbitrary independent buyers.
@@ -14,7 +18,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the exact unrestricted values for k ≥ 5 remain undetermined.
 
-- **General distributions:** [79.0% lower bound with two independent certificate replays](continuous/oneparam-790/README.md), the [earlier 78.7% certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The sharp unrestricted value remains unknown.
+- **General distributions:** [79.0% lower bound with two independent certificate replays](continuous/oneparam-790/README.md), the [earlier 78.7% certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The exact variational characterization is above; its numerical minimum is not certified here.
 
 - **[No finite seller can attain the unrestricted worst case](continuous/FINITE-STRICT.md).** Every finite-$k$ guarantee is strictly above the unrestricted one. [Each increase in the allowed number of seller costs also strictly lowers the sharp guarantee](continuous/ADJACENT.md). A worst buyer is [constructible by a convergent threshold tree](continuous/TREE.md). In the one-high-type construction the high buyer [loses some gains below the seller's highest cost](continuous/SUFFIX.md), and [posts the reserve on a nontrivial terminal interval](continuous/TERMINAL.md).
 
@@ -41,5 +45,5 @@ Both commands must exit successfully. They use different transformations of the 
 
 ## Status
 
-Research note, not peer-reviewed. Written with AI assistance and cross-checked by independent AI implementations. This release is a computer-assisted proof; it is **not** an end-to-end Lean formalization. The sharp welfare guarantee for arbitrary seller distributions remains outside this release.
+Research note, not peer-reviewed. Written with AI assistance and cross-checked by independent AI implementations. This release is a computer-assisted proof; it is **not** an end-to-end Lean formalization. See the unrestricted theorem above for the exact variational characterization.
 
