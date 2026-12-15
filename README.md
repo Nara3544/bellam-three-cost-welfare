@@ -6,6 +6,10 @@ For independent, nonnegative buyer and seller values, with the seller supported 
 
 The proof derives the paper’s remaining inequalities and verifies their polynomial certificates over the full real parameter domain using integer arithmetic. The sharp upper bound comes from the original family, with a perturbation argument for arbitrary buyer tie-breaking. The result does not assume any rounded value for the optimum.
 
+## Independent review
+
+[Start with the reviewer guide](REVIEW.md) for the exact claim, expected outputs, and mathematical audit checklist.
+
 ## Reproduce
 
 Using Python 3.10+; standard library only:
