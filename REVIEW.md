@@ -4,6 +4,8 @@ The repository is designed to be reviewed without any conversation history. Star
 
 ## Choose what to review
 
+- [General distributions: 78.7% lower bound and replay](continuous/REVIEW.md)
+
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Hand proof for all finite k ≥ 4](ALL-K.md): confirm the exact equalizer recurrence, the same-seller mass shift, compact boundary contraction and the split improving the family itself. No computation is required.
 - [Three-cost Lean proof and reproducible build](lean/README.md)
