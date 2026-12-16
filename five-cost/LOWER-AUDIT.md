@@ -1,6 +1,6 @@
 # Independent coverage audit: five-cost lower bound 24/29
 
-**PASS conditional on the published finite-seller canonical test and the four-cost lower guarantee.** Reviewed /agent_notes/bellam_k5_lower_24_29_v1.md (14,253 bytes; SHA-256 29a3e48fe015b190087a4c9c4a69ef821f4092adb495c414d92ad609f67923e1). The Python block is 4,983 bytes; SHA-256 88ab5bace3dbdf69db8b236a5124ae2712530891749c8cfb5fe9549f3c901fdd. It ran using NumPy 2.3.5 and exactly reported 24, 62, 237, 2162 certified leaves. No exact-optimum result is certified.
+**PASS conditional on the published finite-seller canonical test and the four-cost lower guarantee.** Reviewed the source manuscript for [LOWER.md](LOWER.md) (14,253 bytes; SHA-256 29a3e48fe015b190087a4c9c4a69ef821f4092adb495c414d92ad609f67923e1). The Python block is 4,983 bytes; SHA-256 88ab5bace3dbdf69db8b236a5124ae2712530891749c8cfb5fe9549f3c901fdd. It ran using NumPy 2.3.5 and exactly reported 24, 62, 237, 2162 certified leaves. No exact-optimum result is certified.
 
 ## Target, prefix cap and increment
 
