@@ -22,6 +22,10 @@ This is an asymptotic theorem, not an exact formula or an explicit remainder bou
 
 [Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective. Exact small-support results come from separate proofs, not from the eventual theorem.
 
+## One-dimensional reduction inside the staircase family
+
+With the hazard vector fixed at any finite support size, the [true equal-profit staircase welfare ratio has a unique minimizing switch](TRUE-RADIAL.md), with an explicit lower bound on the loss from moving away from it. This is a family theorem, not an unrestricted sharp guarantee.
+
 ## Sharp buyer support
 
 [Sharp buyer-support theorem](SHARP-BUYER-SUPPORT.md) with [independent audit](BUYER-AUDIT.md): the joint worst-case infimum requires at least `1 + 2^(k-2)` buyer values for `k = 2, 3, 4, 5, 6` and for all sufficiently large `k`. This is not a uniform bound for each fixed non-extremal seller, and is not proved for all remaining intermediate integers. In the adverse convention the full extremizing pair at five and at six costs is unique up to common positive scale, by the equality classification and the respective audited family minimizers.
