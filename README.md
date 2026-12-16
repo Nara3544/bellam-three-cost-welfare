@@ -52,3 +52,7 @@ Both commands must exit successfully. They use different transformations of the 
 
 Research note, not peer-reviewed. Written with AI assistance and cross-checked by independent AI implementations. This release is a computer-assisted proof; it is **not** an end-to-end Lean formalization. See the unrestricted theorem above for the exact variational characterization.
 
+
+## Sharp buyer support
+
+[Sharp buyer-support theorem](continuous/rate/SHARP-BUYER-SUPPORT.md) with [independent audit](continuous/rate/BUYER-AUDIT.md): the joint worst-case infimum requires at least `1 + 2^(k-2)` buyer values for `k = 2, 3, 4, 5, 6` and for all sufficiently large `k`. This is not a uniform bound for each fixed non-extremal seller, and is not proved for all remaining intermediate integers. In the adverse convention the full extremizing pair at five and at six costs is unique up to common positive scale, by the equality classification and the respective audited family minimizers.

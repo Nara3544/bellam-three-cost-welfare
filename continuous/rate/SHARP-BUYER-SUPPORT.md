@@ -1,0 +1,14 @@
+# Sharp buyer support, conditional on the staircase hypotheses
+
+In the setting of [the conditional uniqueness lemma](UNIQUE-BUYER.md), assume that for a fixed $k\ge3$ **every** attaining seller at $\gamma_k$ satisfies the two properties of that lemma. No uniqueness of the seller is needed. Let $\gamma_{k,r}^{\tau}$ denote the infimum of the best-reserve true-welfare ratio over at most $k$ seller costs and at most $r$ buyer values, with a well-defined profit-maximizing tie rule $\tau$. Then for every such $\tau$ and every positive integer $r$,
+$$
+ \boxed{\displaystyle
+ \gamma_{k,r}^{\tau}=\gamma_k\quad\Longleftrightarrow\quad r\ge 1+2^{k-2}.}
+$$
+In particular, below the threshold the infimum is **strictly** greater, not just unattained. This statement concerns support needed for the worst-case infimum over all sellers; it does not assert a bound on support needed at nonextremal fixed sellers.
+
+**Proof.** Let $d_k=1+2^{k-2}$. The existence argument of [ADJACENT §1](../ADJACENT.md) gives an attaining adverse pair for the unrestricted buyer, and the conditional uniqueness lemma shows the buyer has exactly $d_k$ values. For every tie rule, lowering each buyer value by $\epsilon>0$ and flooring at zero as in the [finite witness theorem](../../finite-support/THEOREM.md), inequality (A), gives raw loss at every reserve at least the old adverse loss minus $\epsilon$. First best cannot increase and stays positive for sufficiently small $\epsilon$. Thus with no more than $d_k$ values the ratio infimum under $\tau$ is at most $\gamma_k$. It is at least $\gamma_k$ by adverse domination.
+
+Suppose $r<d_k$ and the restricted infimum under $\tau$ were also $\gamma_k$. For the same sequence of instances, the adverse ratios lie between $\gamma_k$ and the ratios under $\tau$, so the adverse restricted infimum would equal $\gamma_k$. Apply exactly the compactness argument in ADJACENT §1, now with **both** finite support caps. Namely normalize the sum of means to one, extract weak marginal limits and a limiting benchmark $D_0\in[1/2,1]$. Each support cap is weakly closed by using disjoint neighborhoods of distinct limit atoms or support points. At each fixed reserve the limiting adverse loss is at least $(1-\gamma_k)D_0$ by the cited semicontinuity and tail argument, and the limiting benchmark lies in $[(1-\gamma_k)D_0,D_0]$, hence is positive. The resulting independent limit pair attains $\gamma_k$ with at most $r$ buyer values. Its seller must satisfy the assumed hypotheses, so its buyer has exactly $d_k$ values, a contradiction. $\square$
+
+No tie rule other than the adverse one is asserted to attain the infimum at the support threshold. For the adverse rule the attaining buyer is unique **for each fixed attaining seller**. With other tie rules the infimum can be approached by the same number of buyer values.

@@ -30,3 +30,7 @@ python3 -B verify.py
 python3 -B verify_independent.py
 ```
 Do not disable assertions. These are exact interval or rational certificates and independent research audits; external peer review is not claimed.
+
+## Sharp buyer support
+
+[Sharp buyer-support theorem](../continuous/rate/SHARP-BUYER-SUPPORT.md) with [independent audit](../continuous/rate/BUYER-AUDIT.md): the joint worst-case infimum requires at least `1 + 2^(k-2)` buyer values for `k = 2, 3, 4, 5, 6` and for all sufficiently large `k`. This is not a uniform bound for each fixed non-extremal seller, and is not proved for all remaining intermediate integers. In the adverse convention the full extremizing pair at five and at six costs is unique up to common positive scale, by the equality classification and the respective audited family minimizers.
