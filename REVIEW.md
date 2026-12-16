@@ -8,6 +8,7 @@ The repository is designed to be reviewed without any conversation history. Star
 - **[Finite-support leading coefficient](continuous/rate/README.md).** The lower argument covers arbitrary finite extremizers, not just equal-revenue meshes. Audit the debit for arbitrary holes and the activation crossing; then run both numerical replays.
 - [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
+- [Five-cost strict upper bound and two exact replays](five-cost/README.md). No matching lower bound is claimed.
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Hand proof for all finite k ≥ 4](ALL-K.md): confirm the exact equalizer recurrence, the same-seller mass shift, compact boundary contraction and the split improving the family itself. No computation is required.
 - [Three-cost Lean proof and reproducible build](lean/README.md)
