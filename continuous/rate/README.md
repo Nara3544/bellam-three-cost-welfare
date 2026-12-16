@@ -26,6 +26,8 @@ This is an asymptotic theorem, not an exact formula or an explicit remainder bou
 
 With the hazard vector fixed at any finite support size, the [true equal-profit staircase welfare ratio has a unique minimizing switch](TRUE-RADIAL.md), with an explicit lower bound on the loss from moving away from it. This is a family theorem, not an unrestricted sharp guarantee.
 
+[Attainment and strict support improvement](FAMILY-INTERIOR.md) hold for this staircase family at every finite size. The proof combines strict activation of all interior optima with [last-hazard refinement](LAST-SPLIT.md). It does not claim that the unrestricted optimum lies in the family.
+
 ## Sharp buyer support
 
 [Sharp buyer-support theorem](SHARP-BUYER-SUPPORT.md) with [independent audit](BUYER-AUDIT.md): the joint worst-case infimum requires at least `1 + 2^(k-2)` buyer values for `k = 2, 3, 4, 5, 6` and for all sufficiently large `k`. This is not a uniform bound for each fixed non-extremal seller, and is not proved for all remaining intermediate integers. In the adverse convention the full extremizing pair at five and at six costs is unique up to common positive scale, by the equality classification and the respective audited family minimizers.
