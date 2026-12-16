@@ -1,5 +1,5 @@
 # Six costs: exact reduction of the unrestricted guarantee
-In the adverse-tie true-welfare model, the unrestricted six-cost guarantee equals the infimum of the explicit six-parameter rational objective `B/(B+L)` of [the equal-profit seller and buyer tree](SHARP.md). The unrestricted value is now enclosed between `0.82575523973809726388086715745001257022322175013792` and `0.82575523973809726388086715745001257022322175013793`. The rational objective has a unique global minimizer within the explicit family. No uniqueness of every unrestricted pair is asserted here.
+In the adverse-tie true-welfare model, the unrestricted six-cost guarantee equals the infimum of the explicit six-parameter rational objective `B/(B+L)` of [the equal-profit seller and buyer tree](SHARP.md). The unrestricted value is now enclosed between `0.82575523973809726388086715745001257022322175013792` and `0.82575523973809726388086715745001257022322175013793`. The rational objective has a unique global minimizer within the explicit family. Uniqueness of the unrestricted adverse pair uses the separate equality theorem linked below.
 
 - [Assembly and telescoping proof](SHARP.md)
 - [Inactive prefixes](INACTIVE.md), [bypasses](BYPASS.md), [ordered localization](ORDERED.md), [local ascent to the diagonal](LOCAL.md), and [diagonal lower bound](DIAGONAL-LOWER.md)

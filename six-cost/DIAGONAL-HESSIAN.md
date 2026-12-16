@@ -1,6 +1,6 @@
 # Conditional local certificate for the six-cost equal-profit family (v1)
 
-This note concerns the genuine best-reserve ratio \(F=B/(B+L)\) of the **six-cost witness family**, not unrestricted six-cost seller distributions. The statement about the global family value is still conditional on its minimizer lying in the small box below. The separate forced-score localization so far only confines all potentially minimizing points to a larger box.
+This note concerns the genuine best-reserve ratio \(F=B/(B+L)\) of the **six-cost witness family**, not unrestricted six-cost seller distributions. The statement about the global family value is still conditional on its minimizer lying in the small box below. The published [fine localization](DIAGONAL-FINE.md) and [integrated audit](DIAGONAL-AUDIT.md) discharge that condition.
 
 ## Coordinates and recurrence
 

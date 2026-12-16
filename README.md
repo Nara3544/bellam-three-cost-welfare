@@ -19,7 +19,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **Six costs:** [exact unrestricted guarantee](six-cost/README.md), approximately 0.82575523973809726388. Independent exact replays and 50-decimal enclosure.
 
-- **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the exact unrestricted values for k ≥ 6 remain undetermined.
+- **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the individual values for k ≥ 7 are not evaluated by these results.
 
 - **General distributions:** [79.0% lower bound with two independent certificate replays](continuous/oneparam-790/README.md), the [earlier 78.7% certificate](continuous/REVIEW.md), [a separate counterexample for the relaxed-welfare question](continuous/RELAXED.md), and [attainment of the unrestricted worst case](continuous/ATTAINMENT.md). The [exact canonical test](continuous/CANONICAL.md) works on a [finite horizon](continuous/HORIZON.md) and yields a [bounded-density optimal reserve](continuous/DENSITY.md) for each nondegenerate seller. A [worst case can be chosen with bounded supports and exactly one buyer value above the seller’s highest cost](continuous/SUPPORT.md). The exact variational characterization and certified numerical enclosure are above.
 
