@@ -30,6 +30,8 @@ The [cubic remainder theorem](CUBIC-REMAINDER.md) controls the error after the s
 
 [Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective. Exact small-support results come from separate proofs, not from the eventual theorem.
 
+[Eventual uniqueness](EVENTUAL-UNIQUENESS.md) proves that for sufficiently large support the adverse extremizing pair is unique up to a common scale. See the [independent audit](EVENTUAL-UNIQUENESS-AUDIT.md). It supplies no numerical threshold or claim for the remaining individual small support sizes.
+
 ## One-dimensional reduction inside the staircase family
 
 With the hazard vector fixed at any finite support size, the [true equal-profit staircase welfare ratio has a unique minimizing switch](TRUE-RADIAL.md), with an explicit lower bound on the loss from moving away from it. This is a family theorem, not an unrestricted sharp guarantee.
