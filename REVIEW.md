@@ -5,6 +5,7 @@ The repository is designed to be reviewed without any conversation history. Star
 ## Choose what to review
 
 - **[General distributions: sharp guarantee ≈80.1503735134186%](continuous/global/README.md).** Start here for the unrestricted case. For a parallel audit, have one reviewer challenge [the distribution-to-family bridge](continuous/global/BRIDGE.md), especially padding at the binding reserve and the activation endpoint; have another rerun the exact checks and audit the [family minimization](continuous/global/FAMILY.md).
+- **[Finite-support leading coefficient](continuous/rate/README.md).** The lower argument covers arbitrary finite extremizers, not just equal-revenue meshes. Audit the debit for arbitrary holes and the activation crossing; then run both numerical replays.
 - [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
