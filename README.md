@@ -17,7 +17,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 - **Any finite number of costs:** [finite-support reduction](finite-support/THEOREM.md) and [sharpness](finite-support/SHARPNESS.md). For a fixed seller on k costs, at most 2^(k−1) buyer values suffice, and some sellers require that many in the adverse-welfare tie convention.
 - **Three costs, Lean:** [pinned source and replay](lean/README.md). Lean verifies all analytic premises of Proposition 11 and the sharpness of the analytic test. The economic reduction in Proposition 11 is not formalized here.
 
-- **Seven costs (partial):** [exclusion of the all-active bypass branch](seven-cost/BYPASS.md), with an independently verified rational upper witness near 0.82224527686806. This is an upper bound, not the sharp value; the inactive and ordered branches are not settled by this result.
+- **Seven costs (partial):** [exclusion of the all-active bypass branch](seven-cost/BYPASS.md), with an independently verified rational upper witness near 0.82224527686806. This is an upper bound, not the sharp value; both [single](seven-cost/INACTIVE-ONE.md) and [multiple](seven-cost/INACTIVE-MULTIPLE.md) inactivity branches are excluded in follow-up proofs. The [equal-profit family minimum](seven-cost/DIAGONAL.md) is independently verified to 50 decimal places. Global localization of the remaining ordered branch is still open, so the unrestricted seven-cost guarantee is not yet identified.
 
 - **Six costs:** [exact unrestricted guarantee](six-cost/README.md), approximately 0.82575523973809726388. Independent exact replays and 50-decimal enclosure.
 
