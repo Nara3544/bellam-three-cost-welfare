@@ -34,6 +34,8 @@ The [all-orders theorem](ALL-ORDERS.md) constructs an asymptotic expansion to ev
 
 [Eventual uniqueness](EVENTUAL-UNIQUENESS.md) proves that for sufficiently large support the adverse extremizing pair is unique up to a common scale. See the [independent audit](EVENTUAL-UNIQUENESS-AUDIT.md). It supplies no numerical threshold or claim for the remaining individual small support sizes.
 
+For sufficiently large support, [positive-rank seller masses increase](EVENTUAL-MASS-ORDER.md) and the [successive price widths form a strictly concave sequence](MESH-SHAPE.md). These describe the eventual optimal staircase, not every instance or any stated small support size.
+
 ## One-dimensional reduction inside the staircase family
 
 With the hazard vector fixed at any finite support size, the [true equal-profit staircase welfare ratio has a unique minimizing switch](TRUE-RADIAL.md), with an explicit lower bound on the loss from moving away from it. This is a family theorem, not an unrestricted sharp guarantee.
