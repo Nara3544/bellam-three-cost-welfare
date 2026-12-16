@@ -22,7 +22,7 @@ This is an asymptotic theorem, not an exact formula or an explicit remainder bou
 
 The [marginal theorem](MARGINAL.md) proves `gamma_k = Gamma + C/k + O(k^-2)` and `gamma_k - gamma_(k+1) = C/k^2 + O(k^-5/2)` with the same `C`. It also controls the spacing of every sufficiently large attaining seller. See [mesh comparison](OPTIMAL-MESH.md) and [independent proof audit](MARGINAL-AUDIT.md). The constants and the starting support size are not effective numerical bounds.
 
-The [second-order theorem](SECOND-ORDER.md) identifies the coefficient of `1/k^2` by continuous integrals and a two-dimensional Hessian; see the [independent audit](SECOND-ORDER-AUDIT.md). It supplies an exact formula, not a certified numerical value or an effective finite-support error bound.
+The [second-order theorem](SECOND-ORDER.md) identifies the coefficient of `1/k^2` by continuous integrals and a two-dimensional Hessian; see the [independent audit](SECOND-ORDER-AUDIT.md). The [independent numerical enclosure](SECOND-COEFFICIENT.md) puts the coefficient of `1/k^2` between `0.0466036039512924` and `0.0466036039512926`. The asymptotic result does not supply an effective finite-support threshold.
 
 The [cubic remainder theorem](CUBIC-REMAINDER.md) controls the error after the second-order term by `O(k^-3)` and also sharpens the node-spacing and one-step estimates. See the [independent audit](CUBIC-REMAINDER-AUDIT.md). This is not a third-order coefficient.
 
