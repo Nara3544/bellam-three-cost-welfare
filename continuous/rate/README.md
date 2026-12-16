@@ -16,11 +16,11 @@ python3 -B verify_coefficient.py
 python3 -B verify_physical.py
 ```
 
-This is an asymptotic theorem, not an exact formula or an explicit remainder bound at any fixed finite $k$. The [exact five-cost value](../../five-cost/README.md) is established separately; the exact values for $k\geq6$ remain open. Independent proof audits and numerical replays are included; external peer review has not been completed.
+This is an asymptotic theorem, not an exact formula or an explicit remainder bound at any fixed finite $k$. The exact [five-cost](../../five-cost/README.md) and [six-cost](../../six-cost/README.md) values are established separately. For $k\geq7$, individual exact values are not established by this theorem; see [seven-cost status](../../seven-cost/README.md). Independent proof audits and numerical replays are included; external peer review has not been completed.
 
 ## Exact shape for sufficiently large finite support
 
-[Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective and this does not settle $k=5$.
+[Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective. Exact small-support results come from separate proofs, not from the eventual theorem.
 
 ## Sharp buyer support
 

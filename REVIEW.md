@@ -1,6 +1,6 @@
 # Independent review guide
 
-The repository is designed to be reviewed without any conversation history. Start with the precise theorem below, then inspect the proof and reproduce both checkers.
+The repository is designed to be reviewed without any conversation history. Choose the result you want to audit. The worked replay and checklist below apply only to the original three-cost proof.
 
 ## Choose what to review
 
@@ -9,6 +9,8 @@ The repository is designed to be reviewed without any conversation history. Star
 - [Eventual exact shape of every finite optimizer](continuous/rate/THEOREM.md). Review the contact and no-drops audits separately; neither yields a finite starting threshold.
 - [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
+- [Seven-cost work in progress](seven-cost/README.md): check the certified family minimum and the exclusions separately; the unrestricted guarantee is not proved.
+- [Six-cost exact guarantee](six-cost/README.md): replay the outer reduction independently of the family minimum.
 - [Five-cost exact guarantee](five-cost/README.md): audit the outer localization, local derivative certificate, diagonal telescoping, and algebraic isolation separately.
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Hand proof for all finite k ≥ 4](ALL-K.md): confirm the exact equalizer recurrence, the same-seller mass shift, compact boundary contraction and the split improving the family itself. No computation is required.
@@ -17,7 +19,7 @@ The repository is designed to be reviewed without any conversation history. Star
 
 For a smaller independent first check, replay the four-cost upper witness at all reserve breakpoints before auditing its matching lower bound. The rest of this guide reviews only the original three-cost computer-assisted proof.
 
-## Claim under review
+## Worked audit: the three-cost claim
 
 Take independent, nonnegative seller cost and buyer value distributions with finite means and positive expected first-best welfare. Restrict the seller to three distinct costs, each with positive probability. The designer sets a deterministic minimum permissible offer; the buyer makes a profit-maximizing offer or declines to trade. The seller accepts offers at or above her cost. Welfare is the value of the final owner, including the seller's value if no trade occurs.
 
