@@ -9,7 +9,7 @@ The repository is designed to be reviewed without any conversation history. Star
 - [Eventual exact shape of every finite optimizer](continuous/rate/THEOREM.md). Review the contact and no-drops audits separately; neither yields a finite starting threshold.
 - [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
-- [Five-cost strict upper bound and two exact replays](five-cost/README.md). No matching lower bound is claimed.
+- [Five-cost exact guarantee](five-cost/README.md): audit the outer localization, local derivative certificate, diagonal telescoping, and algebraic isolation separately.
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Hand proof for all finite k ≥ 4](ALL-K.md): confirm the exact equalizer recurrence, the same-seller mass shift, compact boundary contraction and the split improving the family itself. No computation is required.
 - [Three-cost Lean proof and reproducible build](lean/README.md)

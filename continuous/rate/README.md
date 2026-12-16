@@ -16,7 +16,7 @@ python3 -B verify_coefficient.py
 python3 -B verify_physical.py
 ```
 
-This is an asymptotic theorem, not an exact formula or an explicit remainder bound at any fixed finite $k$. The unrestricted exact values for $k\geq5$ remain open. Independent proof audits and numerical replays are included; external peer review has not been completed.
+This is an asymptotic theorem, not an exact formula or an explicit remainder bound at any fixed finite $k$. The [exact five-cost value](../../five-cost/README.md) is established separately; the exact values for $k\geq6$ remain open. Independent proof audits and numerical replays are included; external peer review has not been completed.
 
 ## Exact shape for sufficiently large finite support
 

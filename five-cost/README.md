@@ -1,15 +1,32 @@
-# Five costs: certified lower and upper bounds
+# Exact sharp guarantee with five seller costs
 
-A seller on five costs and a buyer on nine values certify that the five-cost sharp guarantee is **strictly below 0.83065234636779748596** (approximately 83.0652%). The matching unrestricted lower theorem currently proved is $24/29\approx0.82758620689655$. The exact guarantee remains open.
+In the independent nonnegative, finite-mean, true-welfare model, with instance-dependent deterministic buyer-offering reserves and adverse buyer ties, the unrestricted five-cost sharp guarantee is the minimum of the five-parameter equal-revenue witness objective. Its value is approximately **83.0652346367797485951117411741309%**. The sharp ratio is rigorously between these two decimals:
+```
+0.83065234636779748595111741174130903241835294641819
+0.83065234636779748595111741174130903241835294641820
+```
+The [algebraic characterization](DIAGONAL-UNIQUE.md) specifies the value exactly by a unique stationary root inside a rational box. Uniqueness here is **within the witness family**, not a classification of all unrestricted attaining instances. The exact guarantees for six or more seller costs are not evaluated here.
 
-- [Lower-bound proof](LOWER.md), [independent audit](LOWER-AUDIT.md), and [standalone certificate checker](verify_24_29.py)
-- [Construction and exact witness](WITNESS.md)
-- [Independent audit of the upper bound](AUDIT.md)
+## Proof and replays
 
-Run `python3 -B verify.py` and `python3 -B verify_independent.py` without disabling assertions. Both use standard-library rational arithmetic. The two scripts cover every designer reserve, including all 11 breakpoints, all intervening cells, and the tail.
+[Independent audit of unrestricted sharpness](GLOBAL-AUDIT.md).
 
-For the lower bound run `python3 -B verify_24_29.py` with NumPy installed. It checks four polynomials with integer arithmetic and outward rounding.
+1. [Preliminary guarantee](LOWER.md) and [its independent audit](LOWER-AUDIT.md).
+2. [Outer localization](LOCALIZATION.md) eliminates inactive, bypassed, and off-box configurations.
+3. [Local derivative certificate](LOCAL.md) forces any remaining strict violation to the diagonal.
+4. [Gluing proof](SHARP.md) telescopes the witness tree and rules out the diagonal violation.
+5. [Family proof](DIAGONAL.md), [independent audit](DIAGONAL-AUDIT.md), [algebraic isolation](DIAGONAL-UNIQUE.md) and [its independent audit](DIAGONAL-UNIQUE-AUDIT.md).
+6. [The original rational upper witness](WITNESS.md) and [audit](AUDIT.md) are retained. The rational witness is not the exact algebraic minimizer.
 
-## Equal-revenue witness family only
-
-[The best ratio within the five-parameter witness family is enclosed to 20 decimal places](DIAGONAL.md), with an [independent audit](DIAGONAL-AUDIT.md) and [exact arithmetic checker](verify_diagonal.py). The interval is `[0.83065234636779748595, 0.83065234636779748596)`. This does not improve the unrestricted lower bound: sellers outside this family are not covered.
+Read the proofs before replaying. Python 3.10+ with NumPy, and a C++20 compiler with signed 128-bit integer support, suffice. From this directory:
+```sh
+python3 -B verify_24_29.py
+python3 -B verify_localization.py
+g++ -std=c++20 -O3 -fsanitize=undefined -fno-sanitize-recover=all verify_local.cpp -o verify_local
+./verify_local
+python3 -B verify_diagonal.py
+python3 -B verify_diagonal_unique.py
+python3 -B verify.py
+python3 -B verify_independent.py
+```
+Do not disable assertions. These are exact interval or rational certificates and independent research audits; external peer review is not claimed.
