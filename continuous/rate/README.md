@@ -22,6 +22,8 @@ This is an asymptotic theorem, not an exact formula or an explicit remainder bou
 
 The [marginal theorem](MARGINAL.md) proves `gamma_k = Gamma + C/k + O(k^-2)` and `gamma_k - gamma_(k+1) = C/k^2 + O(k^-5/2)` with the same `C`. It also controls the spacing of every sufficiently large attaining seller. See [mesh comparison](OPTIMAL-MESH.md) and [independent proof audit](MARGINAL-AUDIT.md). The constants and the starting support size are not effective numerical bounds.
 
+The [second-order theorem](SECOND-ORDER.md) identifies the coefficient of `1/k^2` by continuous integrals and a two-dimensional Hessian; see the [independent audit](SECOND-ORDER-AUDIT.md). It supplies an exact formula, not a certified numerical value or an effective finite-support error bound.
+
 ## Exact shape for sufficiently large finite support
 
 [Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective. Exact small-support results come from separate proofs, not from the eventual theorem.
