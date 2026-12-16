@@ -17,3 +17,7 @@ python3 -B verify_physical.py
 ```
 
 This is an asymptotic theorem, not an exact formula or an explicit remainder bound at any fixed finite $k$. The unrestricted exact values for $k\geq5$ remain open. Independent proof audits and numerical replays are included; external peer review has not been completed.
+
+## Exact shape for sufficiently large finite support
+
+[Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective and this does not settle $k=5$.

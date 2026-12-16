@@ -27,6 +27,8 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 
 - **[Sharp leading coefficient of the finite-support error](continuous/rate/README.md).** In the adverse-tie model, the gap between the $k$-cost guarantee and the unrestricted guarantee is $C/k+o(1/k)$, with $0.14064679549108666<C<0.14064679549108667$. The exact finite values for $k\geq5$ are not determined by this asymptotic.
 
+- **[Exact shape of large finite optimizers](continuous/rate/THEOREM.md).** For all sufficiently large $k$, every attaining seller has equal high-buyer profits at all positive costs. The starting integer is not known from the proof.
+
 - **[Conditional rigidity of the worst distribution](continuous/POSTING.md).** If the high buyer posts the reserve everywhere in a global one-high worst case, its seller necessarily has Bellam’s two-parameter shape. The [global bridge](continuous/global/BRIDGE.md) supplies the posting premise for this worst-case analysis.
 
 ## Independent review
