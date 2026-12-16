@@ -9,7 +9,7 @@ The repository is designed to be reviewed without any conversation history. Choo
 - [Eventual exact shape of every finite optimizer](continuous/rate/THEOREM.md). Review the contact and no-drops audits separately; neither yields a finite starting threshold.
 - [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
-- [Seven-cost work in progress](seven-cost/README.md): check the certified family minimum and the exclusions separately; the unrestricted guarantee is not proved.
+- [Seven-cost exact guarantee](seven-cost/README.md): review the family minimization, global lower-bound coverage, and adverse equality classification separately.
 - [Six-cost exact guarantee](six-cost/README.md): replay the outer reduction independently of the family minimum.
 - [Five-cost exact guarantee](five-cost/README.md): audit the outer localization, local derivative certificate, diagonal telescoping, and algebraic isolation separately.
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)

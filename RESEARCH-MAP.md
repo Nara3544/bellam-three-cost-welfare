@@ -7,7 +7,7 @@ For the current results use the [main README](README.md); for exact checking use
 - [Three-cost proof](PROOF.md), [independent audit](AUDIT.md), [second derivation](SECOND_DERIVATION.md), and [Lean sources](lean/README.md).
 - [Four-cost counterexample, proof and audit guide](four-cost/REVIEW.md); [hand proof of strict separation for every finite k ≥ 4](ALL-K.md).
 - [Five costs](five-cost/README.md) and [six costs](six-cost/README.md): sharpness certificates and replay instructions.
-- [Seven costs](seven-cost/README.md): proved reductions, the certified family minimum, and the remaining open case.
+- [Seven costs](seven-cost/README.md): sharp guarantee, unique adverse extremizer, and exact replay inventory.
 - Fixed seller: [finite-support reduction](finite-support/THEOREM.md) and [sharpness](finite-support/SHARPNESS.md). Joint extremizers: [buyer support and audit](continuous/rate/BUYER-AUDIT.md) and [full equality at five and six costs](continuous/rate/K56-EQUALITY.md).
 - [Finite-support asymptotic](continuous/rate/README.md) and [eventual exact staircase](continuous/rate/THEOREM.md).
 

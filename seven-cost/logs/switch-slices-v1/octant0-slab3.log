@@ -1,0 +1,23 @@
+START 2026-12-16T18:25:47Z ./first_hazard_capped_switch_slices 0 0 0 3
+OCTANT 0 SWITCH-SLAB 3 bounds [549755813,749471792] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [5905580032,7247757312]
+calls=100000 depth=28 mu=5767 act=11 LP=443 sq=8786 shift=34747 inner=0 mass=239
+calls=200000 depth=28 mu=7502 act=11 LP=578 sq=14126 shift=77518 inner=0 mass=259
+calls=400000 depth=28 mu=10771 act=362 LP=898 sq=22449 shift=165027 inner=0 mass=487
+calls=600000 depth=28 mu=13097 act=382 LP=1181 sq=30361 shift=254435 inner=0 mass=538
+calls=1500000 depth=28 mu=14827 act=10810 LP=1524 sq=42074 shift=679940 inner=0 mass=820
+calls=1600000 depth=28 mu=14827 act=12126 LP=1526 sq=42217 shift=728479 inner=0 mass=820
+calls=1800000 depth=28 mu=14860 act=14457 LP=1537 sq=43048 shift=825272 inner=0 mass=820
+calls=2100000 depth=28 mu=14877 act=22624 LP=1543 sq=46505 shift=963409 inner=0 mass=1036
+calls=2300000 depth=28 mu=14877 act=24895 LP=1543 sq=46695 shift=1060947 inner=0 mass=1036
+calls=2400000 depth=28 mu=14877 act=27770 LP=1543 sq=46801 shift=1107967 inner=0 mass=1036
+calls=2600000 depth=28 mu=14877 act=31716 LP=1543 sq=46834 shift=1203990 inner=0 mass=1036
+calls=2700000 depth=28 mu=14877 act=37069 LP=1543 sq=46834 shift=1248635 inner=0 mass=1036
+calls=2800000 depth=28 mu=14877 act=40688 LP=1543 sq=46938 shift=1294912 inner=0 mass=1036
+calls=2900000 depth=28 mu=14877 act=43943 LP=1543 sq=46941 shift=1341656 inner=0 mass=1036
+calls=3100000 depth=28 mu=14877 act=56618 LP=1543 sq=46941 shift=1428977 inner=0 mass=1036
+calls=3200000 depth=28 mu=14877 act=61928 LP=1543 sq=46983 shift=1473628 inner=0 mass=1036
+calls=3400000 depth=28 mu=14877 act=71603 LP=1543 sq=46983 shift=1563952 inner=0 mass=1036
+calls=3500000 depth=28 mu=14877 act=80487 LP=1543 sq=46983 shift=1605069 inner=0 mass=1036
+calls=3600000 depth=28 mu=14877 act=88728 LP=1543 sq=46983 shift=1646825 inner=0 mass=1036
+CAPPED OUTER PASS cell=0 part=0 calls=3612509 depth=28 mu=14877 act=90867 LP=1543 sq=46983 shift=1650949 inner=0 mass=1036
+EXIT 2026-12-16T18:31:08Z STATUS 0

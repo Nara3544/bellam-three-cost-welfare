@@ -10,10 +10,10 @@ Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https
 | 4 | 83.79155771% | **Proved.** The proposed four-point benchmark is too high. [Sharp result](four-cost/SHARP.md) |
 | 5 | 83.06523464% | **Proved.** [Proof and replays](five-cost/README.md) |
 | 6 | 82.57552397% | **Proved.** [Proof and replays](six-cost/README.md) |
-| 7 | ≤82.22452768680556% | **Partial.** The equal-profit family minimum is certified, but other ordered profiles have not yet been fully excluded. [Status and replays](seven-cost/README.md) |
+| 7 | 82.22452768680555% | **Proved.** [Sharp result and replays](seven-cost/README.md) |
 | No support restriction | 80.1503735134186% | **Proved.** [Sharp theorem](continuous/global/README.md) · [Extremizer classification](continuous/global/CLASSIFICATION.md) |
 
-Decimals summarize the theorems; the linked proofs define the exact constants. The seven-cost number is an upper bound rounded **up**, not an established sharp guarantee. This table is an index of the main results, not a list of every known finite case.
+Decimals summarize the theorems; the linked proofs define the exact constants. This table is an index of the main results, not a list of every known finite case.
 
 The benchmark in Conjecture 8 [fails for every finite number of costs from four onward](ALL-K.md). That separation by itself does not identify the corrected sharp guarantees.
 
@@ -25,7 +25,7 @@ Seller costs and buyer values are independent and nonnegative, with finite means
 
 - **Convergence rate:** The finite-support guarantee satisfies `γₖ = Γ + C/k + o(1/k)`, where `0.14064679549108666 < C < 0.14064679549108667`. [Proof and numerical replays](continuous/rate/README.md). This is not an explicit finite-`k` error bound.
 - **Strict ordering and eventual form:** [Each additional seller cost strictly lowers the sharp guarantee](continuous/ADJACENT.md); [no finite seller attains the unrestricted minimum](continuous/FINITE-STRICT.md). For [all sufficiently large support sizes](continuous/rate/THEOREM.md), attaining sellers have equal high-buyer profits at positive costs. No effective starting integer is proved.
-- **How many buyer values are needed?** At the joint worst case the minima are **2, 3, 5, 9, 17** for two through six seller costs, and the formula `1 + 2^(k−2)` holds for all sufficiently large `k`. [Statement and audit](continuous/rate/BUYER-AUDIT.md). This is not the separate [support bound for a fixed seller](finite-support/THEOREM.md).
+- **How many buyer values are needed?** At the joint worst case the minima are **2, 3, 5, 9, 17, 33** for two through seven seller costs, and the formula `1 + 2^(k−2)` holds for all sufficiently large `k`. [Statement and audit through six costs](continuous/rate/BUYER-AUDIT.md) · [Seven-cost result](seven-cost/SHARP.md). This is not the separate [support bound for a fixed seller](finite-support/THEOREM.md).
 
 ## Review and reproduce
 

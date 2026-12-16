@@ -1,0 +1,186 @@
+{
+  "1": {
+    "mode": "capped",
+    "records": [
+      {
+        "octant": 1,
+        "slab": 0,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:55:13Z",
+        "calls": 23228773,
+        "depth": 35,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab0.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=23228773 depth=35 mu=0 act=1920780 LP=0 sq=0 shift=9682451 inner=0 mass=11156",
+        "root": "OCTANT 1 SWITCH-SLAB 0 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [1857283155,3758096384]"
+      },
+      {
+        "octant": 1,
+        "slab": 1,
+        "start": "2026-12-16T19:27:00Z",
+        "end": "2026-12-16T19:46:07Z",
+        "calls": 16737939,
+        "depth": 35,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab1.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=16737939 depth=35 mu=10 act=727649 LP=17 sq=2563 shift=7636867 inner=0 mass=1864",
+        "root": "OCTANT 1 SWITCH-SLAB 1 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [3758096384,4831838208]"
+      },
+      {
+        "octant": 1,
+        "slab": 2,
+        "start": "2026-12-16T19:28:49Z",
+        "end": "2026-12-16T19:39:17Z",
+        "calls": 8297253,
+        "depth": 30,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab2.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=8297253 depth=30 mu=2999 act=240416 LP=532 sq=26168 shift=3877392 inner=0 mass=1120",
+        "root": "OCTANT 1 SWITCH-SLAB 2 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [4831838208,5905580032]"
+      },
+      {
+        "octant": 1,
+        "slab": 3,
+        "start": "2026-12-16T19:35:07Z",
+        "end": "2026-12-16T19:39:50Z",
+        "calls": 3174905,
+        "depth": 28,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab3.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=3174905 depth=28 mu=23470 act=63382 LP=2138 sq=60071 shift=1437377 inner=0 mass=1015",
+        "root": "OCTANT 1 SWITCH-SLAB 3 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [5905580032,7247757312]"
+      },
+      {
+        "octant": 1,
+        "slab": 4,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:29:49Z",
+        "calls": 1974263,
+        "depth": 28,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab4.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=1974263 depth=28 mu=80585 act=15264 LP=5769 sq=106225 shift=774665 inner=0 mass=4624",
+        "root": "OCTANT 1 SWITCH-SLAB 4 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [7247757312,10468982784]"
+      },
+      {
+        "octant": 1,
+        "slab": 5,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:27:11Z",
+        "calls": 460083,
+        "depth": 24,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant1-slab5.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=460083 depth=24 mu=76813 act=0 LP=4302 sq=62855 shift=82006 inner=0 mass=4066",
+        "root": "OCTANT 1 SWITCH-SLAB 5 bounds [749471792,949187771] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [10468982784,19327352832]"
+      }
+    ]
+  },
+  "5": {
+    "mode": "capped",
+    "records": [
+      {
+        "octant": 5,
+        "slab": 0,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:35:49Z",
+        "calls": 7707603,
+        "depth": 32,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab0.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=7707603 depth=32 mu=1 act=679737 LP=3 sq=382 shift=3169130 inner=0 mass=4549",
+        "root": "OCTANT 5 SWITCH-SLAB 0 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [1857283155,3758096384]"
+      },
+      {
+        "octant": 5,
+        "slab": 1,
+        "start": "2026-12-16T19:27:11Z",
+        "end": "2026-12-16T19:36:00Z",
+        "calls": 7961997,
+        "depth": 30,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab1.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=7961997 depth=30 mu=4912 act=348997 LP=869 sq=36291 shift=3589074 inner=0 mass=856",
+        "root": "OCTANT 5 SWITCH-SLAB 1 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [3758096384,4831838208]"
+      },
+      {
+        "octant": 5,
+        "slab": 2,
+        "start": "2026-12-16T19:29:49Z",
+        "end": "2026-12-16T19:35:07Z",
+        "calls": 4547173,
+        "depth": 30,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab2.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=4547173 depth=30 mu=41493 act=113667 LP=3844 sq=108463 shift=2005391 inner=0 mass=729",
+        "root": "OCTANT 5 SWITCH-SLAB 2 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [4831838208,5905580032]"
+      },
+      {
+        "octant": 5,
+        "slab": 3,
+        "start": "2026-12-16T19:35:49Z",
+        "end": "2026-12-16T19:39:02Z",
+        "calls": 2413569,
+        "depth": 28,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab3.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=2413569 depth=28 mu=70566 act=39278 LP=4927 sq=108847 shift=982653 inner=0 mass=514",
+        "root": "OCTANT 5 SWITCH-SLAB 3 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [5905580032,7247757312]"
+      },
+      {
+        "octant": 5,
+        "slab": 4,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:28:49Z",
+        "calls": 1509241,
+        "depth": 28,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab4.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=1509241 depth=28 mu=111290 act=8197 LP=6980 sq=99250 shift=522887 inner=0 mass=6017",
+        "root": "OCTANT 5 SWITCH-SLAB 4 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [7247757312,10468982784]"
+      },
+      {
+        "octant": 5,
+        "slab": 5,
+        "start": "2026-12-16T19:26:27Z",
+        "end": "2026-12-16T19:27:00Z",
+        "calls": 348889,
+        "depth": 24,
+        "source": "efa7a65ff83fccea5c620d2bc87537961ca7c5fdbd0f57be843e79f7d7754aff",
+        "binary": "72249a0182ab0a199d625e3ce455147c7b10e01b4cd1ec77048e61d23a78e1e9",
+        "log": "switch-slices-v1/octant5-slab5.log",
+        "witness": "CAPPED OUTER PASS cell=0 part=0 calls=348889 depth=24 mu=75703 act=0 LP=3212 sq=47442 shift=44382 inner=0 mass=3706",
+        "root": "OCTANT 5 SWITCH-SLAB 5 bounds [1548335709,1748051689] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [10468982784,19327352832]"
+      }
+    ]
+  },
+  "6": {
+    "mode": "uncapped",
+    "records": [
+      {
+        "octant": 6,
+        "slab": null,
+        "start": "2026-12-16T16:55:25Z",
+        "end": "2026-12-16T17:36:24Z",
+        "calls": 31228913,
+        "depth": 35,
+        "source": "4912bf062baac0291b8f637eda5ff871523aaa386107f55b17be482b60d997b5",
+        "binary": "6cf3fd1f2175a2b823488361e19e0f855a3e42457cf1f89bf3e456ea80665678",
+        "log": "octant6.log",
+        "witness": "OUTER PASS cell=0 part=0 calls=31228913 depth=35 mu=593657 act=1508137 LP=41126 sq=717784 shift=12729334 inner=0 mass=24419",
+        "root": "[1748051689,1947767668] [549755813,17179869184] [549755813,17179869184] [549755813,17179869184] [549755813,17179869184] [549755813,17179869184] [1857283155,19327352832]"
+      }
+    ]
+  }
+}

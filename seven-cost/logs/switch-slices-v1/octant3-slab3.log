@@ -1,0 +1,19 @@
+START 2026-12-16T18:38:12Z ./first_hazard_capped_switch_slices 0 0 3 3
+OCTANT 3 SWITCH-SLAB 3 bounds [1148903751,1348619730] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [5905580032,7247757312]
+calls=100000 depth=28 mu=12889 act=24 LP=709 sq=10704 shift=25506 inner=0 mass=162
+calls=200000 depth=28 mu=17470 act=24 LP=975 sq=20993 shift=60355 inner=0 mass=177
+calls=500000 depth=28 mu=33149 act=387 LP=1962 sq=45248 shift=168899 inner=0 mass=348
+calls=600000 depth=28 mu=35379 act=416 LP=2190 sq=50797 shift=210861 inner=0 mass=350
+calls=700000 depth=28 mu=36402 act=757 LP=2316 sq=54098 shift=256070 inner=0 mass=350
+calls=800000 depth=28 mu=37306 act=2068 LP=2441 sq=56832 shift=300997 inner=0 mass=350
+calls=1000000 depth=28 mu=38585 act=3693 LP=2617 sq=61844 shift=392906 inner=0 mass=350
+calls=1200000 depth=28 mu=43535 act=9165 LP=3021 sq=70648 shift=473048 inner=0 mass=577
+calls=1300000 depth=28 mu=45059 act=9191 LP=3180 sq=76040 shift=515946 inner=0 mass=577
+calls=1800000 depth=28 mu=45964 act=17989 LP=3362 sq=85908 shift=746181 inner=0 mass=594
+calls=1900000 depth=28 mu=45965 act=18714 LP=3364 sq=88574 shift=792583 inner=0 mass=795
+calls=2000000 depth=28 mu=45965 act=18893 LP=3364 sq=89069 shift=841907 inner=0 mass=795
+calls=2200000 depth=28 mu=45965 act=22508 LP=3364 sq=89528 shift=937834 inner=0 mass=795
+calls=2400000 depth=28 mu=45965 act=30099 LP=3364 sq=89875 shift=1029895 inner=0 mass=795
+calls=2700000 depth=28 mu=45965 act=45298 LP=3364 sq=90123 shift=1164449 inner=0 mass=795
+CAPPED OUTER PASS cell=0 part=0 calls=2730665 depth=28 mu=45965 act=49677 LP=3364 sq=90123 shift=1175409 inner=0 mass=795
+EXIT 2026-12-16T18:41:49Z STATUS 0

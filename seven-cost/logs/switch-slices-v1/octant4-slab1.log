@@ -1,0 +1,56 @@
+START 2026-12-16T18:44:20Z ./first_hazard_capped_switch_slices 0 0 4 1
+OCTANT 4 SWITCH-SLAB 1 bounds [1348619730,1548335709] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [549755813,16106127360] [3758096384,4831838208]
+calls=200000 depth=28 mu=891 act=1719 LP=164 sq=6628 shift=90208 inner=0 mass=383
+calls=400000 depth=28 mu=1279 act=2100 LP=230 sq=10773 shift=185218 inner=0 mass=394
+calls=500000 depth=30 mu=1338 act=2513 LP=240 sq=11557 shift=233951 inner=0 mass=394
+calls=700000 depth=30 mu=1338 act=6972 LP=240 sq=11968 shift=329068 inner=0 mass=407
+calls=1000000 depth=30 mu=1338 act=11184 LP=240 sq=12214 shift=474610 inner=0 mass=407
+calls=1200000 depth=32 mu=1338 act=14914 LP=240 sq=12259 shift=570836 inner=0 mass=407
+calls=1300000 depth=32 mu=1338 act=17851 LP=240 sq=12259 shift=617899 inner=0 mass=407
+calls=1400000 depth=32 mu=1338 act=22436 LP=240 sq=12259 shift=663315 inner=0 mass=407
+calls=1700000 depth=32 mu=1595 act=33250 LP=331 sq=16013 shift=798109 inner=0 mass=696
+calls=1800000 depth=32 mu=1659 act=33377 LP=365 sq=18050 shift=845823 inner=0 mass=720
+calls=1900000 depth=32 mu=1667 act=33686 LP=370 sq=18920 shift=894629 inner=0 mass=720
+calls=2100000 depth=32 mu=1667 act=37718 LP=370 sq=19053 shift=990457 inner=0 mass=731
+calls=2200000 depth=32 mu=1667 act=38213 LP=370 sq=19094 shift=1039917 inner=0 mass=731
+calls=2400000 depth=32 mu=1667 act=43202 LP=370 sq=19153 shift=1134869 inner=0 mass=731
+calls=2600000 depth=32 mu=1667 act=47591 LP=370 sq=19160 shift=1230472 inner=0 mass=731
+calls=2800000 depth=32 mu=1669 act=56642 LP=371 sq=19395 shift=1321183 inner=0 mass=733
+calls=2900000 depth=32 mu=1669 act=60044 LP=371 sq=19421 shift=1367754 inner=0 mass=733
+calls=3000000 depth=32 mu=1669 act=65000 LP=371 sq=19422 shift=1412797 inner=0 mass=733
+calls=3200000 depth=32 mu=1669 act=76158 LP=371 sq=19422 shift=1501639 inner=0 mass=733
+calls=3300000 depth=32 mu=1669 act=83800 LP=372 sq=19536 shift=1543881 inner=0 mass=735
+calls=3400000 depth=32 mu=1669 act=85800 LP=372 sq=19569 shift=1591848 inner=0 mass=735
+calls=3500000 depth=32 mu=1669 act=90564 LP=372 sq=19585 shift=1637068 inner=0 mass=735
+calls=3700000 depth=32 mu=1669 act=102612 LP=372 sq=19585 shift=1725019 inner=0 mass=735
+calls=3800000 depth=32 mu=1669 act=110929 LP=372 sq=19585 shift=1766701 inner=0 mass=735
+calls=4000000 depth=32 mu=1675 act=124390 LP=387 sq=20454 shift=1852218 inner=0 mass=870
+calls=4100000 depth=32 mu=1675 act=124600 LP=387 sq=20655 shift=1901774 inner=0 mass=902
+calls=4300000 depth=32 mu=1675 act=127812 LP=387 sq=20676 shift=1998542 inner=0 mass=902
+calls=4600000 depth=32 mu=1675 act=133191 LP=387 sq=20693 shift=2143141 inner=0 mass=906
+calls=4700000 depth=32 mu=1675 act=135529 LP=387 sq=20693 shift=2190804 inner=0 mass=906
+calls=4800000 depth=32 mu=1675 act=141650 LP=387 sq=20693 shift=2234681 inner=0 mass=906
+calls=4900000 depth=32 mu=1675 act=144920 LP=387 sq=20696 shift=2281407 inner=0 mass=908
+calls=5000000 depth=32 mu=1675 act=148735 LP=387 sq=20696 shift=2327592 inner=0 mass=908
+calls=5100000 depth=32 mu=1675 act=155032 LP=387 sq=20696 shift=2371296 inner=0 mass=908
+calls=5200000 depth=32 mu=1675 act=161011 LP=387 sq=20696 shift=2415317 inner=0 mass=908
+calls=5700000 depth=32 mu=1675 act=193912 LP=387 sq=20699 shift=2632409 inner=0 mass=910
+calls=5800000 depth=32 mu=1675 act=199565 LP=387 sq=21017 shift=2676425 inner=0 mass=926
+calls=6300000 depth=32 mu=1675 act=210790 LP=387 sq=21018 shift=2915101 inner=0 mass=1024
+calls=6800000 depth=32 mu=1675 act=226929 LP=387 sq=21018 shift=3148960 inner=0 mass=1026
+calls=6900000 depth=32 mu=1675 act=231565 LP=387 sq=21018 shift=3194322 inner=0 mass=1026
+calls=7400000 depth=32 mu=1675 act=264444 LP=387 sq=21018 shift=3411443 inner=0 mass=1026
+calls=7600000 depth=32 mu=1675 act=275644 LP=387 sq=21018 shift=3500241 inner=0 mass=1028
+calls=7700000 depth=32 mu=1675 act=279669 LP=387 sq=21018 shift=3546216 inner=0 mass=1028
+calls=7800000 depth=32 mu=1675 act=286891 LP=387 sq=21018 shift=3588995 inner=0 mass=1028
+calls=8100000 depth=32 mu=1675 act=309434 LP=387 sq=21018 shift=3716452 inner=0 mass=1028
+calls=8200000 depth=32 mu=1675 act=318584 LP=387 sq=21018 shift=3757298 inner=0 mass=1030
+calls=8400000 depth=32 mu=1675 act=328107 LP=387 sq=21018 shift=3847776 inner=0 mass=1030
+calls=8500000 depth=32 mu=1675 act=334610 LP=387 sq=21018 shift=3891272 inner=0 mass=1030
+calls=8700000 depth=32 mu=1675 act=346725 LP=387 sq=21018 shift=3979158 inner=0 mass=1030
+calls=8900000 depth=32 mu=1675 act=370207 LP=387 sq=21018 shift=4055674 inner=0 mass=1032
+calls=9300000 depth=32 mu=1675 act=394812 LP=387 sq=21018 shift=4231069 inner=0 mass=1032
+calls=9400000 depth=32 mu=1675 act=406094 LP=387 sq=21018 shift=4269789 inner=0 mass=1032
+calls=9500000 depth=32 mu=1675 act=419241 LP=387 sq=21018 shift=4306641 inner=0 mass=1032
+CAPPED OUTER PASS cell=0 part=0 calls=9516767 depth=32 mu=1675 act=422103 LP=387 sq=21018 shift=4312169 inner=0 mass=1032
+EXIT 2026-12-16T18:54:23Z STATUS 0
