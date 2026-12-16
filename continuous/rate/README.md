@@ -7,7 +7,7 @@ In the adverse-tie, true-welfare model, let $\gamma_k$ be the sharp guarantee wi
 - [Unrestricted asymptotic proof and exact coefficient formula](LIMIT.md)
 - [Equal-revenue staircase upper bound](ER-MESH.md) and [independent derivation with an explicit finite buyer](UPPER-AUDIT.md)
 - [Independent audit of the unrestricted lower bound](LOWER-AUDIT.md)
-- [Numerical enclosure](NUMERIC.md), with two independent standard-library interval implementations
+- [Numerical enclosure](NUMERIC.md), with two independent standard-library interval implementations and a [derivation of the independent replay](NUMERIC-AUDIT.md)
 
 From this directory, run both replays with Python 3.10+ and without disabling assertions:
 
