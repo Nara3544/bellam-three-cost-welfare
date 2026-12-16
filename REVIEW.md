@@ -4,14 +4,15 @@ The repository is designed to be reviewed without any conversation history. Star
 
 ## Choose what to review
 
-- [General distributions: 78.7% lower bound and replay](continuous/REVIEW.md)
+- **[General distributions: sharp guarantee ≈80.1503735134186%](continuous/global/README.md).** Start here for the unrestricted case. For a parallel audit, have one reviewer challenge [the distribution-to-family bridge](continuous/global/BRIDGE.md), especially padding at the binding reserve and the activation endpoint; have another rerun the exact checks and audit the [family minimization](continuous/global/FAMILY.md).
+- [Earlier general-distribution lower bound of 78.7%](continuous/REVIEW.md), retained for historical reproduction; it is not the sharp guarantee.
 
 - [Four-cost sharp guarantee, counterexample, and reproduction](four-cost/REVIEW.md)
 - [Hand proof for all finite k ≥ 4](ALL-K.md): confirm the exact equalizer recurrence, the same-seller mass shift, compact boundary contraction and the split improving the family itself. No computation is required.
 - [Three-cost Lean proof and reproducible build](lean/README.md)
 - [All finite k: finite support theorem](finite-support/THEOREM.md) and [sharpness proof](finite-support/SHARPNESS.md)
 
-The rest of this guide reviews the original three-cost computer-assisted proof.
+For a smaller independent first check, replay the four-cost upper witness at all reserve breakpoints before auditing its matching lower bound. The rest of this guide reviews only the original three-cost computer-assisted proof.
 
 ## Claim under review
 
