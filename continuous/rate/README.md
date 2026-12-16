@@ -26,6 +26,8 @@ The [second-order theorem](SECOND-ORDER.md) identifies the coefficient of `1/k^2
 
 The [cubic remainder theorem](CUBIC-REMAINDER.md) controls the error after the second-order term by `O(k^-3)` and also sharpens the node-spacing and one-step estimates. See the [independent audit](CUBIC-REMAINDER-AUDIT.md). This is not a third-order coefficient.
 
+The [all-orders theorem](ALL-ORDERS.md) constructs an asymptotic expansion to every fixed order and proves that each fixed alternating finite difference is eventually positive. See the [independent audit](ALL-ORDERS-AUDIT-BYPASS.md). This is not a convergent series or a common threshold across all difference orders.
+
 ## Exact shape for sufficiently large finite support
 
 [Every attaining seller is eventually an exact equal-revenue staircase](THEOREM.md) with the canonical one-high attaining buyer. First [all nodes are contacts](CONTACT.md); then no positive-atom profit drops remain. There are independent audits for [contact](CONTACT-AUDIT.md) and [no drops](AUDIT.md). The threshold is not effective. Exact small-support results come from separate proofs, not from the eventual theorem.
