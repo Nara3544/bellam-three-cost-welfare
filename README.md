@@ -17,7 +17,7 @@ The proof derives the paper’s remaining inequalities and verifies their polyno
 - **Any finite number of costs:** [finite-support reduction](finite-support/THEOREM.md) and [sharpness](finite-support/SHARPNESS.md). For a fixed seller on k costs, at most 2^(k−1) buyer values suffice, and some sellers require that many in the adverse-welfare tie convention.
 - **Three costs, Lean:** [pinned source and replay](lean/README.md). Lean verifies all analytic premises of Proposition 11 and the sharpness of the analytic test. The economic reduction in Proposition 11 is not formalized here.
 
-- **Six costs:** [exact reduction to a six-parameter rational infimum](six-cost/README.md), with numerical bounds. A high-precision evaluation and uniqueness are not asserted here.
+- **Six costs:** [exact unrestricted guarantee](six-cost/README.md), approximately 0.82575523973809726388. Independent exact replays and 50-decimal enclosure.
 
 - **All finite k ≥ 4:** [hand proof of strict separation from the original equal-loss family](ALL-K.md). The original family benchmarks are attained and strictly decrease; the exact unrestricted values for k ≥ 6 remain undetermined.
 

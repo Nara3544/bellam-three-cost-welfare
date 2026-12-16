@@ -1,5 +1,5 @@
 # Six costs: exact reduction of the unrestricted guarantee
-In the adverse-tie true-welfare model, the unrestricted six-cost guarantee equals the infimum of the explicit six-parameter rational objective `B/(B+L)` of [the equal-profit seller and buyer tree](SHARP.md). This is an exact reduction, not a completed evaluation or uniqueness theorem for that infimum. Verified bounds are `2367/2867 ≤ γ₆ < 0.825755239738097308047643`.
+In the adverse-tie true-welfare model, the unrestricted six-cost guarantee equals the infimum of the explicit six-parameter rational objective `B/(B+L)` of [the equal-profit seller and buyer tree](SHARP.md). The unrestricted value is now enclosed between `0.82575523973809726388086715745001257022322175013792` and `0.82575523973809726388086715745001257022322175013793`. The rational objective has a unique global minimizer within the explicit family. No uniqueness of every unrestricted pair is asserted here.
 
 - [Assembly and telescoping proof](SHARP.md)
 - [Inactive prefixes](INACTIVE.md), [bypasses](BYPASS.md), [ordered localization](ORDERED.md), [local ascent to the diagonal](LOCAL.md), and [diagonal lower bound](DIAGONAL-LOWER.md)
@@ -20,3 +20,15 @@ g++ -std=c++20 -O3 -fsanitize=undefined -fno-sanitize-recover=all verify_local.c
 ```
 
 The widened local checker was independently replayed under UBSan: 4,014,073 calls, maximum depth 35; 61,511 inactive, 275,862 strict-score, and 1,669,664 derivative leaves. External peer review is not claimed.
+
+## Final 50-decimal evaluation
+
+See [coarse localization](DIAGONAL-LOCALIZATION.md), [fine localization](DIAGONAL-FINE.md), [Hessian certificate](DIAGONAL-HESSIAN.md), [integrated independent audit](DIAGONAL-AUDIT.md), and [independent physical-price and Hessian cross-check](DIAGONAL-CROSS-AUDIT.md).
+
+```sh
+set -o pipefail
+python3 -B verify_diagonal_localization.py
+g++ -std=c++20 -O3 -fsanitize=undefined -fno-sanitize-recover=all verify_mvt.cpp -o verify_mvt
+OPENBLAS_NUM_THREADS=1 python3 -B verify_mvt.py | ./verify_mvt
+python3 -B verify_diagonal_hessian.py
+```
