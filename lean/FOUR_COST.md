@@ -1,10 +1,10 @@
-# Four-cost counterexample in Lean
+# Four costs in Lean: counterexample and family lower bound
 
 Branch `lean-four-cost-counterexample`, stacked on `lean-end-to-end-three-cost`.
-Source of the mathematics: `../four-cost/PROOF.md` §3. Only the four-cost case is
+Source of the mathematics: `../four-cost/PROOF.md` §1–3. Only the four-cost case is
 covered; five or more costs, general distributions and rates are out of scope.
 
-## What is proved
+## The counterexample
 
 `Bellam4Model.lean` defines a seller with `k` cost points (`BellamK.Seller k`), the
 same buyer-offer game as the three-cost files (the seller accepts when the offer
@@ -34,23 +34,65 @@ with `ρw = 4778825234814511301338273 / 5702914156402129919923873 ≈ 0.837962`.
 All three depend only on `propext, Classical.choice, Quot.sound`. All arithmetic
 is exact (`norm_num`, `linarith`, `nlinarith` over ℚ-literals); no decimals.
 
-## What is not proved yet
+## The Appendix B family lower bound
 
-The comparison with the paper's four-cost value needs the other side of PROOF.md:
+`Bellam4Family.lean` formalizes PROOF.md §1–2 in the same trade model.
 
-* **Family lower bound** (PROOF.md §1–2): for the Appendix B seller
-  parameterization and *every* weight vector on the four buyer values `w, c, d, H`,
-  some reserve gives ratio `≥ 419/500`. This needs the polynomial certificate (P)
-  on `[0,1]^4`, the best-response classification at the four reserves, the
-  `Z₀, Z₁, Z₂` algebra including the coefficient-dropping induction, and
-  averaging over the randomized reserve. Status: see the section below, which
-  lists the files and lines that exist.
+* `BellamK.Fam.Par`: parameters `w c d H` with `0 ≤ w < c < d < 1 < H`.
+* `Par.seller`: costs `0, c, d, 1` with cumulative probabilities
+  `F₁ = (H-1)/(H-w)`, `F₂ = (H-1)/(H-c)`, `F₃ = (H-1)/(H-d)`, `F₄ = 1`.
+* `Par.buyer π`: weight `π i` on the values `w, c, d, H`. The weights are
+  **arbitrary** (nonnegative, summing to one, zeros allowed); they are not the
+  paper's equalizing weights.
+* `famValue = ⨅ P, ⨅ π, ⨆ R ≥ 0, ⨅ σ best response, Wel / Wfb`, with the same
+  adverse-tie infimum over best-response selections as `guarantee`.
+
+The proof has these parts (all files compile with no `sorry`):
+
+| File | Content |
+|---|---|
+| `Bern4Defs.lean` | the polynomial (P) of PROOF.md §1 |
+| `Bern4Boxes.lean` | 83 Bernstein boxes (degrees `(5,4,3,4)`, depth ≤ 20), each checked by `decide +kernel` |
+| `Bern4Identity.lean` | `Ppoly_nonneg`: (P) ≥ 0 on the closed cube `[0,1]^4` |
+| `Bellam4Alg.lean` | `Z₀, Z₁, Z₂`, `ineq_one` (inequality (1), with the coefficient-dropping induction), `Z₀ ≤ Z₁ ≤ Z₂ ≤ 1`, the loss bound of buyer `d` |
+| `Bellam4Family.lean` | the family model, the coordinate identities, best responses at the four reserves `0, (t+c)/2, (c+d)/2, (d+1)/2`, averaging, and the measure-level statements |
+
+The best-response lemmas cover every best response, so they hold under the adverse
+tie rule and under any other: `wel_w0`, `wel_c_low`, `wel_d_low`, `wel_d_mid`,
+`wel_H0`–`wel_H3`, and `wel_ge_M` (a buyer never pays more than its value). The
+reserve is chosen by `avg4`: a convex combination is at most its largest term, so one
+of the four deterministic reserves is at least as good as the randomized one.
+
+| Theorem | Statement |
+|---|---|
+| `BellamK.P4.Ppoly_nonneg` | (P) ≥ 0 on `[0,1]^4` |
+| `BellamK.P4.ineq_one` | `p x (a Z₀ + b Z₁ + g Z₂) ≤ 81/500` on `[0,1)^3 × [0,1]` |
+| `BellamK.Fam.Par.family_lower` | for every `P` and weights `π`, some `R ≥ 0` gives `ofReal (419/500) * Wfb ≤ Wel` for every best-response selection |
+| `BellamK.Fam.famValue_ge` | `ofReal (419/500) ≤ famValue` |
+| `BellamK.Fam.guarantee_le_famValue` | `guarantee 4 ≤ famValue` (family members are admissible instances) |
+| `BellamK.Fam.separation` | `guarantee 4 ≤ ofReal ρw ∧ ofReal ρw < ofReal (419/500) ∧ ofReal (419/500) ≤ famValue` |
+| `BellamK.Fam.guarantee_lt_famValue` | `guarantee 4 < famValue` |
+
+All of these depend only on `propext, Classical.choice, Quot.sound`.
+
+### How this relates to the paper's ρ₄
+
+The paper's four-cost value uses this seller parameterization and particular buyer
+weights chosen to equalize the reserve regimes. Any fixed choice of weights gives a
+value at least `famValue`, because `famValue` takes the infimum over all weights.
+So, reading ρ₄ as an infimum over the same parameters with some weights,
+`γ₄ = guarantee 4 ≤ ρw < 419/500 ≤ famValue ≤ ρ₄`. The last inequality is a remark,
+not a Lean theorem: the equalizing weights are not formalized here.
+
+## What is not proved
+
 * The η-perturbation for other tie rules (PROOF.md §3, last paragraph) is not
-  formalized; everything here is in the adverse tie convention.
-* The exact value of the corrected four-cost guarantee is not claimed.
-
-So the Lean statement proved today is `γ₄ ≤ ρw < 419/500`. The claim
-"below the Appendix B family's value ρ₄" additionally needs `419/500 ≤ ρ₄`.
+  formalized. The counterexample (`guarantee_four_le`) is in the adverse tie
+  convention. The family lower bound holds for every tie rule, since it bounds every
+  best response.
+* The exact value of the corrected four-cost guarantee is not claimed. The
+  counterexample shows only that the true value is below `419/500`.
+* Five or more costs, general seller distributions and rates are out of scope.
 
 ## Reproduce
 
@@ -58,3 +100,8 @@ So the Lean statement proved today is `γ₄ ≤ ρw < 419/500`. The claim
 cd lean
 SKIP_CACHE=1 bash verify_four_cost.sh   # omit SKIP_CACHE where the mathlib cache is reachable
 ```
+
+The script builds `Bellam4Witness` and `Bellam4Family`, prints the statements, checks
+that the seven main theorems depend only on the three standard axioms, and greps for
+`sorry`, `admit` and `axiom`. Building `Bern4Boxes` takes about 4–5 minutes on 4 cores
+and peaks near 9.5 GB of memory (kernel evaluation of the 83 boxes).
