@@ -10,4 +10,4 @@ rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
 
 [[lean_lib]]
 name = "BellamThree"
-roots = ["BellamThree", "BellamCore", "BernBase", "BernBoxes", "BernIdentity", "BellamDeps", "BellamModel", "BellamPointwise", "BellamReserve", "BellamCert", "BellamUpper", "BellamMain","Bellam4Model","Bellam4Witness"]
+roots = ["BellamThree", "BellamCore", "BernBase", "BernBoxes", "BernIdentity", "BellamDeps", "BellamModel", "BellamPointwise", "BellamReserve", "BellamCert", "BellamUpper", "BellamMain","Bellam4Model","Bellam4Witness","Bern4Defs","Bern4Boxes","Bern4Identity","Bellam4Alg"]
