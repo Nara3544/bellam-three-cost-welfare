@@ -52,7 +52,7 @@ The proof has these parts (all files compile with no `sorry`):
 | File | Content |
 |---|---|
 | `Bern4Defs.lean` | the polynomial (P) of PROOF.md §1 |
-| `Bern4Boxes.lean` | 83 Bernstein boxes (degrees `(5,4,3,4)`, depth ≤ 20), each checked by `decide +kernel` |
+| `Bern4Boxes.lean` | 83 Bernstein boxes (degrees `(5,4,3,4)`, depth ≤ 20), each checked by `decide +kernel`. PROOF.md's checker splits coordinates in cyclic order and needs 127 boxes; here the split coordinate is chosen per box, which gives 83. Any subdivision whose leaves all pass proves the same inequality. |
 | `Bern4Identity.lean` | `Ppoly_nonneg`: (P) ≥ 0 on the closed cube `[0,1]^4` |
 | `Bellam4Alg.lean` | `Z₀, Z₁, Z₂`, `ineq_one` (inequality (1), with the coefficient-dropping induction), `Z₀ ≤ Z₁ ≤ Z₂ ≤ 1`, the loss bound of buyer `d` |
 | `Bellam4Family.lean` | the family model, the coordinate identities, best responses at the four reserves `0, (t+c)/2, (c+d)/2, (d+1)/2`, averaging, and the measure-level statements |
