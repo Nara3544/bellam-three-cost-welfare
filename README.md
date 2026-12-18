@@ -2,26 +2,26 @@
 
 Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https://arxiv.org/html/2612.03036v2#A2) and related sharp welfare guarantees for buyer-offering with a reserve.
 
-## Current status
+## Current status: welfare guarantees
 
-| Seller costs allowed | Sharp welfare guarantee | Status and evidence |
+| Seller costs allowed | Welfare guarantee (% of first-best welfare) | Status and evidence |
 | --- | ---: | --- |
 | 3 | 84.96333061% | **Proved.** Matches Bellam’s three-point benchmark. [Proof](PROOF.md) · [Independent audit](AUDIT.md) |
 | 4 | 83.79155771% | **Proved.** The proposed four-point benchmark is too high. [Sharp result](four-cost/SHARP.md) |
 | 5 | 83.06523464% | **Proved.** [Proof and replays](five-cost/README.md) |
 | 6 | 82.57552397% | **Proved.** [Proof and replays](six-cost/README.md) |
 | 7 | 82.22452768680555% | **Proved.** [Sharp result and replays](seven-cost/README.md) |
-| No support restriction | 80.1503735134186% | **Proved.** [Sharp theorem](continuous/global/README.md) · [Extremizer classification](continuous/global/CLASSIFICATION.md) |
+| General distributions | 80.1503735134186% | **Proved.** [Sharp theorem](continuous/global/README.md) · [Extremizer classification](continuous/global/CLASSIFICATION.md) |
 
 Decimals summarize the theorems; the linked proofs define the exact constants. The finite rows mean **at most** the indicated number of seller costs. For two costs, see [Bellam’s original result](https://arxiv.org/html/2612.03036v2#S3.SS2).
 
-**What this resolves about Conjecture 8.** The proposed benchmark is sharp for three costs and is [strictly too high for every finite $k \ge 4$](ALL-K.md). Refuting the proposed finite benchmark does not, by itself, determine its replacement.
+**What this resolves about Conjecture 8.** The proposed value $\rho_3$ is the welfare guarantee for three costs. For every finite $k \ge 4$, the proposed value $\rho_k$ is [strictly above the welfare guarantee](ALL-K.md). For general distributions the welfare guarantee equals $\rho^*$, the value of the example in [Theorem 5 and Section 5](https://arxiv.org/html/2612.03036v2#S5). Refuting the proposed finite benchmark does not, by itself, determine its replacement.
 
 **What remains open here.** This repository does not establish the individual sharp finite values for $k \ge 8$. The asymptotic expansion and eventual staircase structure below do not give an explicit starting support size or replace a proof for any of those individual cases.
 
 ## What is being measured?
 
-Seller costs and buyer values are independent and nonnegative, with finite means and positive expected first-best welfare. For each pair of distributions, choose the deterministic reserve that gives the best expected welfare, then take the worst case over distribution pairs. Welfare is the value of the final owner, including the seller when no trade occurs. The ratio is not profit, trade probability, or gains-from-trade divided by first-best gains-from-trade. The linked statements specify the buyer tie convention; attainment and uniqueness statements use adverse welfare ties unless otherwise stated.
+Seller costs and buyer values are independent and nonnegative, with finite means and positive expected first-best welfare. For each pair of distributions, choose the deterministic reserve that gives the best expected welfare, then take the worst case over distribution pairs. Following Section 2, we compare expected welfare $W_r(F,G)$ to first-best welfare $W^*(F,G)$. The final owner's value counts toward welfare, including the seller's cost when no trade occurs. The ratio is not profit, trade probability, or gains-from-trade divided by first-best gains-from-trade. The linked statements specify the buyer tie convention; attainment and uniqueness statements break ties against welfare unless otherwise stated.
 
 ## Finite-support structure
 
