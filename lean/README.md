@@ -1,5 +1,9 @@
 # Bellam, three seller costs: the analytic premises of Proposition 11
 
+> **Update (branch `lean-end-to-end-three-cost`).** The economic reduction is now
+> formalized as well; see [END_TO_END.md](END_TO_END.md) and `Bellam3.guarantee3_eq`.
+> The description below is the original scope of `BellamThree.lean`.
+
 This is a Lean 4 proof of the three inequalities required by Proposition 11 in
 [arXiv:2612.03036v2, Appendix B.2](https://arxiv.org/html/2612.03036v2#A2).
 It is an independent research artifact, not a peer-reviewed publication.
