@@ -1,5 +1,5 @@
 import Bellam4Witness
-import Bellam4Family
+import Bellam4Rho
 
 /-! Statements and axioms of the four-cost formalization: the counterexample
 (`guarantee 4 ≤ ρw < 419/500`) and the Appendix B family lower bound
@@ -23,6 +23,12 @@ import Bellam4Family
 #check @BellamK.Fam.guarantee_le_famValue
 #check @BellamK.Fam.separation
 #check @BellamK.Fam.guarantee_lt_famValue
+#print BellamK.Fam.Par.eqMass
+#print BellamK.Fam.rho4
+#check @BellamK.Fam.famValue_le_rhoOf
+#check @BellamK.Fam.counterexample_below_rho4
+#check @BellamK.Fam.counterexample_below_any_rule
+#check @BellamK.Fam.ρw_decimals
 
 #print axioms BellamK.W4.witness_upper
 #print axioms BellamK.guarantee_four_le
@@ -31,3 +37,6 @@ import Bellam4Family
 #print axioms BellamK.Fam.famValue_ge
 #print axioms BellamK.Fam.separation
 #print axioms BellamK.Fam.guarantee_lt_famValue
+#print axioms BellamK.Fam.counterexample_below_rho4
+#print axioms BellamK.Fam.counterexample_below_any_rule
+#print axioms BellamK.Fam.ρw_decimals

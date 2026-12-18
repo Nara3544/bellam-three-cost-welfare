@@ -52,10 +52,10 @@ repository's Python checks, not from Lean.
 
 Notes for readers:
 
-* Selections `σ` need not be measurable. For a non-measurable `σ`, `∫⁻` is the
-  lower integral, which can only lower welfare, so this makes the lower bound
-  stronger. The upper-bound selection uses `Classical.choose` off the three
-  atoms; its measurability is not proved and is not needed for the statement.
+* Selections `σ` need not be measurable in the statement. `BellamTies.lean` shows this
+  changes nothing: the infimum over selections equals the Lebesgue integral of the
+  adverse-tie welfare (`iInf_Wel_eq`), which is a measurable function, attained by a
+  measurable selection. See "Ties and the paper's expected welfare" below.
 * `σ` must be a best response at every value, not only almost everywhere.
   This is harmless because best responses exist for every value
   (`exists_best_response`).
@@ -63,6 +63,27 @@ Notes for readers:
   set `v < 0`.
 * No supremum or infimum is assumed to be attained: the lower bound produces an
   explicit reserve, and the upper bound works with every `ρ > ρ₃`.
+
+## Ties and the paper's expected welfare (`BellamTies.lean`)
+
+The paper's expected welfare under adverse ties is `E[min over best responses of welfare]`.
+`BellamTies.lean` proves that this is what `guarantee3` measures.
+
+| Lean | Statement |
+|---|---|
+| `cands S R` | five candidate actions: opt out, or offer `max R x` for `x ∈ {R, c₀, c₁, c₂}` |
+| `exists_cand_same` | every best response has a candidate best response with the same acceptance set, hence the same welfare |
+| `bestResponse_iff_cands` | a feasible action is a best response iff no candidate earns more |
+| `advIdx`, `advSel` | the welfare-minimizing candidate best response, first in a fixed order of the five |
+| `measurable_advIdx` | `v ↦ advIdx S R v : Fin 5` is measurable |
+| `measurable_advWel` | the adverse welfare `v ↦ welfare v (advSel S R v)` is measurable |
+| `advSel_best`, `advWel_le` | `advSel` is a best response, and its welfare is at most that of **every** best response |
+| `iInf_Wel_eq` | `⨅ σ (best responses), Wel S μ σ = ∫⁻ v, ofReal (advWel S R v) ∂μ` |
+| `guarantee3_eq_adverse` | `guarantee3 = ⨅ S μ, ⨆ R ≥ 0, (∫⁻ ofReal (advWel S R v) ∂μ) / Wfb S μ` |
+
+So the minimum over the (possibly infinite) set of best responses is attained among
+finitely many candidates, the choice is measurable, and the lower integral in `Wel` is
+an ordinary Lebesgue integral of a measurable function at the adverse selection.
 
 ## Proof map
 
@@ -90,10 +111,10 @@ cd lean
 bash verify_end_to_end.sh            # or SKIP_CACHE=1 when the mathlib cache host is unreachable
 ```
 
-The script prints the toolchain versions, runs `lake build BellamMain`, the
+The script prints the toolchain versions, runs `lake build BellamMain BellamTies`, the
 existing `Audit.lean`, and `EndToEndAudit.lean`, checks that the four main
-theorems depend only on `[propext, Classical.choice, Quot.sound]`, and greps for
-`sorry`, `admit` and `axiom`. The original `bash verify.sh` still checks
+theorems and the five tie theorems depend only on `[propext, Classical.choice, Quot.sound]`,
+and greps for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by` and `unsafe`. The original `bash verify.sh` still checks
 `prop11_premises`. Toolchain: Lean 4.24.0, mathlib `f897ebcf72cd` (v4.24.0).
 
 ## Not covered

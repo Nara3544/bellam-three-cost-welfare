@@ -1,4 +1,4 @@
-# Four costs in Lean: counterexample and family lower bound
+# Four costs in Lean: counterexample, family lower bound and comparison with ρ₄
 
 Branch `lean-four-cost-counterexample`, stacked on `lean-end-to-end-three-cost`.
 Source of the mathematics: `../four-cost/PROOF.md` §1–3. Only the four-cost case is
@@ -75,14 +75,35 @@ of the four deterministic reserves is at least as good as the randomized one.
 
 All of these depend only on `propext, Classical.choice, Quot.sound`.
 
-### How this relates to the paper's ρ₄
+### Direct comparison with the paper's ρ₄ (`Bellam4Rho.lean`)
 
-The paper's four-cost value uses this seller parameterization and particular buyer
-weights chosen to equalize the reserve regimes. Any fixed choice of weights gives a
-value at least `famValue`, because `famValue` takes the infimum over all weights.
-So, reading ρ₄ as an infimum over the same parameters with some weights,
-`γ₄ = guarantee 4 ≤ ρw < 419/500 ≤ famValue ≤ ρ₄`. The last inequality is a remark,
-not a Lean theorem: the equalizing weights are not formalized here.
+`rho4` is Bellam's four-cost value written in Lean: the worst case over the Appendix B
+family with `0 < w < c < d < 1 < H` of the best deterministic reserve's welfare ratio,
+adverse ties, with the buyer masses that equalize the reserve regimes. The masses are those
+of `ALL-K.md` (1) for `k = 4`, in coordinates with `H = 1` (`Par.eqMass`):
+`b_H = 1`, `b_d = x g / D`, `b_c = x b / C`, `b_w = x a (1 + b · b_d) / A`.
+
+| Theorem | Statement |
+|---|---|
+| `BellamK.Fam.counterexample_below_rho4` | `guarantee 4 ≤ ρw ∧ ρw < 419/500 ∧ 419/500 ≤ rho4 ∧ guarantee 4 < rho4` |
+| `BellamK.Fam.counterexample_below_any_rule` | the same `ρw < 419/500 ≤ rhoOf π` for **every** rule `π` giving probability weights on `w, c, d, H` |
+| `BellamK.Fam.famValue_le_rhoOf` | `famValue ≤ rhoOf π` for every such rule |
+| `BellamK.Fam.ρw_decimals` | `0.837961 < ρw < 0.837962` (Bellam: "about 0.837962") |
+
+The comparison is exact: no decimals or numerical optimization enter it, and
+`ρw = 4778825234814511301338273 / 5702914156402129919923873`. The proof is light. It only
+needs `famValue_ge` and the fact that the equalizing masses are nonnegative weights, so
+it reuses the built Bernstein certificate and does not re-run it.
+
+Two points of scope:
+
+* The paper's text was not available to this session (arXiv was blocked). The equalizing
+  masses are taken from this repository's `ALL-K.md` §1, which states the paper's
+  interpretation and its ancillary `family.py`. `counterexample_below_any_rule` covers any
+  other reading of the weights.
+* `rho4` is stated as the best-reserve ratio of the equalized instance. The paper's closed
+  form `B/(B+L)` for that ratio (that the equalized loss is the minimum over reserves) is
+  not formalized. Nor is the decimal `ρ₄ = 0.838336`; only `ρ₄ ≥ 419/500 = 0.838` is proved.
 
 ## What is not proved
 
@@ -101,7 +122,7 @@ cd lean
 SKIP_CACHE=1 bash verify_four_cost.sh   # omit SKIP_CACHE where the mathlib cache is reachable
 ```
 
-The script builds `Bellam4Witness` and `Bellam4Family`, prints the statements, checks
-that the seven main theorems depend only on the three standard axioms, and greps for
-`sorry`, `admit` and `axiom`. Building `Bern4Boxes` takes about 4–5 minutes on 4 cores
+The script builds `Bellam4Witness`, `Bellam4Family` and `Bellam4Rho`, prints the statements, checks
+that the ten main theorems depend only on the three standard axioms, and greps for
+`sorry`, `admit`, `axiom`, `native_decide`, `implemented_by` and `unsafe`. Building `Bern4Boxes` takes about 4–5 minutes on 4 cores
 and peaks near 9.5 GB of memory (kernel evaluation of the 83 boxes).
