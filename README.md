@@ -2,7 +2,7 @@
 
 Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https://arxiv.org/html/2612.03036v2#A2) and related sharp welfare guarantees for buyer-offering with a reserve.
 
-## Results at a glance
+## Current status
 
 | Seller costs allowed | Sharp welfare guarantee | Status and evidence |
 | --- | ---: | --- |
@@ -13,9 +13,11 @@ Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https
 | 7 | 82.22452768680555% | **Proved.** [Sharp result and replays](seven-cost/README.md) |
 | No support restriction | 80.1503735134186% | **Proved.** [Sharp theorem](continuous/global/README.md) · [Extremizer classification](continuous/global/CLASSIFICATION.md) |
 
-Decimals summarize the theorems; the linked proofs define the exact constants. This table is an index of the main results, not a list of every known finite case.
+Decimals summarize the theorems; the linked proofs define the exact constants. The finite rows mean **at most** the indicated number of seller costs. For two costs, see [Bellam’s original result](https://arxiv.org/html/2612.03036v2#S3.SS2).
 
-The benchmark in Conjecture 8 [fails for every finite number of costs from four onward](ALL-K.md). That separation by itself does not identify the corrected sharp guarantees.
+**What this resolves about Conjecture 8.** The proposed benchmark is sharp for three costs and is [strictly too high for every finite $k \ge 4$](ALL-K.md). Refuting the proposed finite benchmark does not, by itself, determine its replacement.
+
+**What remains open here.** This repository does not establish the individual sharp finite values for $k \ge 8$. The asymptotic expansion and eventual staircase structure below do not give an explicit starting support size or replace a proof for any of those individual cases.
 
 ## What is being measured?
 
