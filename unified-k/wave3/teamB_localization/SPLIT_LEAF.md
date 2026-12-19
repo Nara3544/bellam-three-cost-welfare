@@ -105,3 +105,27 @@ Run python3 -B verify_split_joint.py for the upstream odds
 and cap, then python3 -B verify_split_leaf.py. The latter
 prints PASS 287, PASS 247 and PASS 301. The numerical tests
 check scalar inequalities, not the derivation of (1).
+
+## Resolution of the six review points
+
+1. Put δ=d/X, z_v=T_v/X and g_v=G_v/X. Then
+   δ/(K z_v)=h/T_v and δ g_v/(K z_v²)=h G_v/T_v².
+   Differentiating g_v(K−δ/z_v) gives precisely the bracket
+   in (1) times Kℓ_v, plus −δ' g_v/z_v for the leaf weights.
+2. By definition t₀=Σ_{i=1}^r f_i(1−c_i)/q. This is at least
+   (F_r−q)(1−c_r)/q=Y_r−(1−c_r)=c_r−s₀.
+3. Bypassing rank one means r>1. Inactivity means s₀≤h.
+   They are distinct. Here s₀>h and the high parent retains
+   every edge through r at s₀, including when r>1. Its
+   contribution is always 1−h/s₀−ht₀/s₀².
+4. For the true quantities H≥Z follows from Σwv=Z and v≤1.
+   First decrease h to l at fixed true H,Z, which increases
+   (Z−hH)/(1−h). Only then enlarge Z and decrease H.
+   This proves the bound even if the box endpoints reverse
+   the order of Z and H. No sampled behavior is needed.
+5. In the code s is the *lower box endpoint* and S the upper.
+   A lower h bound above the lower endpoint does not exclude
+   all points in the box. Only the upper endpoint test is used.
+6. Y_i≤Y_r for all positive i is the defining maximum in
+   the first paragraph. The choice of the smallest maximizer
+   gives strict inequality for earlier positive ranks.
