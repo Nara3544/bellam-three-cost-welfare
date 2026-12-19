@@ -36,6 +36,6 @@ if __name__ == '__main__':
         for key in ('K_upper_lo_str','K_upper_hi_str'):
             rows = list(margins(s,Q(d[key])))
             least = min(max(row.values()) for row in rows)
-            if least <= 0 or len(rows) != k-2:
+            if least < 1 or len(rows) != k-2:
                 raise ValueError(k,key,rows)
             print(k,key,*(max(row,key=row.get) for row in rows),least*100//1)

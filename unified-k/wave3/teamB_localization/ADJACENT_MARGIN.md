@@ -43,3 +43,8 @@ witnesses at both odds bracket ends the minimum over j of the left
 side of (1) divided by pⱼ exceeds 4. These are checks of algebra
 and margins only. The witnesses are not assumed stationary.
 A uniform proof of (1) is still needed.
+
+The zero total adjoint is used only in the analytic implication
+at a minimizer. The integrated estimates and global parameter
+subdivision for this local problem appear in PREFIX_INTEGRAL.md
+and HYBRID_BOX.md.

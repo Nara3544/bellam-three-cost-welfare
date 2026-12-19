@@ -89,3 +89,10 @@ Indeed in Bⱼ of ADJACENT_MARGIN the coefficient of p is at least
 l−h=b(1−h) at every common nonroot. The slope is at least δ/D².
 Summing these formerly discarded terms gives the stated improvement
 since the suffix moment bounds W−e from below.
+
+Run Python 3.12 -B verify_prefix_integral.py to check the base
+estimate (22 cases), the strengthened estimate (28) and its
+HYBRID_BOX covariance-loss extension (8) against exact adjacent
+bounds. These inequalities do not assume stationarity. The use
+of zero total adjoint at a minimizer is analytic, not a numerical
+assertion about these rational witnesses.

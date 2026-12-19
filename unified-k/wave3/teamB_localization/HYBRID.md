@@ -79,3 +79,7 @@ The code uses a degree-31 positive atanh truncation. In the late
 test with negative z the smaller term is zH, so the log lower
 bound does not reverse the conclusion. The examples need not be
 stationary and these checks concern the scalar inequalities alone.
+
+The radial and scale stationarity steps above are analytic at
+minimizers only. The standalone uniform coverage argument is in
+HYBRID_BOX.md and LOCAL_THEOREM.md.
