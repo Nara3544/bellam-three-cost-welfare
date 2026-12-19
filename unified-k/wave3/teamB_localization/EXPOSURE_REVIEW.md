@@ -14,14 +14,14 @@
 
 - seller cost と buyer value は独立・非負・有限平均で、first-best welfare は正である。reserve `R≥0`、bid `p≥R`、受理確率は `F(p)=Pr(C≤p)`、利潤は `(v-p)F(p)` である。
 - adverse tie は利潤最大化行動のうち受理確率最小のものを選び、最大利潤が零なら opt out を選ぶ。したがって (1) の等号では `c_j` が higher bid より選ばれ、`R=v` では opt out になるという本文の使い方は正しい。
-- welfare は最終所有者の価値であり、取引不成立時には seller cost も計上する。 gains-from-trade だけの比ではない。本文の「untraded cost が下がれば welfare が下がる」「`v=c_j` で moved rank が取引されれば welfare `v` は旧 no-trade cost に等しい」という記述は、この規約と整合する。
+- welfare は最終所有者の価値であり、取引不成立時には seller cost も計上する。gains-from-trade だけの比ではない。本文の「untraded cost が下がれば welfare が下がる」「`v=c_j` で moved rank が取引されれば welfare `v` は旧 no-trade cost に等しい」という記述は、この規約と整合する。
 - `D=W*`、`L_R` を期待 loss、`λ=1-γ_k` とすれば、最小化問題は全 `R` で `L_R≥λD` となる worst case を扱う。費用を下げて `D` が減り `L_R` が減らないなら loss 比は増え、welfare guarantee は下がるという本文の矛盾の向きも正しい。
 
 高値を 1 にする共通スケーリングは bid・reserve・cutoff を同じ倍率で写し、利潤順序、adverse tie、welfare 比を保つ。`c_0=0` の正規化では、finite-support の original mean と prover の shifted mean `M` は一致する。
 
 ## 2. Finite exposure の証明
 
-[EXPOSURE.md:3-37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md:3) の中心主張を、費用 `c_j` を `c_j-η` に移す変更について 型ごとに再導出した。
+[EXPOSURE.md:3-37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md:3) の中心主張を、費用 `c_j` を `c_j-η` に移す変更について型ごとに再導出した。
 
 1. **`v>c_j`。** (1) を満たす buyer がいないという仮定から、各 supported `v` について、ある `l>j` が旧 bid `c_j` に厳密に勝つ。有限台なので、十分小さい `η` でこの厳密優位は `(v-c_j+η)F_j` に対しても保たれる。変更 bid `p∈[c_j-η,c_j)` は新受理確率 `F_j` を持ち、その利潤は高々 `(v-c_j+η)F_j` なので、feasible なら同じ higher bid に厳密に支配される。旧最適 bid が変更区間にあったとすると、新利潤は旧利潤より大きく、higher bid は新利潤にも厳密に勝つので旧最適性に矛盾する。旧 bid `c_j` も同様に排除される。よって新旧の最適行動は不変 bid の間で一致し、trade rank は変わらない。first best は `v>c_j` で不変なので、loss は減らない。
 2. **`v<c_j`。** `η<c_j-v` なら moved cost も変更 bid も依然として `v` より高く、正利潤の変更 bid はない。moved rank は取引されず、実現 welfare と first best がともに `f_jη` だけ下がるので、loss は変わらない。
@@ -35,7 +35,7 @@
 
 このとき moved positive cost は最小 supported buyer value より厳密に低い。[SUPPORT.md §3](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/SUPPORT.md) の点ごとの比較は、固定 seller の canonical reserve law と worst buyer の tightness から得られる正の下界と、全 reserve での `L_R≥λD` だけを使うので、有限 `k` の attaining pair にも適用できる。最小 buyer value 未満の cost を 0 にまとめれば台は高々 `k-1` で、specific pair の best ratio は `γ_k` 以下である。ゆえに `γ_{k-1}≤γ_k` となり、ADJACENT の `γ_k<γ_{k-1}` に矛盾する。この support 削減の向きも正しい。
 
-**明示すべき細部:** `η` には、cost order を保つ gap、`D'>0`、有限個の厳密利潤 gap、および `v=c_j` 用の上界も一括して課す必要がある。本文の「sufficiently small η」で充足可能だが、最初の `η` の文だけではこれらの条件がすべて見えない。
+**η についての補足:** `η` には、cost order を保つ gap、`D'>0`、有限個の厳密利潤 gap、および `v=c_j` 用の上界も一括して課すと明確である。本文の「sufficiently small η」で充足可能だが、最初の `η` の文だけではこれらの条件がすべて見えない。
 
 ## 3. One-high buyer からの帰結
 
@@ -60,7 +60,7 @@ prover の記法を明示的に補うと、`q=f_0`、`P_i=q/F_i`、`Y_i=(1-c_i)/
 
 ## 4. Canonical tree と penultimate hole
 
-[finite-support/THEOREM.md (F)](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) の再帰では、子 cutoff は親 value より厳密に低い cost 以下なので、子孫 value は branch の第一 child value 以下に留まる。高値では `θ_1(1)≤...≤θ_m(1)` である。したがって、`[c_j,c_l)` の全 bid が高値で `≥c_l` の bid に負けるなら、`R>c_j` で `c_l` を miss する最適 bid は存在せず、`θ_l(1)≤c_j` である。rank `≤l` の first-level branch とその子孫はすべて `≤θ_l(1)≤c_j` なので、bypassed `j` の exposing low buyer は rank `>l` の branch に限定されるという推論は正しい。
+[finite-support/THEOREM.md (F)](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) の再帰では、子 cutoff は親 value より厳密に小さい cost 以下なので、子孫 value は branch の第一 child value 以下に留まる。高値では `θ_1(1)≤...≤θ_m(1)` である。したがって、`[c_j,c_l)` の全 bid が高値で `≥c_l` の bid に負けるなら、`R>c_j` で `c_l` を miss する最適 bid は存在せず、`θ_l(1)≤c_j` である。rank `≤l` の first-level branch とその子孫はすべて `≤θ_l(1)≤c_j` なので、bypassed `j` の exposing low buyer は rank `>l` の branch に限定されるという推論は正しい。
 
 `m≥3`、`j=m-2` の場合、rank `m-1` の contact と bypass から `Y_j<Y_{m-1}` が出る（higher rank は `m-1,m` のみで、`Y_{m-1}≥Y_m` を使う）。よって `θ_{m-1}(1)≤c_j` で、露出可能な branch は rank `m` だけになる。top branch の canonical root `u` は `u≤b<c_m` を満たす。
 
@@ -68,7 +68,7 @@ prover の記法を明示的に補うと、`q=f_0`、`P_i=q/F_i`、`Y_i=(1-c_i)/
 - `u≤c_j` なら root も子孫も expose できない。
 - 残る `c_j<u≤V_j` では root 自身が (1) を満たす。
 
-canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prover の正規化では `n_K(u)=n_K(b)=ψ_K(u)` である。各 maximizer が worst buyer を与えるという ADJACENT §2 の等号時の cancellation を使えば、すべての maximizing choice に同じ制約が適用できる。 したがって、`min(b,V_j)<t≤b` で `ψ_K(t)<n_K(b)`、および `n_K(c_j)<n_K(b)` が従う。後者で earlier equal maximum を選べるのは、positive canonical maximum が達成されることと、top branch が expose buyer を持つことから `n_K(b)>0` であることによる。
+canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prover の正規化では `n_K(u)=n_K(b)=ψ_K(u)` である。各 maximizer が worst buyer を与えるという ADJACENT §2 の等号時の cancellation を使えば、すべての maximizing choice に同じ制約が適用できる。したがって、`min(b,V_j)<t≤b` で `ψ_K(t)<n_K(b)`、および `n_K(c_j)<n_K(b)` が従う。後者で earlier equal maximum を選べるのは、positive canonical maximum が達成されることと、top branch が expose buyer を持つことから `n_K(b)>0` であることによる。
 
 最後に、envelope が `b` まで狭義増加なら maximizer は `u=b` に限られ、`b≤V_j` である。(1) を buyer value `b`、`l=m-1` で書くと
 
@@ -80,11 +80,11 @@ canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prov
 
 も代数的に一致する。狭義増加は追加仮定であり、unordered seller について ordered-strip theorem から導いたものではないという本文の留保は必要かつ正しい。
 
-## 5. 採用前の必須明示とスコープ
+## 5. 最新版で確認した補完と残るスコープ
 
-1. **対象 `K` を固定すること。** 本レビューは minimizing pair の `τ=γ_k`、`λ=1-γ_k`、`K=τ/λ` における等号 canonical envelope として検証した。本文では、これが PREFIX_REDUCTION の strict high violation (`γ_k<τ`) と混同されないよう明示する。前者の等号 canonical test と後者の `S>1` witness は同じ記号でも主張が違う。
-2. **記法を自己完結させること。** `M,E,a_i,P_i,q,Y_i,K,n_K,ψ_K,θ_i`、および “high contact”“bypassed” を定義または正確な参照で固定する。特に `b` はここでは low value の上界 `θ_m(1)` であり、他の文書の最小 buyer value `b` と混同しない。
-3. **Canonical endpoint と正値性を書くこと。** `n_K(b)>0`、positive maximum の達成、cost endpoint での `Ψ` の左右の約束、および「すべての maximizing choice が worst buyer」の等号時根拠を明示する。これらは上で確認した論証を完成させるために必要な前提である。
+1. **対象 `K` と記法は補完済み。** 最新版は minimizing pair の `τ=γ_k`、`λ=1-γ_k`、`K=τ/λ` を明示し、`θ_i=T_i`、`n_K=N/λ`、`ψ_K=Ψ/λ`、`P_i=q/F_i`、`Y_i=(1-c_i)/P_i`、high contact と bypass を定義している。本レビューはこの等号 canonical envelope として検証した。PREFIX_REDUCTION の strict high violation (`γ_k<τ`) の `S>1` witness と混同してはならない。
+2. **Canonical の正値性と maximizer も補完済み。** 追加された high equality `Σ f_i(1-c_i)n_K(θ_i(1))=1` は、ADJACENT §2 の `ΣΔ_i(H)N(T_i(H))=λH` を `H=1`、`N=λn_K` で正規化したものである。`θ_i(1)≤b`、`n_K` の非負性と単調性から、`n_K(b)=0` なら左辺が零になるので `n_K(b)>0` が従う。positive cost で preceding interval の値を使う約束、upper semicontinuity と零への発散による positive maximum の達成、各 maximizer が (E) を満たすこと、および等号時の cancellation で worst buyer を得ることも、finite-support (C)–(F) と ADJACENT §2 に整合する。
+3. **残る編集上の推奨。** `η` には、cost order を保つ gap、`D'>0`、有限個の厳密利潤 gap、および `v=c_j` 用の上界を一括して課すと読みやすい。本文の「sufficiently small η」で充足可能であり、反例が見つかったという意味ではない。
 4. **クレームを広げないこと。** 本文は nonterminal hole の存在を排除せず、unordered seller の狭義増加も主張していない。この限界は維持すべきである。外部定理の証明・形式化・数値証明をこのレビューが追加で保証するものでもない。
 
 ## 補助チェック（証明の代替ではない）
@@ -93,4 +93,4 @@ Python の `Fraction` による決定論的乱数 seller で、adverse optimal b
 
 ## 結論
 
-**数学的な中心は条件付きで採用できる。** ただし、対象 `K` と canonical の等号・端点条件を明示しないまま、厳密で自己完結した証明済み定理として引用すべきではない。非終端 hole の不存在や unordered seller の envelope 狭義増加を、この文書から読み取ることもできない。
+**最新版の数学的な中心は採用できる（参照定理を前提）。** 対象 `K`、記法、canonical の等号・正値性・端点条件は本文で補完済みである。非終端 hole の不存在や unordered seller の envelope 狭義増加を、この文書から読み取ることはできない。
