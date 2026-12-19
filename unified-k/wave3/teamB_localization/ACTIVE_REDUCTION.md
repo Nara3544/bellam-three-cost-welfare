@@ -38,7 +38,7 @@ This route does not use GAP_CONTACT's additional contact
 conclusion, HYBRID_BOX's local subdivision result, or the
 earlier large-k switch analysis. It does use the scalar
 derivations specifically cited in the component notes.
-CHORD_WITNESS and BANDED_STARTUP give full activation for k≥6001, so the remaining case
-is inactive extremizers for 8≤k≤6000
+FINITE_GAP and CHORD_WITNESS give full activation for k≥3601, so the remaining case
+is inactive extremizers for 8≤k≤3600
 in the stated range. A finite grid regression or a partial
 set of slices is insufficient for step 3.
