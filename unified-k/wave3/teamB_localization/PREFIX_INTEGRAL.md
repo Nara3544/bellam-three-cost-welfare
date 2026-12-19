@@ -76,3 +76,16 @@ test's left side by retaining that first left rectangle exactly.
 Finally the factor 1+G−rH multiplying b P/D alone may be replaced
 by 1+T+T²/4−U log(1+T/U) by the suffix bound of HAZARD_ROWS
 at rank j+1, since the unpaired term comes only from Bⱼ.
+
+## Retaining the terminal nonroot slopes
+
+Use T,U from the previous paragraph. In its improved test replace
+G−rH by A−rH and T+T²/4−U log(1+T/U) by T−U log(1+T/U)
+by the exact suffix moment of HAZARD_ROWS. Also add to the LHS
+
+    P b δ [(1+U) log(1+T/U) − T] / D².
+
+Indeed in Bⱼ of ADJACENT_MARGIN the coefficient of p is at least
+l−h=b(1−h) at every common nonroot. The slope is at least δ/D².
+Summing these formerly discarded terms gives the stated improvement
+since the suffix moment bounds W−e from below.

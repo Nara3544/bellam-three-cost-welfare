@@ -74,3 +74,13 @@ Here W≥log(1+t/U), and e can use the suffix upper bound above.
 This is a fourth scalar test in HYBRID.md, with j here the
 rank immediately after the prefix there. Unlike the late test,
 it retains explicit dependence on b even at fixed prefix sum.
+
+### Exact suffix moment
+
+In fact e=t−U W. Indeed in the suffix tree the normalized
+denominator at each nonroot is U+l plus the sum of its outgoing
+edge gains. Multiply by its weight and sum: all deeper incoming
+flows cancel their parent outgoing flows, leaving precisely t
+from root edges. Consequently e≤t−U log(1+t/U) and
+W−e≥(1+U)log(1+t/U)−t. This also holds for the full tree
+with t=A, U=r. Use these improvements in (2) and (3).
