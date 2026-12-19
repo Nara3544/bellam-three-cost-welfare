@@ -51,3 +51,18 @@ of the scalar minorant. Compile verify_weighted.cpp as indicated
 on its first line. The central run returned PASS 162769109.
 The earlier verify_tied.cpp alone hit its width guard at
 (.3781418800,.0388098452,.0285337456,1.9221555889,1.2855377197).
+
+## Dependence on the shared maximum
+
+The central check uses STRICT_RECORD first, so the hypothesis
+of a weak first maximum forces a tie with a later positive rank.
+Only then does FINITE_GAIN give the forced child at c and allow
+the bonus. In code the bonus replaces the bracket containing
+S−a, rather than being added to that bracket: s²/2≥L−a leaves
+at least L−S before applying the completed square. Removing
+the bonus did not certify the central interval (WEIGHTED_REVIEW).
+
+For the deeper denominator bound, monotonicity of E gives
+E(v)/(qx)≤E(1)/(qx). The zero and first atoms at one contribute
+1/x+u=1+R, and all suffix atoms together contribute a. This
+proves the bound even below cost steps or at a tied cutoff.
