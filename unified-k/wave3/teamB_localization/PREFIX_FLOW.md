@@ -77,3 +77,17 @@ for exactly four live ranks under the inherited hypotheses.
 The first two checkers are optional experiments, unnecessary
 for this conclusion. An extension to 55/64 hit the width guard
 near (p,Q,b,Δ)=(.102014,.859374,.068620,.023375).
+
+## Verification details after review
+
+By LIVE_BLOCK, L_v=E(v)/F is a sum of positive parts. Only the
+zero cost contributes for v<c. Prefix descendants satisfy v≤b,
+so monotonicity gives L_v≤E(b)/F=b−μ. The rounded shift is
+an admissible choice satisfying s²≥2AΔ and s≤z when the test
+runs. No monotonicity in the shift is needed.
+
+The lower bands use PREFIX_SPREAD, GEOMETRIC_WEIGHT,
+CHARGED_WEIGHT, DEEP_WEIGHT and QUADRATIC in succession.
+The optional gain and flow runs hit the width guard near
+Q=.812499 and Q=.828124 respectively. Only the combined
+weight run is used for the interval above 3/4.
