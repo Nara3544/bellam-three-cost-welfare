@@ -75,3 +75,9 @@ For κ=91/20 the last denominator is at most
 using AM-GM. Use the same lower a as above. This supplies
 an additional charge in verify_mean_weight.py, taken in
 maximum with the score-based charge, never added to it.
+
+Run python3 -B verify_mean_weight.py. PASS 22519 followed by
+PASS weight 10461 covers 59/100≤Q≤119/200. Thus every inactive
+attaining seller for k≥8 has Q>119/200. The wider exploratory
+run over [117/200,3/5] stopped unresolved near t=.268,
+Q=.600, b=.0775, so it provides no exclusion at 3/5.

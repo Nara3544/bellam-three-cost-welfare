@@ -62,7 +62,7 @@ def reject(box):
         extra=F(int(y*u*u*(1+u/3)*500000),10**6)
     return False
 
-todo=[((F(9,40),F(11,10)),(F(117,200),F(3,5)),(F(0),F(31,100)))]
+todo=[((F(9,40),F(11,10)),(F(59,100),F(119,200)),(F(0),F(31,100)))]
 n=0
 while todo:
     box=todo.pop()
@@ -74,4 +74,4 @@ while todo:
     m=(a+b)/2
     for interval in ((a,m),(m,b)):
         todo.append(box[:i]+(interval,)+box[i+1:])
-print('PASS mean',n)
+print('PASS weight',n)
