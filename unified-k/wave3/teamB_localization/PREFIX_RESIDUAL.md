@@ -55,3 +55,9 @@ price inequality bounds c from above and tests infeasibility.
 All terms denoted by charge use only lower bounds. Every
 iteration uses implications valid at a hypothetical attaining
 seller, not a convergence assumption.
+
+Run Python 3.12 -B verify_prefix_residual.py. The exact checks
+gave PASS 22519 and PASS residual 9555 on [119/200,597/1000].
+The 32 passes are finite bound updates. With MEAN_RADIAL this
+gives Q>597/1000 for k≥8 and l≥2. For l=1 the stronger
+INACTIVE_BYPASS estimate Q>37/50 already applies.
