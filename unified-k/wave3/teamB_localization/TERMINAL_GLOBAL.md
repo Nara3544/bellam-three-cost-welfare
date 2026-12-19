@@ -3,7 +3,9 @@
 Take an attaining seller at k≥8 with the finite one-high buyer of
 continuous/ADJACENT §2, normalized high value 1 and costs 0 through
 c_m as in EXPOSURE. Use K=γ_k/(1−γ_k)≤91/20 by the k=8 witness.
-Assume n(θ₁(1))>0, where n=N_K/λ is the scaled canonical envelope.
+Full high activation means n(θᵢ(1))>0 for every positive rank.
+The cutoffs are nondecreasing in rank since missing a rank implies
+missing every higher rank. Assume n(θ₁(1))>0, where n=N_K/λ is the scaled canonical envelope.
 Then Y_{m−1}=Y_m. No ordering assumption on the earlier ranks is
 needed. This leaves the case of an inactive first high branch open.
 
@@ -92,3 +94,16 @@ and H below by the positive atanh series through degree 51.
 The coefficient of H in (1) is nonnegative. The lower bound on
 D uses Z≥bx. Every surviving box strictly contradicts (2).
 Run python3 -B verify_terminal.py: PASS 6363.
+
+### Unfolding convention
+
+For clarity let L_v=E(v)/q and g_vi=f_i(v−c_i)₊/q.
+At a selected positive node L_v(n_v−K)=−d+Σ_i g_vi n_child.
+A discarded child has constant score zero. Differentiation gives
+L_v n_v' = −d' + (K−n_v)L_v' + Σ_i g_vi' n_child
++ Σ_i g_vi n_child'. Substitute this identity successively into
+the derivative of Σ_i z_i n_child at the root. Every local source
+receives exactly its incoming weight defined above, proving the
+coefficient −H of d'. This also applies to one-sided variations
+when all moving arguments are feasible and the gains have one-sided
+derivatives. It requires no differentiation of the maximizing map.

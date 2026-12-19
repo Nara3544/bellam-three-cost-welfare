@@ -34,14 +34,15 @@ I integral(I a,I r){return a*a/4-r*a/2+r*r*logR(a,r)/2;}
 bool test(I A,I r,I u,I H){
  if(u.l>A.h||u.l>=1)return true;
  I k=I(91)/20,R=r+u,t=(exp1(max(0.,(I(A.l)-u.l).l))/(1-I(u.l))).l;
- I c=(1+r)*t,d=max((sq(A)/2).l,((1+r)*(t-1)-max(A.l,u.l)).l);
+ I c=(1+r)*t,d=max((sq(A)/2).l,((1+r)*(t-1)-A.h).l);
  if(d.l>=(k*r).h||u.l>(H*r).h||A.h<(H*r).l)return true;
  if(!r.l||u.h>=1)return false;
  I g=(A.h+integral(A.h,r.l)-integral(u.l,r.l)).h;
  I kl=((c+d*H)/g).l;
  if(kl.l>k.h)return true;
  I G=((c+d*H)/k).l;
- I ah=A.h,al=max(u.l,(c-1-r-(k*g-c)/H.h).l);
+ I ah=A.h,al=u.l;
+ if(H.l>0)al=max(u.l,(c-1-r-(k*g-c)/H.l).l);
  al=max(al.l,(H*r).l);
  if(ah.h<al.l)return true;
  I th=((k*g+(1+r+A)*H)/((1+r)*(1+H))).h;

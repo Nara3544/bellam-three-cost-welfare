@@ -134,4 +134,7 @@ For (2) use the chord from FIRST_SIGN with β∈[u,A+1] on suffix
 nonroots and correction u/(rR) on first leaves, whose mass is
 at most u(1+e)/r. The final test strictly contradicts (4).
 
-Observed PASS 5981417 including internal boxes.
+Observed PASS 11181047 including internal boxes after review.
+For δ the subtraction uses A_upper. For the upper bound on δ
+from δH≤κg−c the divisor must be H_lower (skip at zero),
+since the numerator is nonnegative at every feasible point.
