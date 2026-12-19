@@ -2,6 +2,11 @@
 
 ## Global inputs
 
+Throughout this note and SHIFT_PRICE, continuous/global/FAMILY.md
+and the unrestricted theorem give Γ>.8015037351341863>.8.
+Thus A=Γ/(1−Γ)>4, as in EFFECTIVE_STARTUP. This justifies
+both the divisor 4 and b−1≤δ/4 in the shifted estimate.
+
 Run python3.12 -B verify_cap4042.py. The proof of S54 with
 K≤4.042 uses the same large-S comparison (18·4.042³<1200).
 The PROJECTED proof uses the new cap in the initial budget,
