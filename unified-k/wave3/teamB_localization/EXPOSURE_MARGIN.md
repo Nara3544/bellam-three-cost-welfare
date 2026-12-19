@@ -101,3 +101,24 @@ fell but the compensated lower bound was nonnegative. The grid
 includes pivots V and all bid profit breakpoints of both sellers.
 It checks finite pointwise inequalities under the stated motion
 conditions. Attainment and the limiting argument are analytical.
+
+## Envelope consequence for arbitrary bypasses
+
+Suppose the canonical high buyer bypasses j and a≤λ.
+Among the nonroot values in any finite maximizing tree there
+must be a node in (d,V] entered by an edge i≥j+2. Moreover
+n_K(d)<n_K(θ_m(1)). Otherwise all available child arguments
+above d have the same envelope score as d, since none exceed
+the top high cutoff. In constructing the tree one could choose
+maximizers at or below d for all those arguments (discard zero
+scores), contradicting (2) for that finite worst buyer.
+
+In particular if Y_{m−2}=Y_{m−1}=Y_m and j=m−3≥1 is bypassed
+with a≤λ, the only possible node in (d,V] is the first-level
+child of m. In fact θ_{m−1}(1)=d and θ_m(1)=c_{m−1}
+by the successive high ties. All descendants of that last
+child are at most d because gains at ranks ≥m−1 vanish.
+Thus every maximizer at c_{m−1} lies in (d,V], and when
+V<c_{m−1} the raw input is strictly below n_K(c_{m−1})
+on (V,c_{m−1}]. This moves the penultimate-hole restriction
+of EXPOSURE one rank earlier under the terminal triple tie.
