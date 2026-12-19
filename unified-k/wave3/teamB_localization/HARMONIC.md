@@ -78,3 +78,17 @@ after dividing by five. It also substitutes the upper a' for
 a in the Cauchy estimate Σs_i y_i≥C²/(La') of INACTIVE_MASS.
 The cubic term uses 6n²=150.
 Replacing both rounding helpers by outward nextafter also returned PASS 376045.
+
+## Arbitrary live count
+
+Combining PREFIX_RESIDUAL with the closed band [.597,.598]
+gives Q>.598. Run python3 -B verify_harmonic.py (PASS 22519,
+PASS harmonic 9413). It uses the count-free log form of (1)
+in both applications, with a upper bounded by T, the upper
+endpoint of log C. For the radial test the atanh argument is
+C/[2L(1−μ+z)−C], using lower C, lower μ and upper z.
+For the mass test it is z/[2(1−μ)+z], using lower z and μ.
+Both truncate twice atanh after degree five, with the first
+result rounded down to a multiple of 10⁻⁷. No unused gain
+debit or cubic correction is required for this band.
+A wider run ending at .600 reached the subdivision guard.
