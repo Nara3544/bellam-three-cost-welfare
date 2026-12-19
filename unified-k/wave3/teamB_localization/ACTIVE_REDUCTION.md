@@ -38,7 +38,7 @@ This route does not use GAP_CONTACT's additional contact
 conclusion, HYBRID_BOX's local subdivision result, or the
 earlier large-k switch analysis. It does use the scalar
 derivations specifically cited in the component notes.
-MOMENT_PRICE and STEP_LENGTH give full activation for k≥1501, so the remaining case
-is inactive extremizers for 8≤k≤1500
+WIDER_PRICE and MOMENT_PRICE give full activation for k≥901, so the remaining case
+is inactive extremizers for 8≤k≤900
 in the stated range. A finite grid regression or a partial
 set of slices is insufficient for step 3.
