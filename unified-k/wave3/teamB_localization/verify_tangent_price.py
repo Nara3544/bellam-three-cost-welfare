@@ -15,6 +15,7 @@ from verify_chord import witness
 from math import factorial
 assert sum(F(249,100)**i/factorial(i) for i in range(12))>12
 assert (1+F(249,100)+(13*F(249,100)-22)/12+F(330,10000))/4<F(110,100)
+# Legacy linear bound only. The local error uses the box price and gap.
 assert (F(110,100)-F(69,100))*(1+1/F(405,100))>F(5,10)
 delta=F(120,10000)
 g=F(801504,1000000)
@@ -29,6 +30,7 @@ assert F(28,1)/(a+1)>F(55,10)
 assert (1+F(163,100))/a<F(65,100)
 d=(1+1/a)*(F(135,1000)**2/48 + F(55,10)**2/(48*328))
 assert d<delta
+# Legacy linear bound only. The local error uses the box price and gap.
 assert F(30,16)*delta+F(110,100)*(delta-d)+F(69,100)*d<F(351,10000)
 assert (F(30,16)+F(69,100))*delta<F(308,10000)
 assert F(23,1)/F(263,100)>8

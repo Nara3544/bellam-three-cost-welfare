@@ -30,9 +30,10 @@ second window the omitted losses are at most 11e/4≤.0303
 and 10e/4≤.0275, with log 12<2.49 and log 11<2.4.
 The first window uses .0275 and .025. Before S=20 the error
 bounds are .043 and .047. Between 20 and 24 use .0261
-and .0288. In these two bands when the lower r reaches
-.0074 and .0082 respectively use .0257 and .0283, since
-the original lower decrement already exceeds e.
+and .0288. For S<24 in the 361–400 cost window, use .0257 once
+the lower r reaches .0074. For S<24 in the 329–360 cost
+window, use .0283 once it reaches .0082. Both substitutions
+follow because the lower decrement exceeds e.
 
 On 24≤S≤30 in the first window use
 max(.0257,.0288−.5r), exactly as in COUPLED_PRICE.
