@@ -100,3 +100,7 @@ the lower u and A=max(lower A,lower u). Integral upper bounds use
 upper A and lower u,r. The initial dyadic box includes the entire
 range proved above. Unresolved boxes abort or exit nonzero.
 Observed PASS 64127 (including internal boxes).
+
+An independent Python implementation, verify_first_rational.py,
+uses Fraction endpoints throughout. Run python3 -B verify_first_rational.py
+for the same PASS 64127 without floating point.

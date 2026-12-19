@@ -44,3 +44,16 @@ This proves (B)'s implication with no lower spacing assumption.
 
 This test does not cover all switches. In particular the b term
 can dominate as P tends to zero, and (A) limits the upper range.
+
+## Sharper form
+
+In (B) one may simultaneously double the term log(D/r)−P/D
+and replace 1+A+A²/4 by 1+G−rH. For the latter, simply sum
+w(1−h_v)≤w b_v over nonroots. For the former retain the omitted
+a/d². On a cell ending at pᵢ, 0≤t≤pᵢ≤1 by (A), so
+
+    t[(r+t)⁻²−d⁻²] ≤ (pᵢ−t) 2/(r+t)³.
+
+The extra integral of t/(r+t)² is therefore covered by the
+retained pᵢ a/d² and the unused rectangle excess of the cubic
+denominator term. This proves the improvement.

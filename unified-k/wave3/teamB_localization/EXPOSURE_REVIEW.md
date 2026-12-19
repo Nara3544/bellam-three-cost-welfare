@@ -1,12 +1,12 @@
 # EXPOSURE.md 独立監査
 
 対象: [EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)  
-対象 SHA-256: `b7c01c0d1a1c6fde96e32a6d249494cc41f5ff0e025e29797b4ead027b82c8d8`
+対象 SHA-256: `ed22522c0e24a9efe6db9384570befe801b6e1b52d328b860bf018d49794cc6a`  
+監査開始版 `b7c01c0d1a1c6fde96e32a6d249494cc41f5ff0e025e29797b4ead027b82c8d8` から本文が更新されたため、以下の判定は上記の最新版を再監査したものである。
 
 ## 判定
 
-**条件付きで妥当。本文の主要な導出、不等式の向き、adverse-tie と true welfare の規約に、反例・符号誤り・致命的な論理飛躍は見つからなかった。**  
-ただし、現状は証明スケッチであり、自己完結した定理として採用する前に、対象とする `K`、`n_K`・`ψ_K`・`Y_i`・“high contact” の定義、および canonical maximizer の正値性・端点条件を明示する必要がある。参照先の ADJACENT、finite-support、SUPPORT、ordered-strip の定理そのものをこのレビューで再証明したわけではない。
+**最新版は妥当（参照定理を前提）。** 本文の主要な導出、不等式の向き、adverse-tie と true welfare の規約に、反例・符号誤り・致命的な論理飛躍は見つからなかった。監査中に追加された対象 `K`・記法・high equality・`n_K(b)>0`・canonical maximizer の説明も、finite-support (B)–(F) と ADJACENT §2 の等号正規化に照らして整合する。残る留保は、`η` の十分小ささの条件を一括で明示する編集上の点と、参照先の ADJACENT、finite-support、SUPPORT、ordered-strip の定理そのものをこのレビューで再証明していない点である。
 
 ## 1. Welfare 規約との照合
 
@@ -45,11 +45,11 @@ prover の記法を明示的に補うと、`q=f_0`、`P_i=q/F_i`、`Y_i=(1-c_i)/
 
 (1) を `l>j` について変形すると、まさに `v≤V_j` である。したがって exposing buyer は `(c_j,V_j]` になければならず、`V_j<1` なら高値 1 は expose できないので、ADJACENT §2 の low value 上界 `b=θ_m(1)` から `c_j<b` が従う。
 
-また、高値での bypass は
+また、`j<m` について、高値での bypass は
 
     V_j<1  ⇔  Y_j < max_{l>j}Y_l
 
-と同値である。`Y_{m-1}<Y_m` なら rank `m-1` は high bypass で、一方 `[c_{m-1},c_m)` の各 bid は高値で `c_m` に厳密に負けるので `b≤c_{m-1}` となる。これは直前の `c_{m-1}<b` と矛盾する。よって `Y_{m-1}≥Y_m` は正当である。
+と同値である（`j=m` では `V_m=∞` で bypass はない）。`Y_{m-1}<Y_m` なら rank `m-1` は high bypass で、一方 `[c_{m-1},c_m)` の各 bid は高値で `c_m` に厳密に負けるので `b≤c_{m-1}` となる。これは直前の `c_{m-1}<b` と矛盾する。よって `Y_{m-1}≥Y_m` は正当である。
 
 この順序から `c_{m-1}≤b<c_m` が出る。区間 `[c_{m-1},c_m)` では reserve bid と top bid の比較だけが残り、adverse tie により等号でも top cost は miss されるので、cutoff は正確に
 
@@ -62,13 +62,13 @@ prover の記法を明示的に補うと、`q=f_0`、`P_i=q/F_i`、`Y_i=(1-c_i)/
 
 [finite-support/THEOREM.md (F)](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) の再帰では、子 cutoff は親 value より厳密に低い cost 以下なので、子孫 value は branch の第一 child value 以下に留まる。高値では `θ_1(1)≤...≤θ_m(1)` である。したがって、`[c_j,c_l)` の全 bid が高値で `≥c_l` の bid に負けるなら、`R>c_j` で `c_l` を miss する最適 bid は存在せず、`θ_l(1)≤c_j` である。rank `≤l` の first-level branch とその子孫はすべて `≤θ_l(1)≤c_j` なので、bypassed `j` の exposing low buyer は rank `>l` の branch に限定されるという推論は正しい。
 
-`m≥3`、`j=m-2` の場合、rank `m-1` の contact と bypass から `Y_j<Y_{m-1}` が出る（igher rank は `m-1,m` のみで、`Y_{m-1}≥Y_m` を使う）。よって `θ_{m-1}(1)≤c_j` で、露出可能な branch は rank `m` だけになる。top branch の canonical root `u` は `u≤b<c_m` を満たす。
+`m≥3`、`j=m-2` の場合、rank `m-1` の contact と bypass から `Y_j<Y_{m-1}` が出る（higher rank は `m-1,m` のみで、`Y_{m-1}≥Y_m` を使う）。よって `θ_{m-1}(1)≤c_j` で、露出可能な branch は rank `m` だけになる。top branch の canonical root `u` は `u≤b<c_m` を満たす。
 
-- `u>V_j` なら、ある higher cost bid が `c_j` に厳密に勝つ。`u>c_j` かつ `u<c_m` なので、その bid は `c_m` ではありえず `c_{m-1}` である。これにより `u>c_{m-1}` かつ `θ_{m-1}(u)≤c_j` となり、子孫もすべて `c_j` 以下になる。
+- `u>V_j` なら、ある higher cost bid が `c_j` に厳密に勝つ。exposure の存在から `V_j>c_j` なので `u>c_j` であり、`u<c_m` と合わせると、その bid は `c_m` ではありえず `c_{m-1}` である。正利潤の `c_j` bid に `c_{m-1}` が厳密に勝つことから `u>c_{m-1}` でもあり、`θ_{m-1}(u)≤c_j` となる。したがって子孫もすべて `c_j` 以下になる。
 - `u≤c_j` なら root も子孫も expose できない。
 - 残る `c_j<u≤V_j` では root 自身が (1) を満たす。
 
-canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prover の正規化では `n_K(u)=n_K(b)=ψ_K(u)` である。各 maximizer が worst buyer を与えるという ADJACENT §2 の等号時の cancellation を使えば、すべての maximizing choice に同じ制約が適用できる。 consequent に、`min(b,V_j)<t≤b` で `ψ_K(t)<n_K(b)`、および `n_K(c_j)<n_K(b)` が従う。後者で earlier equal maximum を選べるのは、positive canonical maximum が達成されることと、top branch が expose buyer を持つことから `n_K(b)>0` であることによる。
+canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prover の正規化では `n_K(u)=n_K(b)=ψ_K(u)` である。各 maximizer が worst buyer を与えるという ADJACENT §2 の等号時の cancellation を使えば、すべての maximizing choice に同じ制約が適用できる。 したがって、`min(b,V_j)<t≤b` で `ψ_K(t)<n_K(b)`、および `n_K(c_j)<n_K(b)` が従う。後者で earlier equal maximum を選べるのは、positive canonical maximum が達成されることと、top branch が expose buyer を持つことから `n_K(b)>0` であることによる。
 
 最後に、envelope が `b` まで狭義増加なら maximizer は `u=b` に限られ、`b≤V_j` である。(1) を buyer value `b`、`l=m-1` で書くと
 
@@ -82,7 +82,7 @@ canonical (F) の root は `Ψ(u)=N(b)` を達成する `u≤b` なので、prov
 
 ## 5. 採用前の必須明示とスコープ
 
-1. **対象 `K` を固定すること。** ここでは minimizing pair の `τ=γ_k`、`λ=1-γ_k`、`K=τ/λ` における canonical envelope なのか、PREFIX_REDUCTION の strict high violation (`γ_k<τ`) なのかを文中で区別する。前者の等号 canonical test と後者の `S>1` witness は同じ記号でも主張が違う。
+1. **対象 `K` を固定すること。** 本レビューは minimizing pair の `τ=γ_k`、`λ=1-γ_k`、`K=τ/λ` における等号 canonical envelope として検証した。本文では、これが PREFIX_REDUCTION の strict high violation (`γ_k<τ`) と混同されないよう明示する。前者の等号 canonical test と後者の `S>1` witness は同じ記号でも主張が違う。
 2. **記法を自己完結させること。** `M,E,a_i,P_i,q,Y_i,K,n_K,ψ_K,θ_i`、および “high contact”“bypassed” を定義または正確な参照で固定する。特に `b` はここでは low value の上界 `θ_m(1)` であり、他の文書の最小 buyer value `b` と混同しない。
 3. **Canonical endpoint と正値性を書くこと。** `n_K(b)>0`、positive maximum の達成、cost endpoint での `Ψ` の左右の約束、および「すべての maximizing choice が worst buyer」の等号時根拠を明示する。これらは上で確認した論証を完成させるために必要な前提である。
 4. **クレームを広げないこと。** 本文は nonterminal hole の存在を排除せず、unordered seller の狭義増加も主張していない。この限界は維持すべきである。外部定理の証明・形式化・数値証明をこのレビューが追加で保証するものでもない。
