@@ -75,3 +75,5 @@ cell bound and the existing one before summing.
 Run python3 -B verify_finite_gap.py and repeat with --python.
 The C++ run checked 79 mass boxes and the nine integral
 counts were 11621 15751 239935 6179 4561 7467 17199 21987 28473.
+The Python integral replay matched every box and cell count.
+Its maximum scaled sum was 2419636640193.
