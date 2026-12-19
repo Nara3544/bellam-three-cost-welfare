@@ -78,3 +78,8 @@ k=8,9,10 witness sellers all endpoint slopes exceed 3 throughout
 4≤K≤7. The checker also distinguishes a k=4 failure of the older
 sufficient test from an actual negative slope at a different large-K
 seller. The witnesses are not certified minimizers.
+
+At both ends of each witness's stored odds bracket the minimum
+ordered suffix derivative exceeds 0.16, by the existing exact adjoint
+evaluator. These derivatives are also affine in K, hence the same
+bound holds throughout each bracket.

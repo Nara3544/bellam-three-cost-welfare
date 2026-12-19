@@ -44,6 +44,10 @@ if __name__ == '__main__':
     for k in (8,9,10):
         d = data[str(k)]
         s = Seller(list(map(Q,d['a_str'])), [Q(d['x_str'])]*(k-1))
+        for key in ("K_upper_lo_str","K_upper_hi_str"):
+            suffix = eval_raw_ordered(s,Q(d[key]))[3]
+            assert len(suffix)==k-2 and min(suffix)>0
+            print(k,key,"minimum suffix floor in millionths",min(suffix)*10**6//1)
         for K in (Q(4), Q(7)):
             slopes = tests(s,K)
             assert len(slopes)==k-2 and min(slopes)>0
