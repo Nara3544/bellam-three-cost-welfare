@@ -16,7 +16,14 @@ Whenever full activation holds and k≥8, we have
 
     w(s) ≤ 1.9(1−s) for h≤s≤1.
 
-Indeed the ratio is nonincreasing and the top deletion estimate
+Rank-one activation means h<θ₁(1)≤c₁. Hence F(h)=q,
+and at h the high buyer posts h, since some reserve above h
+misses rank one and lowering that reserve increases the
+profit of posting while leaving all positive bids at costs
+unchanged. Thus q(1−h)≥1−T and q≥1−T≥λ≥1/6 by RATE
+and K≤91/20.
+
+The ratio is nonincreasing and the top deletion estimate
 in continuous/RATE §1 gives (1+B)T≤K(1−T). Thus
 w(0)≤1+BT≤(1+K)(1−T)≤(1+K)q by the high contact at h.
 For another bound, at reserve h all lows are open, since the
@@ -119,7 +126,10 @@ The derivative correction lies in [0,480e].
 ## 4. Each nonsingleton cell strictly improves the comparison
 
 Use CONTACT (3) with the original buyer and the ordered
-comparison seller. Its proof needs only the two feasibility
+comparison seller. Retain dP below T and put the remaining
+probability at the common top T. Both CDFs equal one there,
+all low values are at most T, and padding there gives efficient
+high trade as in CONTACT §2. Its proof needs only the two feasibility
 signs and integration by parts. Set d=1−l for a cell with
 physical left price l, and p the essential infimum of P'
 on it. Use A_* and S_* of CONTACT §4, so 0≤A_*≤S_*
