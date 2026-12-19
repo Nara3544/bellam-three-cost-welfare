@@ -75,3 +75,22 @@ using d≥exp(t)−1−t+c(t+1−Q) and 1−c≥Q(1−h) by
 inactivity. The latter bound (1−(1−Q)/c)/Q increases in Q,c.
 Use upper E, lower A and lower bracket in the two tests above.
 The rational subdivision aborts on unresolved boxes.
+
+## Independent local difference check
+
+Run python3 -B verify_price_motion.py. It recomputes bid profits,
+the mean, and first-group gains before and after a decrease
+of size s(1−c), with s=1/10000. Write G for the unnormalized
+combined gain, t for the original cutoff, T' for the shifted
+cutoff, and n' for the shifted leaf score. The exact difference
+quotient for the combined term in units qx, divided by u, is
+
+    n' + G/(q T') − 1_{j=1} ℓ M x/(q t T').
+
+This follows by subtracting the two products, using the new
+score on the gain increment. Its limit gives the gain, mean
+and cutoff terms separately. The regression checks 1989 boundary
+parents, 4424 strict first winners, 114 first-winner ties and
+171 bypasses, counting only positive original leaf scores.
+It tests local identities and does not assume the sampled
+sellers attain the global optimum.
