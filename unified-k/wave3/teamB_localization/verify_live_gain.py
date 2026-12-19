@@ -1,0 +1,50 @@
+"""Exact exclusion for the last inactive cost."""
+from fractions import Fraction as F
+from verify_inactive_mass import K,L,bounds
+
+def reject(box):
+    (t,T),(q,Q),(c,v)=box
+    C=bounds(t)[0]
+    z=T*(1-c)
+    if Q<=F(69,200)*C or C>L*z:return True
+    h=(C-1-t+t*c)/(L*Q-1)
+    h=max(h,1-(1-c)/q)
+    if h>=min(v,F(1,5)):return True
+    if q*(1-F(1,5))>1-c:return True
+    mu=(1-Q)*h
+    for _ in range(6):
+        h=max(h,(C-1-t+t*c+mu)/(K*Q))
+        if h>=min(v,F(1,5)):return True
+        D0=1-mu+z-C/(2*L)-C/(L*T)
+        if D0<=0:return True
+        H0=(C/Q+C/D0)/(L-C/Q)
+        E=z-q*h*H0
+        if E<=0:return True
+        B=h*C*(1+H0)/(K*E)
+        if B>=1-5*h:return True
+        first=h/(1-B)
+        if (1+min(1,q/(1-q)))*first*C*(1+H0)>K*z:return True
+        mu=(1-Q)*first
+        mu=F(int(mu*10**6),10**6)
+    beta=h+max(0,c-h)/L
+    # closed-form maximum with square root rounded down
+    offset=q*c
+    scale=1-c+offset
+    from math import isqrt
+    root=F(isqrt(int(offset*scale*10**12)),10**6)
+    flow=(bounds(T)[1]-1)*(scale+offset-2*root)
+    return beta*C*(1+H0)>K*(1-h/v)*flow
+
+todo=[((F(9,40),F(11,10)),(F(9,20),F(1)),(F(31,100),F(3,5)))]
+n=0
+while todo:
+    box=todo.pop()
+    n+=1
+    if reject(box):continue
+    i=max(range(3),key=lambda j:box[j][1]-box[j][0])
+    a,b=box[i]
+    if b-a<F(1,100000):raise ValueError(box)
+    m=(a+b)/2
+    for interval in ((a,m),(m,b)):
+        todo.append(box[:i]+(interval,)+box[i+1:])
+print('PASS gain',n)

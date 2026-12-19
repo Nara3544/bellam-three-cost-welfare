@@ -19,7 +19,9 @@ The first two terms dominate β(K+1−n_v) since v>h and
 0≤K+1−n_v≤L. The child scores are at most N. Apply the radial
 identity of INACTIVE_TRANSFER and nonpositivity of the right
 derivative of the frozen certificate. This proves (1). Positive
-linear combinations also apply to simultaneous transfers.
+linear combinations also apply to simultaneous transfers. For rates r_j≥0 the
+multiplier is 1+ε(Σ_{c_j>p} r_j)/F(p), nonincreasing because
+the numerator of the increment decreases and F increases.
 
 For j=l a separate bound is Σ w(v−b)₊ ≤ z(1−b)/(1−μ).
 Sum w L_v over v>b. Each incoming edge is live since prefix
@@ -30,7 +32,7 @@ ones, to get Σ_{v>b} w(v−μ)≤z. Use v≤1 and μ≤b.
 ## Absolute mass consequence
 
 In fact q>69/200. Use j=1 so b=c₁ and N=K(1−h/b).
-Let W be the sum of weights at v>b. The first-level nodes
+Let W be the sum of nonroot weights at v>b. The first-level nodes
 above b carry total score Σs_i≥(C−Nz)₊ in INACTIVE_MASS
 notation. By Cauchy and Σs_i L_i≤CD* (L_i=E(v_i)/F),
 
@@ -49,6 +51,8 @@ on h,H,D* follow INACTIVE_MASS. Use upper N,z,D* and lower C
 in the factored W bound. With h₀ a lower bound for h, the
 subtracted moment is at least h₀H+(b−h₀)₊W since H≥W.
 This permits independent lower bounds for H,W. A negative
-upper bracket is impossible even if multiplied by zero since
-the left side is positive. All endpoints are rational and
+upper bracket is impossible by nonnegativity of the true
+bracket. In this case the code rejects because the product is
+nonpositive and the left side positive. Only for a nonnegative
+upper bracket is the product used as an upper bound. All endpoints are rational and
 unresolved boxes abort. No assumption on internal holes is used.
