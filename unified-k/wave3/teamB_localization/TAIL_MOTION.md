@@ -6,6 +6,12 @@ both sides have holes, the normalized tail gain must satisfy
 
     B=Σ_{i≥j} zᵢ > 1/10,    zᵢ=fᵢ(1−cᵢ)/q.
 
+For the numerical conclusions it suffices to take the LAST such j:
+its B is smallest and its t largest. At that split x=Y_m since
+the successive suffix maxima stay constant thereafter. Thus every root record has height
+at least x. This qualification is necessary for the logarithmic
+bound below. The variation through (2) works at every split.
+
 Put t=Σ_{0<i<j}zᵢ, Z=t+B, Q=P_{j−1}, U=1−Qx>c_{j−1},
 D=E(U)/q=1−x+t, d=M/q, and n₀=n(U). Write n̄ for the
 z-weighted average score at the high cutoffs of the tail.
@@ -85,3 +91,28 @@ verify_tail.py: PASS 2645. Each closed box uses degree-ten Taylor
 and degree-63 positive atanh lower bounds at the lower Z and
 lower x, and enlarges both nonnegative factors of the last
 subtraction separately. No stationarity on the diagonal is used.
+
+## Prefix gain is less than 3/10 at every strict split
+
+Again take the last split. Put s=1−x, h=d/K, κ=91/20.
+Activation gives 0<h<s since the first cutoff is at most s
+and lies below the first cost. Retain the penultimate lower
+bound on the local source above. Exactly as for (1), this gives
+
+    D(H+n̄)+d−K(1+t)+n₀ ≤ 0.
+
+Use n₀≥K−d/D twice (via n̄≥n₀), then alternatively once
+with n̄≥1/(qZ)=(1+Z+d)/Z. After division by K we obtain
+
+    F = DH/κ + s − s/D ≤ 0,
+    G = D(H+1+1/Z)/κ − t + h(D/Z+1−1/D) ≤ 0.
+
+Here D=s+t. If t≥3/10, F is bounded below by testing 3/10.
+G is concave in t (second derivative −2h/D³), so it suffices
+to exclude both endpoints of [3/10,Z_upper−1/10] when F
+does not exclude the box. Freeze H at its logarithmic lower
+bound throughout this comparison. In verify_prefix_cap.py
+the coefficient of h is bounded below before multiplying by
+the worse endpoint of [(exp(Z_lower)−1−Z_lower)/κ,s_upper].
+All other terms use direct outward rational bounds as above.
+Run python3 -B verify_prefix_cap.py: PASS 3363.
