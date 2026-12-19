@@ -76,3 +76,35 @@ Taylor sum. Exponents ≥4 are impossible by C≤(κ+1)Z
 and Z≤4. The atanh lower sum and box splitting follow
 verify_prefix_cap.py. This excludes only a range of t,
 not all strict splits.
+
+## Subtree flow improves the bound to t<13/50
+
+For a block beginning at p let v be a selected direct child
+on an edge in the block. Sum w E(v_node)/q over its entire
+subtree. Every positive outgoing gain is retained, since
+missing at a given reserve becomes easier as the buyer value
+decreases and all root scores are positive. Thus all terms
+from positive costs cancel against descendant incoming flows,
+giving Σ w v_node = z_i for that subtree. Consequently its
+weight is at least z_i/v. From the product over hazards
+starting at the block and C=1/q,
+
+    P ≥ exp((Z−p)/(1−h))/C,
+    v ≤ 1−x exp((Z−p)/(1−h))/C.
+
+The second bound is increasing in p. Combine the weight
+bound with the ordinary left rectangles to get
+
+    H ≥ ∫₀^Z max(1/(s+p), 1/[1−x exp((Z−p)/(1−h))/C]) dp.
+
+The checker verify_split_flow.py changes T to 13/50 and adds
+only a lower bound for the excess over the logarithmic
+integral. On 24 uniform slices up to Z_low use the reciprocal
+second bound at the right endpoint with x_low, Z_low, h_low,
+C_upper=1+Z_high+κ s_high and a degree-ten lower exponential.
+A nonpositive denominator contradicts v>0. Subtract the
+first bound evaluated with s_high at the left endpoint:
+the base log integral already used s_high throughout, so
+this is an upper bound for the subtracted integrand of
+that base. Floor at zero. The excess is used only in the
+final deficit test. Run python3 -B verify_split_flow.py.
