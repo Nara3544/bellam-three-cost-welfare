@@ -16,7 +16,7 @@ holding the hazards $a_1, \dots, a_m$ (hence $P_i$, $q$, $f_i$, $F_i$) fixed. Pu
 
 #### Proposition 1 (`[PROVED]`, exact geometry and transformation formulas)
 
-1. **Exact support/range condition:** $0 < \widetilde c_1 < \widetilde c_2 < \cdots < \widetilde c_m < 1$ holds **if and only if** $\max_{1 \le i \le m} Y_i < 1$ (equivalently $\theta_1(1) > 0$, by [PREFIX_REDUCTION.md](PREFIX_REDUCTION.md) Proposition 4). If instead $\max_{1 \le i \le m} Y_i \ge 1/P_1$, then $\widetilde c_1 \le 0$ leaves $[0, 1)$; if $1 \le \max_{1 \le i \le m} Y_i < 1/P_1$, then $\widetilde c_1 > 0$ still holds, but $c_0 = 0$ is bypassed at $H = 1$ ($\widetilde Y_1 \ge 1 = Y_0$).
+1. **Exact support/range condition:** $0 < \widetilde c_1 < \widetilde c_2 < \cdots < \widetilde c_m < 1$ holds **if and only if** $\max_{1 \le i \le m} Y_i < 1/P_1$. More precisely, $\max_{1 \le i \le m} Y_i < 1$ (equivalently $\theta_1(1) > 0$, by [PREFIX_REDUCTION.md](PREFIX_REDUCTION.md) Proposition 4) is the exact condition under which $c_0 = 0$ is **not** bypassed at $H = 1$ ($\widetilde Y_1 < 1 = Y_0$, so $\widetilde \theta_1(1) > 0$). If $1 \le \max_{1 \le i \le m} Y_i < 1/P_1$, then $0 < \widetilde c_1 < \cdots < \widetilde c_m < 1$ still holds, while $c_0 = 0$ is bypassed at $H = 1$ ($\widetilde Y_1 \ge 1 = Y_0$); if $\max_{1 \le i \le m} Y_i \ge 1/P_1$, then $\widetilde c_1 \le 0$ leaves $(0, 1)$.
 2. **Exact cost, mean, and gain shifts (assuming $\max_i Y_i < 1$):**
    $$
    \widetilde c_i = c_i - P_i(\widetilde Y_i - Y_i) \le c_i, \qquad
@@ -246,7 +246,7 @@ $$
    = D_P(x) + \int_{v > x} \Big[P\big(x - (v - x)\beta\big) - (1 + \beta)(v - x) P'\big(x - (v - x)\beta\big)\Big] \, dM_1(v),
    \tag{11}
    $$
-   the terms $(1 + Y_{M_1}(x)) P(x)$ and $-w(x) P'(x)$ cancel **identically**! Moreover, when $M_1$ is the threshold-tree buyer on $\mathcal{T}_k^{\mathrm{full}}$ and $P = \lambda n_{\mathrm{raw}}$, $\widehat J(c_j; \beta_j) = \lambda J_j^{(k)}$ identically (since $1 + \beta_j = 1/(1 - a_j)$ and $c_j - (v - c_j)\beta_j = t_j(v)$).
+   the terms $(1 + Y_{M_1}(x)) P(x)$ and $-w(x) P'(x)$ cancel **identically**! Moreover, when $M_1$ is the threshold-tree buyer on $\mathcal{T}_k^{\mathrm{full}}$ and $P = \lambda n_{\mathrm{raw}}$, the left limit $\widehat J(c_j-; \beta_j) = \lambda J_j^{(k)}$ identically (since $1 + \beta_j = 1/(1 - a_j)$ and $c_j - (v - c_j)\beta_j = t_j(v)$); on the diagonal where buyer node $(j+1)$ sits **at** $v = c_j$ ($1 \le j < m$), the right limit excludes that atom and satisfies $\widehat J(c_j+; \beta_j) = \lambda J_j^{(k)} - w_{(j+1)} \tau$ (verified in exact `Fraction` in [verify_unified.py](../verify_unified.py)).
 3. **Exact finite-$k$ Motions 1 and 2 (generalizing [THEOREM.md](../../continuous/rate/THEOREM.md) eq. (2)):** Suppose $F_{\mathrm{old}}$ has a strict high-profit drop $B_{j-1} > B_j$ ($2 \le j \le m$, where $B_i = (1 - c_i) F_i$). Assume both perturbed sellers satisfy (H2) with their respective canonical prefixes $P_{1, t}, P_{2, t}$:
    - *Motion 1 (move $c_{j-1}$ right by $t \in (0, \min\{c_j - c_{j-1},\, (B_{j-1} - B_j)/F_{j-1}\})$):* dividing (10) by $f_{j-1} t > 0$ gives
      $$
@@ -273,7 +273,7 @@ $$
      - f_j \int \frac{T_{P_t}(c_j, v, \widetilde \beta_j) - T_{P_t}(c_j, v, \beta_j)}{t} \, dM_1(v).
    \tag{15}
    $$
-   *(In the $t \downarrow 0$ limit, assuming $P_t \to P$ in $W^{1, \infty}$ away from null sets of $t_j(v)$, the three right-hand terms equal $\sum_{i < j} f_i \int T_P(c_i, v, \beta_i) \, dM_1 - F_{j-1} \int T_P(c_j, v, \beta_j) \, dM_1 - f_j(1 + \beta_j) \int_{v > c_j} (v - c_j)^2 P'(t_j(v)) \, dM_1$, using $\widetilde \beta_j'(0) = 1 + \beta_j$ and $\partial_\beta T_P(c_j, v, \beta) = (v - c_j)^2 \mathbf{1}_{v > c_j} P'(c_j - (v - c_j)\beta)$. All three vanish as $\max \beta_i \to 0$, recovering $K(y) \ge 0$ of [THEOREM.md](../../continuous/rate/THEOREM.md) §3.)*
+   *(In the $t \downarrow 0$ limit, assuming $P_t \to P$ in $W^{1, \infty}$ away from null sets of $t_j(v)$, the three right-hand terms equal $\sum_{i < j} f_i \int T_P(c_i, v, \beta_i) \, dM_1 - F_{j-1} \int T_P(c_j, v, \beta_j) \, dM_1 - f_j(1 + \beta_j) \int_{v > c_j} (v - c_j)^2 P'(t_j(v)) \, dM_1$, using $\widetilde \beta_j'(0) = 1 + \beta_j$ and $\partial_\beta T_P(c_j, v, \beta) = (v - c_j)^2 \mathbf{1}_{v > c_j} P'(c_j - (v - c_j)\beta)$. **Staircase kink note:** on the exact diagonal $B_{j-1} = B_j$, the root node $v = 1$ maps to $t_j(1) = U_j = c_{j-1}$, where $P$ has a derivative jump $P'(c_{j-1}+) - P'(c_{j-1}-) = \lambda f_{j-1} K / E(c_{j-1}) > 0$; thus `RHS_r` (using $P'(c_{j-1}+)$) gives the $\lim_{B_{j-1}\downarrow B_j}\lim_{t\downarrow 0}$ limit for a strict drop, whereas `RHS_l` (using $P'(c_{j-1}-)$) gives the literal $\lim_{t\downarrow 0}$ limit at exact $B_{j-1} = B_j$. All three vanish as $\max \beta_i \to 0$, recovering $K(y) \ge 0$ of [THEOREM.md](../../continuous/rate/THEOREM.md) §3.)*
 
 *Proof.*
 **Part 1.** By (H1)–(H2), $0 \ge \int [L_X - \lambda W_X] \, d\nu_P \, dM_1 - \int [L_{F_{\mathrm{old}}} - \lambda W_{F_{\mathrm{old}}}] \, d\nu_P \, dM_1$. For any seller $Y$ on $[0, R_0]$ with $Y(0) > 0$, because $P$ is continuous and atomless on $[0, R_0]$ with $P(0) = 0$, formula (B) of [finite-support/THEOREM.md](../../finite-support/THEOREM.md) gives
@@ -306,7 +306,7 @@ Combining [PREFIX_REDUCTION.md](PREFIX_REDUCTION.md), [DIAGONAL_TELESCOPING.md](
 
 Fix $k \ge 3$, $a \in (0, 1)^{k-1}$, $K > 0$, and a compact box $\mathcal{B} = \{(s, R) \in [s_{\min}, s_{\max}] \times [R_{\min}, 1]^{k-2} : K s \ge d(a, Y)\}$ with $0 < s_{\min} < s_{\max} < 1$ and $0 < R_{\min} < 1$ (here $Y_1 = 1 - s$, $Y_{i+1} = R_i Y_i$). Assume:
 1. **(Raw monotonicity)** For every $(s, R) \in \mathcal{B}$, $n_{\mathrm{raw}}$ is nondecreasing on $[s, U_{k-1}]$ (e.g., inequality (13) of [DIAGONAL_TELESCOPING.md](DIAGONAL_TELESCOPING.md) holds on $\mathcal{B}$).
-2. **(Upper-boundary exclusion)** If $s = s_{\max}$ and $(s, R) \in \mathcal{B}$, then either $S(a, Y; K) < 1$ or $\sum_{i=1}^{k-1} W_i J_i^{(k)} < 0$ (i.e., $\partial_s S > 0$ cannot occur at a maximizer with $s = s_{\max}$ and $S \ge 1$).
+2. **(Upper-boundary exclusion)** If $s = s_{\max}$ and $(s, R) \in \mathcal{B}$, then either $S(a, Y; K) < 1$ or $\sum_{i=1}^{k-1} W_i J_i^{(k)} \ge 0$ (i.e., $\partial_s S > 0$ cannot occur at a maximizer with $s = s_{\max}$ and $S \ge 1$).
 3. **(Finite-$k$ single-crossing of $J^{(k)}$)** For every $(s, R) \in \mathcal{B}$ with $S(a, Y; K) \ge 1$, the vector $J^{(k)}(a, Y; K) = (J_1^{(k)}, \dots, J_{k-1}^{(k)})$ from (5) satisfies:
    - $J_{k-1}^{(k)} > 0$,
    - there is no pair $1 \le i_1 < i_2 \le k - 1$ with $J_{i_1}^{(k)} > 0 \ge J_{i_2}^{(k)}$, and

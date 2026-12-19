@@ -152,6 +152,10 @@ def exact_sup_diag_ub(
     hi_end = Q(1) / P[1] if allow_above_1 else Q(1)
 
     y_eps = min(Q(1, 1000), upper_target / (2 * sum_a * K_q))
+    if m >= 3:
+        # Guard: on (0, y_eps], ensure n_K(c_{m-1}) <= K holds unconditionally via a_1*y_eps*K <= d(y_eps)
+        d_eps = (Q(1) / P[-1] - 1) - sum_a * y_eps
+        assert a_q[0] * y_eps * K_q <= d_eps, f"small-y_eps tail guard failed for m={m}: {a_q[0]*y_eps*K_q} > {d_eps}"
     max_done_ub = sum_a * K_q * y_eps
 
     best_lo = Q(0)

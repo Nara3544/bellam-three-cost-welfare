@@ -291,26 +291,30 @@ K a_1 + d \frac{T - a_1 E_0}{T^2}
 $$
 Set $z := s / x > 0$. Expanding $a_1 T^2 + s T - a_1 s E_0$ and dividing by $x^2$ gives
 $$
-z^2 + z a_1\big(1 - 2 a_2 + 2 a_1(1 - a_2)\big) + a_1^3(1 - a_2)^2
-> z\big(z - a_1(2 a_2 - 1)\big).
+z^2 + z a_1(1 + a_1)(1 - 2 a_2) + a_1^3(1 - a_2)^2
+> z\big(z - a_1(1 + a_1)(2 a_2 - 1)\big).
 $$
-It therefore suffices to prove $z \ge a_1(2 a_2 - 1)$ whenever $a_2 \in (1/2, 1)$ and $K s \ge d$. Put $q_{12} := (1 - a_1)(1 - a_2) > q$ and $A_{12} := a_1 + a_2 < A$. Since $d = 1/q - 1 - A + A s \ge 1/q_{12} - 1 - A_{12} + A_{12} s$ (as $s < 1$, dropping $a_3$ strictly lowers $d$ because $1/(1 - a_3) - 1 - a_3(1 - s) = a_3(a_3 + s(1 - a_3))/(1 - a_3) > 0$), $K s \ge d$ implies
+*(Audit fix: the exact coefficient of $z a_1$ is $(1 + a_1)(1 - 2 a_2) = 1 - 2 a_2 + a_1 - 2 a_1 a_2$, since $T = s + a_1(1 - a_2) x$ and $E_0 = s + (a_1 + a_2) x$ give $a_1(2 s a_1(1-a_2)) + s^2 - a_1 s(a_1 + a_2)x = s^2 + a_1 s x(1 - 2 a_2 + a_1 - 2 a_1 a_2)$, verified identically in `unified-k/verify_unified.py`.)*
+It therefore suffices to prove $z \ge a_1(1 + a_1)(2 a_2 - 1)$ whenever $a_2 \in (1/2, 1)$ and $K s \ge d$. Put $q_{12} := (1 - a_1)(1 - a_2) > q$ and $A_{12} := a_1 + a_2 < A$. Since $d = 1/q - 1 - A + A s \ge 1/q_{12} - 1 - A_{12} + A_{12} s$ (as $s < 1$, dropping $a_3$ strictly lowers $d$ because $1/(1 - a_3) - 1 - a_3(1 - s) = a_3(a_3 + s(1 - a_3))/(1 - a_3) > 0$), $K s \ge d$ implies
 $$
 \Big(K - \Big(\frac{1}{q_{12}} - 1\Big)\Big) z \ge \frac{1}{q_{12}} - 1 - A_{12} > 0,
 $$
-so in particular $K > 1/q_{12} - 1 \ge a_2 / (1 - a_2)$ and $K - (1/q_{12} - 1) \le K - a_2/(1 - a_2) = (K - (K + 1)a_2)/(1 - a_2)$. On the other hand, by exact algebraic identity (verified in [verify_identities.py](verify_identities.py), Check 6),
+so in particular $K > 1/q_{12} - 1 \ge a_2 / (1 - a_2)$ and $K - (1/q_{12} - 1) \le K - a_2/(1 - a_2) = (K - (K + 1)a_2)/(1 - a_2)$. On the other hand, by exact algebraic identity (verified in [verify_identities.py](verify_identities.py), Check 6, and `unified-k/verify_unified.py`),
 $$
-\frac{1}{q_{12}} - 1 - A_{12} = \frac{a_1^2 + a_2^2(1 - a_1)}{(1 - a_1)(1 - a_2)} + \frac{a_1 a_2}{1 - a_2} > \frac{a_1 a_2}{1 - a_2}.
+\frac{1}{q_{12}} - 1 - A_{12}
+= \frac{a_1^2 + a_2^2(1 - a_1)}{(1 - a_1)(1 - a_2)} + \frac{a_1 a_2}{1 - a_2}
+= \frac{a_1^2(1 - a_2) + a_2^2(1 - a_1)}{(1 - a_1)(1 - a_2)} + \frac{a_1(1 + a_1) a_2}{1 - a_2}
+> \frac{a_1(1 + a_1) a_2}{1 - a_2}.
 $$
 Hence
 $$
-z > \frac{a_1 a_2}{K - (K + 1) a_2}.
+z > \frac{a_1(1 + a_1) a_2}{K - (K + 1) a_2}.
 $$
 For $0 < K \le 8$ and all $a_2 \in (0, 1)$,
 $$
 a_2 - (2 a_2 - 1)\big(K - (K + 1) a_2\big) = 2(K + 1) a_2^2 - 3 K a_2 + K \ge 0,
 $$
-because its discriminant is $9 K^2 - 8 K(K + 1) = K(K - 8) \le 0$ (at $K = 8$ it equals $2(3 a_2 - 2)^2 \ge 0$). Dividing by $K - (K + 1) a_2 > 0$ gives $z > a_1(2 a_2 - 1)$, completing the proof. $\square$
+because its discriminant is $9 K^2 - 8 K(K + 1) = K(K - 8) \le 0$ (at $K = 8$ it equals $2(3 a_2 - 2)^2 \ge 0$). Dividing by $K - (K + 1) a_2 > 0$ gives $z > a_1(1 + a_1)(2 a_2 - 1)$, completing the proof. $\square$
 
 ### Honest obstructions and open status for raw monotonicity (`[OBSTRUCTION]` / `[OPEN]`)
 

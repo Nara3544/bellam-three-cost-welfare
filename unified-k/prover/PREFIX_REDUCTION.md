@@ -12,7 +12,7 @@ Work in Bellam's independent buyer-offering-with-a-reserve true-welfare model (s
   $$
   \gamma_k := \inf_{|\operatorname{supp}(C)| \le k,\, V} \sup_{R \ge 0} \frac{W_R}{W^*}.
   $$
-  (Extension of equal infima to arbitrary well-defined profit-maximizing tie rules follows from the downward perturbation inequality (A) of [finite-support/THEOREM.md](../../finite-support/THEOREM.md); see [DIAGONAL_TELESCOPING.md](DIAGONAL_TELESCOPING.md), Theorem 4.)
+  (Extension of equal infima to arbitrary well-defined profit-maximizing tie rules follows from the downward perturbation inequality (A) of [finite-support/THEOREM.md](../../finite-support/THEOREM.md), and the upper-bound instance perturbation in [DIAGONAL_TELESCOPING.md](DIAGONAL_TELESCOPING.md), Theorem 4.)
 - For a fixed seller with distinct costs $0 = c_0 < c_1 < \cdots < c_{k-1}$, probabilities $f_i = \Pr(C = c_i) > 0$, cumulative probabilities $F_i = \sum_{l=0}^i f_l$, and mean $M = \sum_{i=1}^{k-1} f_i c_i > 0$, define $E(v) := \sum_{i=0}^{k-1} f_i (v - c_i)^+$, $W(v) := M + E(v)$, and for a target welfare ratio $\tau \in (0, 1)$, set
   $$
   \lambda := 1 - \tau \in (0, 1), \qquad K := \frac{\tau}{1 - \tau} = \frac{\tau}{\lambda} \in (0, \infty).
