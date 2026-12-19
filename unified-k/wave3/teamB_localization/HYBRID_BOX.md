@@ -97,3 +97,27 @@ and endpoint rounding. This routine does not rely on a libm log.
 The standalone run returned PASS 36605182, counting internal boxes.
 The 16 initial A slices exhaust [1/4,2]. All other initial ranges
 are r∈[0,4], u,b∈[0,1], P∈[0,2]. A stop or abort is a failed check.
+
+## Clarifications after independent review
+
+In step 5 write W₀ for the actual suffix mass and e₀ for its
+price-complement sum. The code variable W in step 4 bounds W₀−e₀
+below, while w in step 5 bounds W₀ above. The step 5 expression
+is a joint upper bound. In detail, let c=f N with f=(1−P)₊
+and N the lower estimate on N₀/K, so 0≤c≤1. Then
+
+    W₀ − c(W₀−e₀) ≤ W₀ − c(W₀−m)₊ ≤ w − c(w−m)₊.
+
+The function in the second inequality has slopes 1 and 1−c.
+This explains the positive c(w−m)₊ after moving the upper bound
+to the left. No inequality W₀−e₀≥(w−m)₊ is needed or used.
+
+The 160-factor count concerns one logR monomial only. Each z
+contributes at most three factors, at degree ≤23. Squarings to
+form z² occur with multiplicity ≤11, Horner products and additions
+each ≤11, plus coefficient and final products. This is under 100
+factors. Other interval operations are widened individually.
+At width cutoff a parent with r as split dimension has 3 times
+its width at least 10⁻⁵, so a positive lower endpoint after that
+split is at least 10⁻⁵/6 > 2⁻²⁰. Boxes touching zero never reach
+logR because of the explicit guard, regardless of earlier rejection.
