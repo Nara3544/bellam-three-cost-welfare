@@ -1,9 +1,11 @@
 """Exact budgets and regression identities for EFFECTIVE_DROPS."""
 from fractions import Fraction as Q
 
-e = Q(1, 10**22)
-assert 36*20*54**2*9*14 < e**2 * 10**54
+e = Q(1, 10**11)
+assert 29*14 < (e/2)**2 * 10**29
 assert Q(1, 6*16*6)-480*e > Q(1, 1000)
+assert 6*(37*(40+160)+2*(80*80+240)) <= 130000
+assert 960+168*80+130000 <= 300000
 assert 80*80 + 480 <= 7000
 assert 2*(6*2+36*2) <= 200
 assert 39*7000+960+200 <= 300000
@@ -11,7 +13,7 @@ assert Q(2, 80*6*8*6) >= Q(1, 12000)
 assert 80*(42*2+81+161+3*160)+80*2*80+480 <= 200000
 assert 37*161+2*160*42+36+37*160+2*200000 <= 10**6
 assert 2*(400000+2*80*6) <= 10**6
-assert (Q(1, 12)-3*e)/(6*38400*12000)-300000*e > 4*10**6*e
+assert (Q(1, 12)-3*e)/(6*288)-300000*e > 4*10**6*e
 
 # Independent product-rule expansion and coincident jumps.
 for i in range(1, 101):

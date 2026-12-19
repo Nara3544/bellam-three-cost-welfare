@@ -1,7 +1,7 @@
 # A finite cutoff for staircase equality
 
 Conditional on the preceding EFFECTIVE_CONTACT and SHORT_STARTUP
-proofs and their dependencies, H4 holds for k≥10⁵⁴+1. This
+proofs and their dependencies, H4 holds for k≥10²⁹+1. This
 addresses the large-support range only. The main device is to
 move the two *whole blocks* on either side of a strict profit
 drop, using two separate one-sided motions.
@@ -11,9 +11,10 @@ costs c_i of masses u_i, q=F_0, top T, gain E and mean M.
 Write g=γ_k, λ=1−g, K=g/λ, h=M/(Kq). Normalize the canonical
 buyer to one high unit plus low measure Q of mass B. Use
 w(s)=∫(v−s)₊d(δ₁+Q) and Y(s)=Q((s,T]).
-Set e=10⁻²². By EFFECTIVE_CONTACT §2 all holes have length
-at most e, since 36·20·54²·9·14/10⁵⁴<e². By that theorem
-all atoms are contacts. Thus the cells
+Set e=10⁻¹¹. EFFECTIVE_CONTACT gives contact at every atom.
+Now EFFECTIVE_STARTUP §6 applies by full activation (here
+δ≤14/10²⁹<10⁻⁶). Each hazard is at most √(29δ)<e/2,
+so β_i≤e and each physical cell has length at most e. Thus the cells
 
     [l_i,c_i],  l_i=c_i−β_i(1−c_i),  β_i=u_i/F_{i−1}
 
@@ -78,6 +79,21 @@ w/(1−s)≤1+TY and g(1−T)≥1/8, the remaining integrand is
 at least 2EF[Y/8+λ(B−Y)]≥1/12000. Therefore
 
     Z(c_j)−Z(c_i) ≥ (c_j−c_i)/12000 − 300000e.               (2)
+
+We will use the following scaled version, writing V=E(c_j):
+
+    Z(c_j)−Z(c_i) ≥ (V²−E(c_i)²)/48 − 300000e V².            (2a)
+
+Indeed the remaining integrand above is at least 2EF/48.
+The extra buyer jump costs ≤960e V². The cell replacement
+error before integration is ≤168e F, hence costs at most
+168e V≤13440e V². For the derivative error use
+|P'−R|≤(80/E+480)e, w≤2 and ds≤6 dE. Integrating from
+E(c_i) to V and enlarging to [0,V] costs at most
+
+    6e [37(40V²+160V³)+2(80V+240V²)] ≤ 130000e V²
+
+since 1/80≤V≤1. This proves (2a).
 
 No estimate here has an error proportional to the number of
 atoms. The cancellation uses the actual low mass in each cell.
@@ -159,24 +175,37 @@ own total mass, however small.
 ## 4. Uniform separation of the two block averages
 
 In each block take averages with weights u_i d_i/E(c_i)².
-Then (5) bounds the right average of Z minus the left average
-by 4·10⁶e, since E≤1. On the other hand, any right index r
-and left index i satisfy c_r−c_i≥(F_r−F_i)/6 by ordering
-of profits. With weights u alone, the mean of F_r−F_i is
-at least (1−q)/2−3e: the right-endpoint mean on a cumulative
-interval exceeds its midpoint by Σu_i²/(2Σu_i)≤3e.
-For the new weights split F_r−F_i at F_{j−1}. Each part is
-nonnegative and loses at most a factor 38400 in expectation,
-since 1/6≤d_i/E(c_i)²≤6400. Thus (2) gives a lower bound
+Write i and r for independent draws in the left and right
+blocks under these weights. By (5) the expected difference
+Z(c_r)−Z(c_i) is at most 2·10⁶e times the expectation of
+E(c_r)²+E(c_i)², hence at most 4·10⁶e times the expectation
+of E(c_r)². Convexity and E(0)=0 give
 
-    (1/12−3e)/(6·38400·12000) − 300000e > 4·10⁶e,
+    1−E(c_i)²/E(c_r)² ≥ 1−c_i/c_r ≥ c_r−c_i ≥ (F_r−F_i)/6,
+
+where the last step follows from profit ordering. Apply
+(2a) and divide by the positive expectation of E(c_r)².
+The resulting lower bound is the mean of (F_r−F_i)/288
+minus 300000e, now with right weights proportional to
+u_r d_r, and the same left weights as before.
+
+Split F_r−F_i at F_{j−1}. The left mean of F_{j−1}−F_i
+is at least its mean under masses alone, because d_i/E(c_i)²
+and this difference are both nonincreasing (pairwise
+covariance identity). The right mean of F_r−F_{j−1} loses
+at most a factor six versus masses alone, since 1/6≤d_r≤1.
+Under masses alone the mean difference is ≥(1−q)/2−3e:
+the right-endpoint mean on each cumulative interval exceeds
+its midpoint by Σu_i²/(2Σu_i)≤3e. Thus the lower bound is
+
+    (1/12−3e)/(6·288) − 300000e > 4·10⁶e,
 
 a contradiction. There can be no strict drop. All positive
 profit levels therefore coincide, with zero strictly higher
 by activation. The attaining seller belongs to the staircase
 family, giving γ_k=τ_D^(k) by the staircase upper bound and
 the definition of its optimum. No claim is made here for
-8≤k≤10⁵⁴.
+8≤k≤10²⁹.
 
 ## Dependencies and independent check
 
