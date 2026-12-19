@@ -10,7 +10,7 @@ C=1/F₁, c=c₁, h=M/(qK), we have
 This replaces the clean subcase suggested in INACTIVE_INSERT §9:
 c≤h is already impossible by LIVE_BLOCK. We must keep low leaves.
 
-Use FIRST_GLOBAL's x=Y₁, u=1−Q, R=c/x, so x=Q/(1−c)
+Use FIRST_GLOBAL's x=Y₁, u=1−Q, R=c/x, so x=(1−c)/Q
 and 1/x=1+R−u. Keep R, the later hazards and y_i=Yᵢ/x
 fixed as u varies in both directions. Thus F₁ and later
 cumulatives stay fixed, and all prices from c upward move by
