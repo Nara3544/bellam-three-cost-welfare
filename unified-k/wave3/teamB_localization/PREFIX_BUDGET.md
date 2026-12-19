@@ -15,7 +15,12 @@ is at most B−g by PARENT_FLOW (the proof there works at any
 parent). Hence X≥D*/(B−D*/(lH)) by convexity and padding
 the list of retained edges to mass lH with zeros. Rearrange.
 This upper bound applies for arbitrary prefix length l.
-X>0 follows from INACTIVE_BYPASS, so the bracket is positive.
+INACTIVE_BYPASS (2) requires a retained first leaf, hence X>0.
+Every retained prefix child has value v>h by LIVE_BLOCK,
+so L_v≥Qv>Qh. Therefore D*−QhX=Σ_prefix w(L_v−Qh)>0.
+The displayed upper bracket is strictly positive, even if the
+computable lower bound on U is zero. Replacing X/H by a lower
+bound only increases the bracket, justifying the unit.h≤0 test.
 
 For five live ranks and two inactive ranks use the bound
 α≤X/H from PARENT_FLOW, namely d₀/(B−d₀/2), with the

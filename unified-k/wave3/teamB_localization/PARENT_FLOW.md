@@ -20,8 +20,15 @@ At a positive prefix edge i with gain g_i=f_i(v−c_i)/F,
 a reserve missing i has a winning price P<c_i covering some
 last rank r<i. Hence F_r(c_i−P)≥(F_i−F_r)(v−c_i).
 The difference E(c_i)−E(P) is at least F_r(c_i−P).
-Passing to the cutoff by continuity and using monotonicity,
-the selected child denominator is at most B−g_i.
+For each reserve R in the missing interval, its own winning
+price P(R) satisfies R≤P(R)<c_i by feasibility. Thus
+E(R)≤E(P(R))≤E(c_i)−F g_i. As in finite-support/THEOREM
+before (B), take reserves in that interval tending to its
+supremum T. The interval is nonempty for a retained edge
+since its positive child has value above h. Continuity gives
+E(T)≤E(c_i)−F g_i, including an open right endpoint.
+The selected child value is at most T, so its denominator
+is at most B−g_i. No common winning price is needed.
 This estimate works on either side of a change of winning bid.
 
 Sum g_i/(B−g_i) with parent weights, padding by zeros to
