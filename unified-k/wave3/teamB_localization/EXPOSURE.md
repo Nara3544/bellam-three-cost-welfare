@@ -57,3 +57,28 @@ the exposing low buyer must descend from a first-level edge of rank
 strictly greater than l in the canonical tree (F): all earlier
 branches have values ≤θ_l(1), including their descendants. This
 gives a restriction on nonterminal holes, not a proof of their absence.
+
+## Penultimate hole
+
+Suppose m≥3 and j=m−2 is bypassed. Then the single first-level
+child u of rank m exists and necessarily
+
+    cⱼ < u ≤ min(b,Vⱼ),    n_K(u)=n_K(b)=ψ_K(u).
+
+Indeed rank m−1 is a high contact, so Yⱼ<Y_{m−1} and
+θ_{m−1}(1)≤cⱼ. Only the rank m branch can expose j. If u>Vⱼ,
+a higher bid strictly dominates cⱼ at u. Since u<c_m this must
+be c_{m−1}, implying θ_{m−1}(u)≤cⱼ. No descendant can then
+expose j. If u≤cⱼ the entire branch is too low. This proves the
+claim by (F). It applies to every maximizing choice of u since
+each yields a worst buyer. Hence for min(b,Vⱼ)<t≤b the raw
+canonical input ψ_K(t) is strictly below n_K(b), and
+n_K(cⱼ)<n_K(b) (an earlier equal maximum would be selectable).
+
+In particular if the envelope is strictly increasing up through b,
+then u=b and the bypass depth satisfies
+
+    (1−c_{m−1})F_{m−1} − (1−cⱼ)Fⱼ ≤ (1−b) f_{m−1}.
+
+This follows by rearranging (1) at b. Strict increase on this
+unordered seller is not asserted by the ordered-strip theorem.
