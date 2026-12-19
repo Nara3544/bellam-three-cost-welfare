@@ -1,4 +1,4 @@
-// clang++ -std=c++17 -O3 -ffp-contract=off verify_shared.cpp && ./a.out
+// clang++ -std=c++17 -O3 -ffp-contract=off verify_tied.cpp && ./a.out
 #include <cmath>
 #include <algorithm>
 #include <cstdio>

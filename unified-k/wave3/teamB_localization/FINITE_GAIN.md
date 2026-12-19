@@ -72,3 +72,17 @@ Run clang++ -std=c++17 -O3 -ffp-contract=off verify_tied.cpp
 are independent of whether the central subdivision succeeds.
 Run python3 -B verify_witnesses_k8_9_10.py from unified-k/breaker
 for the rational odds enclosure (134 reserve probes at k=8).
+
+## Clarifications after independent review
+
+The cutoff argument is also the first suffix-record block in
+TERMINAL_GLOBAL. At c=c₁ the only positive contribution to
+E(c) is qc, so E(c)/(qx)=c/x=R. The bound a_lower/(N−1)
+on the chosen λ is optional. It limits the trial value near
+the vertex of the quadratic, and the other two caps alone
+ensure feasibility. The numerical specialization here uses N=6.
+
+The original verify_tied.cpp run hit the width guard. The
+central interval is covered by the stronger WEIGHTED_PENALTY
+argument and verify_weighted.cpp (PASS 162769109). The review
+of this note concerns the earlier bounds only.
