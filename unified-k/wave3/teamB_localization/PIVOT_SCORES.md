@@ -88,8 +88,9 @@ It checks the feasibility step separately from the derivative.
 ## Only tight lower reserves need a pivot above d
 
 There is a stronger version of (1). At each parent d<v≤u call
-it tight if some retained edge i≤j uses an argument exactly
-θ_i(v). Let t₀ be the largest v−d of such parents, or zero
+it tight if some retained edge i≤j with argument x has no
+reserve R in (x,θ_i(v)) where the best bid below c_i strictly
+beats the bid at c_j. This includes x=θ_i(v). Let t₀ be the largest v−d of such parents, or zero
 if none. Replace t by t₀ on the left of (1) only. In particular
 
     a T t₀ + Σ_{d<v≤u} w(v−d)J_v
@@ -104,15 +105,12 @@ For i>j a lower or rank-j bid may replace a higher bid but
 cannot eliminate a miss of i. For i≤j let the selected argument
 be x<θ_i(v). Choose a reserve R strictly between x and θ_i(v)
 where the best bid below c_i strictly beats the rank-j bid.
-Such an R exists unless a lower constant bid ties the rank-j
-bid on the whole interval. In that exceptional situation a
-tie can be broken against the lower bid by the motion, so the
-following extra convention is required: **also count a parent
-as tight if any retained i≤j lacks such a strict witness R**.
-With this convention the finite strict comparisons persist,
+The definition of tightness accounts for a lower constant bid
+tying the rank-j bid throughout the interval. The finite strict
+comparisons at the chosen witnesses persist,
 and R remains a miss of i because all bids other than the
-rank-j interval are unchanged there. At rank j=1 the convention
-is unnecessary: below c the only lower candidate is the reserve
+rank-j interval are unchanged there. At rank j=1 tightness reduces
+to equality x=θ₁(v): below c the only lower candidate is the reserve
 itself, whose profit decreases strictly. The original right-hand
 sum still extends to u since a strict score jump can occur even
 at parents where the pivot is unnecessary.
