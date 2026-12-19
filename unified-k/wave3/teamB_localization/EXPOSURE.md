@@ -39,6 +39,19 @@ contradicting strict decrease in ADJACENT.md.
 ## Consequences for the one-high buyer
 
 Choose the buyer of ADJACENT §2 and scale its high value to 1.
+Throughout take λ=1−γ_k, K=γ_k/λ at the attaining pair. In the
+notation of finite-support/THEOREM (B)–(F), θᵢ(v)=Tᵢ(v) is the
+pre-shutdown cutoff for missing rank i (indices here start at 0),
+n_K=N/λ and ψ_K=Ψ/λ. Use the preceding interval's value at each
+positive cost. Write fᵢ=Fᵢ−Fᵢ₋₁, q=F₀, Pᵢ=q/Fᵢ,
+Yᵢ=(1−cᵢ)/Pᵢ. A high contact means (1) at v=1, and bypass
+means its failure. By ADJACENT §2 the high equality is
+Σ fᵢ(1−cᵢ)n_K(θᵢ(1))=1 over positive ranks. Thus n_K(b)>0
+by nested cutoffs. Every positive maximum is attained by upper
+semicontinuity and divergence to minus infinity at zero, as in
+(C). Each maximizing choice satisfies (E), so cancellation against
+the high equality as in ADJACENT §2 gives a worst buyer for every
+such choice, including ties.
 Every other value is at most b=θ_m(1)<c_m. Define
 
     Vⱼ = min_{l>j} (F_l c_l−Fⱼ cⱼ)/(F_l−Fⱼ),
