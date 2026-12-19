@@ -31,3 +31,51 @@ Finally θᵢ=1−Pᵢ₋₁Yᵢ on the ordered cone, so all bounds are
 continuous there under strict activation. There are finitely many D.
 The assertion concerns the specific screens, not the exact canonical
 test. It makes no assumption that H4 already holds at k.
+
+## A local alternative that also handles bypass
+
+Fix a minimizing diagonal and K=K_D^(k). Let U₀=0, U₁=s,
+Uᵢ=cᵢ₋₁ for i≥2. Assume only the following contact conditions
+on the diagonal canonical envelope n (scaled as in PREFIX_REDUCTION):
+
+    Σ zᵢ n(Uᵢ)=1,    n(Uᵢ)>n(Uᵢ₋₁) for every 2≤i≤m.           (A)
+
+Then some full neighborhood excludes high violations from **all**
+unordered sellers. More precisely for a sequence converging to this
+diagonal with Yᵢ<Yᵢ₊₁ at a fixed index i, the limsup of S is at most
+
+    1 − zᵢ₊₁ [n(Uᵢ₊₁)−n(Uᵢ)].
+
+**Proof.** Choose b strictly between the limiting c_m and 1. For
+nearby sellers the positive-cost profits qYⱼ−(1−v)Fⱼ strictly
+decrease with j simultaneously for 0≤v≤b. For v>cⱼ the adjacent
+cutoff tⱼ(v)=v−(v−cⱼ)/(1−aⱼ) therefore lies above cⱼ₋₁
+(including j=1 by s>0 and continuity), and equals θⱼ(v).
+The scaled envelope varies uniformly continuously with the parameters
+on the needed prefix. Here are details to avoid assuming continuity
+at a high-value bid tie. On a closed small parameter box start with
+n⁰=0 on [0,b], then take n^{l+1}(x) to be the maximum of zero and
+the running supremum through x of
+
+    K + [Σ fⱼ(v−cⱼ)₊ nˡ(tⱼ(v)) − M]/E(v).
+
+For v≤cⱼ insert argument min(v,cⱼ) instead, which joins continuously.
+Near zero the score is uniformly negative as M stays positive and
+the sum vanishes. Hence every iterate is jointly continuous by taking
+running maxima of the clipped continuous score. Each recursive call
+with nonzero coefficient moves below cⱼ, strictly reducing the number
+of positive costs below its input, so m+1 iterations suffice. This
+also applies on the artificial extension from c_m to b.
+
+At v=1, if a bid misses j it has acceptance at most Fⱼ₋₁ and must
+beat or tie bidding cⱼ. Thus θⱼ(1)≤max(0,1−qYⱼ/Fⱼ₋₁).
+When Yᵢ<Yᵢ₊₁ no bid covering just through i can maximize, as
+bidding cᵢ₊₁ strictly dominates such a bid whenever it is feasible
+to miss i+1. Thus missing i+1 requires acceptance at most Fᵢ₋₁,
+giving θᵢ₊₁(1)≤max(0,1−qYᵢ₊₁/Fᵢ₋₁)→Uᵢ (the upper bound
+converges). Combine the bounds by monotonicity and joint continuity
+of n. A subsequence fixes the offending index, proving the claim.
+
+Condition (A) is sufficient. Its verification at every minimizing
+diagonal remains an obligation. Strict raw increase on [s,U_m]
+together with strict activation implies (A) by telescoping.
