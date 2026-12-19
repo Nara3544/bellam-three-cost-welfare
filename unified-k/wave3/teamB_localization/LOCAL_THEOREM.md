@@ -1,6 +1,7 @@
 # Local high-score theorem for every finite k ≥ 8
 
-Status: computer-assisted proof, pending independent audit of the
+Status: computer-assisted proof. See HYBRID_REVIEW, HYBRID_BOX_REVIEW
+and the response at the end of HYBRID_BOX for the audit of the
 intermediate switch bounds. No claim of global H4.
 
 Fix k≥8 and K=K_D^(k). Around the compact set of all minimizing
