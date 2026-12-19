@@ -76,3 +76,43 @@ z at upper b and lower U, μ at lower d₀ and upper Q. The radial
 test multiplies by z only when its coefficient is nonnegative
 (otherwise rejection is automatic). All rejected boxes contradict
 one of the displayed necessary conditions or the score ceiling.
+
+## At least three high branches are live
+
+Suppose exactly two are live. Write a=f_{m−1}/F_{m−1}, b=f_m,
+y=F_{m−1}(1−c_{m−1})/F, x=(1−c_m)/F. EXPOSURE gives
+0<x≤y, and the preceding contact implies y≤1−c_l.
+Consequently the two cutoffs and denominators are
+
+    V=1−y, U=1−(1−a)x, E=V−μ, D=1−x+ay−μ.
+
+Indeed at V bidding the reserve matches the best live profit
+and misses both, with the lower acceptance winning ties. Above
+V no bid missing both can win. The top cutoff follows similarly.
+Here C=1/((1−a)(1−b)), z=ay+bx, d₀=C−1−z, d=d₀+μ.
+As before μ≥d₀(1−Q)/((K+1)Q−1), d<KQV since c₁≤V.
+With n=n(V), N=n(U) the same convexity argument gives
+
+    C=ay n+bx N,   n,N≤K+1,
+    Qn≤K−(Kμ+d)/V,  QN≤K+[K(a(y−x)−μ)−d]/U.
+
+In the radial test keep both first-level contributions separately:
+
+    (K+1−C/Q)Kz ≥ d[C/Q+C/D+ay n(1/E−1/D)].
+
+Run verify_two_live.cpp as in its first line. PASS 6436311.
+Both hazards are below 7/8 since C≤1/q<K+1≤111/20 by
+radial stationarity. Use the same interval arithmetic as in
+verify_first_global.cpp, with no transcendental functions.
+C and d₀ are bounded below via positive terms, z above. In
+the two score ceilings first replace K by κ using positivity
+of E and D, then use μ,d lower bounds. The signed correction
+in the N ceiling uses interval division by U. If a divisor
+touches zero, the corresponding ceiling is skipped. The radial
+test uses ay n≥max(0,C−bx N) and the positive part of the
+difference of reciprocal upper endpoints for E,D. This works
+because the full expression is equivalently the sum of the two
+nonnegative contributions divided by their respective denominators:
+replace both denominators first, then minimize over the contribution
+split (the D upper endpoint is at least the E upper endpoint
+when x_lower≤y_upper). The width and node limits abort on failure.
