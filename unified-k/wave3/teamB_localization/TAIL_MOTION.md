@@ -1,8 +1,8 @@
-# Moving a tied final block of arbitrary length
+# Moving any suffix below a strict high-profit record
 
 Use TERMINAL_GLOBAL's attaining seller, high normalization and full
-activation. Suppose Y_{j−1}>Yⱼ=…=Y_m=x for some j≥2. Even when
-earlier ranks have holes, the normalized tail gain must satisfy
+activation. Suppose Y_{j−1}>x=max_{i≥j} Yᵢ for some j≥2. Even when
+both sides have holes, the normalized tail gain must satisfy
 
     B=Σ_{i≥j} zᵢ > 1/10,    zᵢ=fᵢ(1−cᵢ)/q.
 
@@ -15,7 +15,7 @@ weight. We first prove
 
     D(H+n̄)+(x−t)n₀ ≤ Kx.                                   (1)
 
-Increase x for the entire tail by a common relative amount ε
+Increase all tail Yᵢ by the same relative amount ε
 while fixing masses. Thus d has derivative −B. Move each nonroot
 node v≥U by replacing 1−v by (1+ε)(1−v), keeping all others
 fixed. Call the moving nodes tracked, and let W be their mass.
@@ -26,13 +26,20 @@ for small positive ε:
   below the first tail cost. Tracked nodes stay above c_{j−1}.
   Their order relative to every tail cost is unchanged, including
   all zero gaps.
-* Above the preceding contact, tail bid profits at v≤1 are
-  nonincreasing in rank, and the preceding contact strictly
-  beats the first tail bid when both are feasible. Thus the
-  cutoff for missing an available tail rank i is
-  1−Pᵢ₋₁ x+ρᵢ(1−v), where ρᵢ=fᵢ/Fᵢ₋₁. Its price complement
-  scales by 1+ε, so the child remains allowed, also if it was
-  strictly below U by a fixed gap.
+* At a tracked parent or the high root, the preceding contact
+  c_{j−1} beats every tail cost bid strictly. This holds at 1 by
+  the record gap and at lower values since its acceptance is
+  smaller. More precisely bidding U, with acceptance F_{j−1},
+  weakly beats all tail bids at 1 and hence at every tracked
+  parent. Here c_{j−1}<U<cⱼ. Thus for each positive tail edge
+  its cutoff lies at least at U. To the right of U the entire
+  bidding problem is conjugated by the increasing affine map
+  p ↦ 1−(1+ε)(1−p): every feasible price keeps its acceptance,
+  profits scale by 1+ε and the tie rule is unchanged. Therefore
+  the tail cutoff transforms by this same map, including if
+  it equals U. A child fixed strictly below U remains allowed.
+  At 1 the first tail cutoff is exactly U since some tail bid
+  attains qx. This argument needs no internal ordering of the tail.
 * For earlier ranks tail bids cannot matter whenever it is
   possible to miss that earlier rank: the preceding contact
   is then feasible and dominates the tail. A decrease in parent
