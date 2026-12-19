@@ -38,7 +38,7 @@ This route does not use GAP_CONTACT's additional contact
 conclusion, HYBRID_BOX's local subdivision result, or the
 earlier large-k switch analysis. It does use the scalar
 derivations specifically cited in the component notes.
-GRID strengthens SHORT_STARTUP to full activation for k≥87001, so the remaining case
-is inactive extremizers for 8≤k≤87000
+BUYER_GRID strengthens SHORT_STARTUP to full activation for k≥58001, so the remaining case
+is inactive extremizers for 8≤k≤58000
 in the stated range. A finite grid regression or a partial
 set of slices is insufficient for step 3.
