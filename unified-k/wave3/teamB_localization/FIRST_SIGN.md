@@ -104,3 +104,16 @@ Observed PASS 64127 (including internal boxes).
 An independent Python implementation, verify_first_rational.py,
 uses Fraction endpoints throughout. Run python3 -B verify_first_rational.py
 for the same PASS 64127 without floating point.
+
+## Response to the independent review
+
+The statement concerns exact global minimizing diagonals. No
+stationarity is assumed for the rounded examples. In the C++
+checker p,b,w are all declared as I, including when initialized
+from a double endpoint. Their products and differences therefore
+call the widened interval operators. The same holds for I(a.l)*a.l/2
+and I(u.h)/r. Compile-time type assertions now check this explicitly.
+A simulation treating those terms as plain doubles does not simulate
+the checker. The independent Fraction replay also avoids that issue.
+For A≤1/4 the increasing function κ(A+A²/4)−1−A is still negative
+at 1/4, so A>1/4.

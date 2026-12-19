@@ -1,4 +1,5 @@
 // clang++ -std=c++17 -O3 -ffp-contract=off verify_first_sign.cpp && ./a.out
+#include <type_traits>
 #include <cmath>
 #include <algorithm>
 #include <cstdio>
@@ -32,6 +33,9 @@ bool check(I a,I r,I u){
  if(!r.l||u.h>=1)return false;
  I R=r+u, L=(u/r+log1(I(max(0.,lo(a.l-u.h)))/R.h)).l;
  I p=a.h,b=r.l,w=u.l;
+ static_assert(std::is_same_v<decltype((p*p-w*w)/4-b*(p-w)/2), I>);
+ static_assert(std::is_same_v<decltype(I(a.l)*a.l/2), I>);
+ static_assert(std::is_same_v<decltype(I(u.h)/r+log1((p-w)/(b+w))), I>);
  I tail=((p*p-w*w)/4-b*(p-w)/2+b*b*log1((p-w)/(b+w))/2).h;
  I g=p+tail;
  if((c+d*L).l>(k*g).h)return true;
