@@ -100,3 +100,28 @@ of the cutoff motions and gain denominator changes. The 180
 trees include 145 initial bypasses, 64 moves at the boundary
 and 81 gap moves. These are tests of feasibility on sample
 sellers, not tests of stationarity at a minimizing pair.
+
+## Details after review
+
+Here M is the seller mean cost, and primes are velocities
+with respect to b, so a decrease by ε adds −εv' to v.
+At c_j the best bid among tail prices either misses the
+edge or covers it. In the former case the miss persists by
+affine conjugation. In the latter case for an edge above j
+it must strictly beat the bid at c_j by adverse ties. By
+continuity from the left of the reserve's posting profit
+within the gap, whose limiting acceptance is even smaller,
+the old cutoff could not equal c_j. In the open gap the
+only bid below c_j worth considering is the reserve itself.
+If the best tail bid misses the rank, the cutoff is already
+at least c_j. Otherwise its profit must be matched by posting
+at the gap cutoff, so comparing the parent's displacement
+with the chosen gap displacement suffices.
+
+For the unfolding, differentiate D_v n_v=K D_v−d+Σg_i n_i,
+where D_v=E(v)/q. The local numerator is
+(K−n_v)D_v'−d'+Σg_i' n_i. Each remaining g_i n_i'
+transmits the child's numerator with multiplier g_i/D_child.
+Iterating gives exactly the stated weights, including repeated
+occurrences of a buyer value. No derivative of the maximization
+operation is used.
