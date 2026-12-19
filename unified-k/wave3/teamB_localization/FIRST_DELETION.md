@@ -71,3 +71,24 @@ rank count. It can still be weak when s is small.
 For exact arithmetic replace X exp(X) throughout by the smaller bound
 D = Π(1+xᵢ) Σ xᵢ/(1+xᵢ), xᵢ=aᵢYᵢ/s for i≥2. This is the derivative
 at z=1 of Π(1+zxᵢ), hence bounds the depth-weighted sum directly.
+
+## Resolving the zero-atom objection in DELETION_REVIEW
+
+The shortened first positive cost is 1−(1−a₂)Y₂, not s. Only positive
+costs with original index i≥2 are matched. For those Pᵢ=(1−t)P'ᵢ₋₁
+and q=(1−t)q', so fᵢ=f'ᵢ₋₁ and cᵢ=T(c'ᵢ₋₁).
+The root is the buyer value 1, never the seller cost zero.
+The shortened zero atom contributes q'x to E'(x). Its two replacements
+contribute, after division by 1−t,
+
+    q'T(x) + tq'(x−s)₊ = q'x + tq'[1−x+(x−s)₊].
+
+No affine matching of zero atoms is used. In H'−H each unmatched
+original node enters with coefficient −1 and has positive weight.
+
+## Inductive application
+
+By ORDERED_BUYER.md the shortened B'/L' is at least
+γ_{k−1}/(1−γ_{k−1}). Thus under the preceding H4 case take
+G=K_D^(k−1) throughout. The original hypothesis B≤KL remains a
+condition on the raw tree. A canonical violation alone need not imply it.
