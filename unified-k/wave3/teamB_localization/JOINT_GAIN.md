@@ -58,3 +58,16 @@ This does not exclude ties between the second and later bids.
 
 Replacing lo and hi by nextafter toward the corresponding infinity
 reproduced PASS 6324993.
+
+## Clarifications after review
+
+The comparison top.l > 2*old.h is a comparison of raw double
+endpoints. Neither operand is an interval. Multiplication by
+two is exact here, with finite bounded coefficients. Only the
+subsequent evaluation of the quadratic maximum uses padded
+interval arithmetic. The arbitrary-length numerator identity
+is LAST-SPLIT §2 applied to the preceding list as in PREFIX_SPREAD.
+For k=8 use LIVE_BLOCK's identification of l as the first positive
+maximizer when inactive, then INACTIVE_STATIONARY and
+WEIGHTED_PENALTY to rule out l=1. Thus l=2 follows from the
+live count and the inactivity hypothesis together.
