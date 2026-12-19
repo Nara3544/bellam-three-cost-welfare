@@ -13,6 +13,9 @@ and L_v=E(v)/F as in GEOMETRIC_WEIGHT. Then
 
     B<1,       S ≥ (P₀−C/Q)/(1−B).
 
+The zero atom gives L_{c_j}≥Qc_j, so B≤(1−Q)/(LQ)<1
+by INACTIVE_MASS (Q>9/20).
+
 Indeed write R_v=K+1−n(v). For every nonroot the transfer
 source min(v,c_j)R_v+(c_j−v)₊ is at least β_j R_v.
 At a prefix child R_v≥1, so the source is at least

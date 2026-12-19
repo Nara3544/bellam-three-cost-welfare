@@ -190,7 +190,9 @@ subdivisions of P,h,b. The original parallel shell driver did
 not propagate every process exit status. All 30 individual logs
 were checked for their unique PASS line, which is emitted only
 after rec returns normally. The Python driver also checks
-individual process return codes. The result excludes a strict
+individual process return codes. Its separate batches covering
+0–7, 8–10 and 11–29 also passed, including 1982275 outer
+nodes in the middle batch. The result excludes a strict
 first drop subject to the stated dependencies and interval
 protocol. Independent review of this step remains outstanding.
 
