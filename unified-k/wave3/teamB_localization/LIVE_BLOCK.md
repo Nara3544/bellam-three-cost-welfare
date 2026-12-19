@@ -104,6 +104,9 @@ and misses both, with the lower acceptance winning ties. Above
 V no bid missing both can win. The top cutoff follows similarly.
 Here C=1/((1−a)(1−b)), z=ay+bx, d₀=C−1−z, d=d₀+μ.
 As before μ≥d₀(1−Q)/((K+1)Q−1), d<KQV since c₁≤V.
+For either live cutoff T (also in the single-branch proof),
+a selected maximizer v≤T satisfies n(v)=n(T): monotonicity
+gives the upper bound and its raw score already equals n(T).
 With n=n(V), N=n(U) the same convexity argument gives
 
     C=ay n+bx N,   n,N≤K+1,
@@ -126,6 +129,9 @@ test uses ay n≥max(0,C−bx N) and the positive part of the
 difference of reciprocal upper endpoints for E,D. This works
 because the full expression is equivalently the sum of the two
 nonnegative contributions divided by their respective denominators:
-replace both denominators first, then minimize over the contribution
-split (the D upper endpoint is at least the E upper endpoint
-when x_lower≤y_upper). The width and node limits abort on failure.
+if the D upper endpoint is at least the E upper endpoint,
+replace both denominators by their upper endpoints and minimize
+over the contribution split. Otherwise use the D upper endpoint
+for both, since true E≤true D. This gives exactly the positive
+part rule. An uncertain sign of the divisor for μ forces further
+subdivision. The width and node limits abort on failure.

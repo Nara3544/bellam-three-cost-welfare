@@ -28,7 +28,9 @@ bool test(I a,I b,I y,I x,I Q){
  if(((1+k)*z-c).h<0||((1+k)*Q-1).h<=0)return true;
  // C-1-a-b = a^2/(1-a)+b^2/(1-b)+ab/((1-a)(1-b))
  I d0=(sq(a.l)/(1-a.l)+sq(b.l)/(1-b.l)+I(a.l)*b.l*c+a.l*V+b.l*(1-x)).l;
- I mu=(d0*(1-Q.h)/((1+k)*Q.h-1)).l;
+ I denominator=(1+k)*Q.h-1;
+ if(denominator.l<=0)return false;
+ I mu=(d0*(1-Q.h)/denominator).l;
  I d=(d0+mu).l,E=(V-mu).h,D=(1-x+A-mu).h;
  if((k*Q*V-d).h<=0||E.h<=0||D.h<=0)return true;
  I n=(1+k).h,N=n;
