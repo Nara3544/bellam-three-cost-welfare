@@ -56,3 +56,21 @@ Both right-hand coefficients of W,e in (2) are nonnegative.
 Python 3.12 -B verify_hazard_rows.py checks the differential identity
 before stationarity against independent forward differentiation at
 all 48 rank/bracket choices of the three rational witnesses.
+
+### Direct lower bound on the adjoint
+
+Subtract (1) from the ordered adjoint formula (5). The terms K−n(v)
+cancel, giving exactly
+
+    Jⱼ = C(1+H)/(1−b) − p_root
+       + Σ_nonroot w { α[nⱼ−Σ_{i<j}(aᵢ Q/Pᵢ)(nᵢ−gᵢpᵢ)]
+                        − l(1+bα)pⱼ }.
+
+The same slope and score estimates as for (2) give
+
+    Jⱼ ≥ C(1+H)/(1−b) − p + q₀N W − [q₀N+(1+b)p] e.          (3)
+
+Here W≥log(1+t/U), and e can use the suffix upper bound above.
+This is a fourth scalar test in HYBRID.md, with j here the
+rank immediately after the prefix there. Unlike the late test,
+it retains explicit dependence on b even at fixed prefix sum.

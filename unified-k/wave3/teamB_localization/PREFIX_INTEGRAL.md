@@ -57,3 +57,22 @@ a/d². On a cell ending at pᵢ, 0≤t≤pᵢ≤1 by (A), so
 The extra integral of t/(r+t)² is therefore covered by the
 retained pᵢ a/d² and the unused rectangle excess of the cubic
 denominator term. This proves the improvement.
+
+## First cell and terminal hazard
+
+Let u=a₁, R=r+u, T=A−P−b, U=D+b. In (A) replace P on the
+left after (r+P) by P−u, and r(1−P) by R(1−P+u):
+in the covariance comparison h≥1−P+u and 1−P_l≥u. This
+relaxation also applies to the early test of HYBRID.
+
+In the doubled-log version add to the bracket multiplied by δ
+
+    u [u/(rR) + 1/r² − (1−u)/R²]
+        − u²/(rR²) − 2[log(R/r)−u/R].
+
+This simply uses the exact first cell of the root lower sum in
+place of its integral. Similarly add δ u²/(P r² R) to the early
+test's left side by retaining that first left rectangle exactly.
+Finally the factor 1+G−rH multiplying b P/D alone may be replaced
+by 1+T+T²/4−U log(1+T/U) by the suffix bound of HAZARD_ROWS
+at rank j+1, since the unpaired term comes only from Bⱼ.
