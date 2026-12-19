@@ -83,3 +83,10 @@ At both ends of each witness's stored odds bracket the minimum
 ordered suffix derivative exceeds 0.16, by the existing exact adjoint
 evaluator. These derivatives are also affine in K, hence the same
 bound holds throughout each bracket.
+
+For the opening last segment its formula uses the same set of m−1
+positive costs all the way to U_m from the left. As U_m tends to
+c_{m−1}, the entering child's derivative is multiplied by the
+vanishing gap U_m−c_{m−1} and remains bounded by the rational
+formula on the preceding segment. All earlier children remain in
+their segment interiors. This gives exactly the right-hand limit used above.

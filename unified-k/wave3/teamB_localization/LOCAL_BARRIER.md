@@ -79,3 +79,9 @@ of n. A subsequence fixes the offending index, proving the claim.
 Condition (A) is sufficient. Its verification at every minimizing
 diagonal remains an obligation. Strict raw increase on [s,U_m]
 together with strict activation implies (A) by telescoping.
+
+Here unordered means at least one strict inversion Yᵢ<Yᵢ₊₁.
+On the low prefix the iterates equal the envelope by induction on
+the number of positive costs strictly below the argument. The first
+iterate is exact for zero such costs and the next iterate is exact
+for one additional cost, by the running maximum recursion.
