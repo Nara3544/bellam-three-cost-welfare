@@ -1,0 +1,70 @@
+// clang++ -std=c++17 -O3 -ffp-contract=off verify_four.cpp && ./a.out
+#include <cmath>
+#include <algorithm>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
+double lo(double x){return x-(fabs(x)*0x1p-51+0x1p-1000);}
+double hi(double x){return x+(fabs(x)*0x1p-51+0x1p-1000);}
+struct I{
+ double l,h;
+ I(double v):l(v),h(v){}
+ I(double a,double b):l(a),h(b){}
+};
+I operator+(I a,I b){return {lo(a.l+b.l),hi(a.h+b.h)};}
+I operator-(I a,I b){return {lo(a.l-b.h),hi(a.h-b.l)};}
+I operator*(I a,I b){
+ if(a.l>=0&&b.l>=0)return {lo(a.l*b.l),hi(a.h*b.h)};
+ return {lo(min({a.l*b.l,a.l*b.h,a.h*b.l,a.h*b.h})),hi(max({a.l*b.l,a.l*b.h,a.h*b.l,a.h*b.h}))};
+}
+I operator/(I a,I b){if(!(b.l>0))abort();return a*I(lo(1/b.h),hi(1/b.l));}
+I pos(I a){return {max(0.,a.l),max(0.,a.h)};}
+I sq(I a){return a*a;}
+I mn(I a,I b){return {min(a.l,b.l),min(a.h,b.h)};}
+I mx(I a,I b){return {max(a.l,b.l),max(a.h,b.h)};}
+bool test(I p,I Q,I b,I gap){
+ I K=I(91)/20,L=K+1,A=1-b,a=4*p,C=1/sq(sq(1-p)),z=A*a-gap;
+ if(C.l>(L*z).h||Q.h<=(C*69/200).l)return true;
+ I d0=C-1-z,h=mx(d0/(L*Q-1),1-A/Q),mu=(1-Q)*h;
+ I H(0),E(0),first(0);
+ for(int j=0;j<6;j++){
+  h=mx(h,(d0+mu)/(K*Q));
+  if(h.l>=b.h||h.l>=(I(1)/5).h)return true;
+  I D=1-mu+z-5*C/(8*L)-C/(L*a);
+  if(D.h<=0)return true;
+  H=(C/Q+C/I(D.h))/I((L-C/Q).h);
+  E=z-Q*h*H;
+  if(E.h<=0)return true;
+  I B=h*C*(1+H)/(K*I(E.h));
+  if(B.l>=(1-5*h).h)return true;
+  first=h/(1-I(B.l));
+  if(first.l>b.h)return true;
+  mu=(1-Q)*I(first.l);
+ }
+ I R=Q*b/A,ratio=I(a.h)/(I(R.l)+I(a.h));
+ I G=z+ratio*(gap+4*A*a*a/39);
+ I mid((mu.l+((1-Q)*b).h)/2);
+ I N=K*pos(1-(Q*h+mu)/I(b.h))/Q;
+ if(mid.l>0)N=mn(N,K*pos(1-mn((Q*h+mid)/I(b.h),(Q*h+mu)*(1-Q)/mid))/Q);
+ I excess=pos(1-I(first.l)/I(b.h));
+ N=mn(N,K*pos(1-h/I(b.h)+(1-Q)*excess/(2*Q)));
+ I odds(((1-Q)/Q).h);
+ if(first.l>0&&odds.l>0)
+    N=mn(N,K*pos(1-h/I(b.h)+pos(b/I(first.l)-1)*sq(pos(odds-h/I(b.h)))/(4*odds)));
+ I Z(max(z.l,(C/L).l));
+ I D=1-mu+3*Z/8-Z/a;
+ if(D.h<=0)return true;
+ I W=Z/I(D.h);
+ return (C+(d0+mu)*W).l>(K*G+N*(1-Q)*pos(z-Q*first*W)).h;
+}
+long long n;
+void run(I *x){
+ ++n;
+ if(test(x[0],x[1],x[2],x[3]))return;
+ int i=0;double w=0,scale[]={5,1,2,2};
+ for(int j=0;j<4;j++)if((x[j].h-x[j].l)*scale[j]>w)i=j,w=(x[j].h-x[j].l)*scale[j];
+ if(w<1e-6){for(int j=0;j<4;j++)printf("%.10f ",x[j].l);puts(" unresolved");exit(1);}
+ I old=x[i];double m=(old.l+old.h)/2;
+ x[i].h=m;run(x);x[i]={m,old.h};run(x);x[i]=old;
+}
+int main(){I x[]={{.046875,.25},{.4375,.625},{0,.296875},{0,1}};run(x);printf("PASS %lld\n",n);}
