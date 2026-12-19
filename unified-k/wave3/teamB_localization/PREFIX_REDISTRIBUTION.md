@@ -107,3 +107,11 @@ closed, so a discarded larger state cannot enable any new continuation.
 A final state at count r is equivalent to some C(D)≤b and excludes
 the seller as a strict counterexample at τ. This uses O(kr) arithmetic
 and O(r) memory for a fixed r. A missing state is inconclusive.
+
+## Review clarification
+
+Here R≥0, W_R=W*−E L_R(V) and γ_n takes the infimum over sellers
+with **at most** n costs as in ../../prover/PREFIX_REDUCTION.md §0.
+Those feasible classes are nested, giving γ_{n+1}≤γ_n without any
+strict monotonicity assumption. Acceptance patterns are piecewise
+constant in R for finite buyers, although the price itself can track R.
