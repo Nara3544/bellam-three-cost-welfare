@@ -123,3 +123,17 @@ maximum or a strictly higher later bid.
 
 A replay using nextafter toward each infinity for lo and hi
 respectively also visited 3152895 boxes and passed.
+
+## Details of normalization and strict signs
+
+The lower endpoint follows from h≥t²/(2κ)>(9/40)²/(2κ)>1/200.
+QUADRATIC's nonroot weight is T here, so its upper bound applies
+to H≤T. In the adaptive comparison the total weight is likewise T.
+On J, uℓ/R<1−b, hence s≤sup_J uℓ/R<1−b and w₀>0.
+Also u>3R(1−b)/2>Rr, so dropping 1/(1−Rr) weakens the cost.
+
+For DEEP_WEIGHT divide first-level gains and denominators by
+1−c in F₁ units. With z_i=a_i y_i and p_i the preceding sum
+of z_i, the denominator is at most R+p_i+1−y_i. The penalty
+numerator is bounded by Σ z_i(1−y_i)≤Σ a_i−a≤t−a.
+This gives the shifted estimate directly in suffix units.
