@@ -94,3 +94,16 @@ Run python3 -B verify_redistribution.py. It enumerates every nonempty
 deletion set on the stated grids, tests direct bids at all reserve
 breakpoints and interval midpoints, and checks the mass transformation,
 bid order and loss bounds. This is regression evidence, not the proof.
+
+## Separation without enumerating subsets
+
+Fix r and a certified lower bound b≤γ_{k−r}−τ. If b≥0, scan the
+positive ranks backwards, retaining for each deletion count only
+the smallest current sum among suffix choices never exceeding b.
+Initially the only state is (0,0). At j send (d,u) to
+(d,(1−aⱼ)u) and, if d<r and u+zⱼ≤b, to (d+1,u+zⱼ).
+Both maps preserve order and the acceptance constraint is downward
+closed, so a discarded larger state cannot enable any new continuation.
+A final state at count r is equivalent to some C(D)≤b and excludes
+the seller as a strict counterexample at τ. This uses O(kr) arithmetic
+and O(r) memory for a fixed r. A missing state is inconclusive.

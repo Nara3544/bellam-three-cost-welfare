@@ -19,6 +19,23 @@ def dot(a, b):
     return sum(x*y for x,y in zip(a,b))
 
 
+def separates(c, f, r, b):
+    if b < 0:
+        return False
+    states = {0: Q(0)}
+    mass = sum(f)
+    for j in range(len(c)-1, 0, -1):
+        keep = (mass-f[j])/mass
+        z = f[j]*max(1-c[j],0)
+        nxt = {d: u*keep for d,u in states.items()}
+        for d,u in states.items():
+            if d < r and u+z <= b:
+                nxt[d+1] = min(nxt.get(d+1,b),u+z)
+        states = nxt
+        mass -= f[j]
+    return r in states
+
+
 def check(c, f, D):
     n = len(c)
     F = [sum(f[:i+1]) for i in range(n)]
@@ -66,7 +83,7 @@ def check(c, f, D):
             if v <= 1:
                 assert A <= v*C
             cases += 1
-    return cases
+    return cases, C
 
 
 if __name__ == '__main__':
@@ -78,7 +95,14 @@ if __name__ == '__main__':
             c = [Q(0)] + [Q(i,6) for i in costs]
             for weights in ([1]*n, list(range(1,n+1)), list(range(n,0,-1))):
                 f = [Q(w,sum(weights)) for w in weights]
+                minima = {}
                 for mask in product((False,True),repeat=n-1):
                     if any(mask):
-                        total += check(c,f,{j+1 for j,b in enumerate(mask) if b})
+                        count, bound = check(c,f,{j+1 for j,b in enumerate(mask) if b})
+                        total += count
+                        r = sum(mask)
+                        minima[r] = min(minima.get(r,bound),bound)
+                for r,b in minima.items():
+                    assert separates(c,f,r,b)
+                    assert not separates(c,f,r,b-Q(1,10**9))
     print('PASS',total,'reserve/value/deletion cases')
