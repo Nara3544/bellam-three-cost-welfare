@@ -73,3 +73,8 @@ Thus C₁≥C>5/4 and KQb≥t+t²/(2c)+1−Q>9/20+1−Q.
 If Q₁≤37/50, substitute this upper bound for Q and Q₁, 91/20
 for K, and the resulting lower bound for b in (1). The last
 rational test in verify_inactive_stationary.py contradicts (1).
+
+Run python3 -B verify_bypass_motion.py for a separate exact rational
+regression of the two-sided motion at 13,717 parent configurations,
+including 678 bypasses and 413 ties. This checks the cutoff and
+combined-gain identities, not the global optimality assumption.
