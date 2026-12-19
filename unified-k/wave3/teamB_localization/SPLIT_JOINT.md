@@ -99,7 +99,8 @@ After (2) round h down to five decimal places.
 
 In (3) use P(T,S), B≥max(1/10,z−t) and
 a=min(1,(s_low+T)[T+z(1+T)/(S+z)]/(Z_high−T)).
-All D substitutions use s_low+t, all Z denominators Z_high.
+This a is admissible because D≥s_low+T, B≤Z_high−T and
+Z/(s+Z)≥z/(S+z). All D substitutions use s_low+t, all Z denominators Z_high.
 For each h endpoint the lower expression is concave in t
 on either side of z−1/10, so test both ends and the interior
 break if present. Use I=0 first, then the twelve slices of

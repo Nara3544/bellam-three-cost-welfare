@@ -13,6 +13,8 @@ most n(v). The zero cost trades, hence the recursion gives
     n(v)/K ≤ (E(v)/q−h)/v.
 
 The right side is increasing by convexity of E with E(0)=0.
+The selected argument is at most its cutoff by definition,
+so the same upper bound evaluated at the cutoff applies.
 For a high cutoff block as in TERMINAL_GLOBAL let p be the
 sum of z_i before that block and P=q/F_previous. Its cutoff
 is 1−PY with Y≥x and E/q=1−Y+p. All high profits in units
@@ -106,5 +108,6 @@ A nonpositive denominator contradicts v>0. Subtract the
 first bound evaluated with s_high at the left endpoint:
 the base log integral already used s_high throughout, so
 this is an upper bound for the subtracted integrand of
-that base. Floor at zero. The excess is used only in the
-final deficit test. Run python3 -B verify_split_flow.py.
+that base. Floor at zero. After this update both the deficit test and the fallback
+endpoint test use the increased H. Run python3 -B
+verify_split_flow.py. Observed PASS 591.
