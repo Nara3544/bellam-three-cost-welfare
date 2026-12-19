@@ -1,0 +1,59 @@
+# Finite exposure and the last two ranks
+
+Take a minimizing adverse pair with k distinct seller costs
+0=c₀<…<c_m, m=k−1, and any finite worst buyer. Such pairs exist by
+../../../continuous/ADJACENT.md and ../../../finite-support/THEOREM.md.
+Write Fᵢ for cumulative probabilities. For each positive rank j there
+must be a supported buyer v>cⱼ satisfying
+
+    (v−cⱼ)Fⱼ ≥ (v−c_l)F_l     for every l>j.                (1)
+
+Equivalently at reserve cⱼ this buyer bids cⱼ under adverse ties.
+
+**Proof.** Suppose no such buyer exists. Lower cⱼ by η>0, retaining
+all masses and order. Choose η smaller than every positive distance
+cⱼ−v for supported v<cⱼ. For each supported v>cⱼ the strict advantage
+of some higher bid persists over (v−cⱼ+η)Fⱼ by finiteness. Every
+changed bid in [cⱼ−η,cⱼ) is then strictly dominated whenever feasible
+by that higher bid. The old bid cⱼ is dominated too. Thus for these
+types realized welfare cannot increase at any reserve: the same ranks
+trade and an untraded cost decreased. For v<cⱼ no changed bid can
+earn positive profit, and welfare decreases by fⱼη.
+
+For v=cⱼ, if R≥v both opt out. For R<v, any newly competitive
+bid has profit at most ηFⱼ. When R≤cⱼ₋₁ the bid cⱼ₋₁ earns at
+least (cⱼ−cⱼ₋₁)Fⱼ₋₁, larger for sufficiently small η. Otherwise
+all lower ranks trade already, and trading the moved rank gives
+welfare v, exactly its old no-trade cost. Thus loss never falls,
+since first best changes only for v<cⱼ and by the same amount there.
+
+If any v<cⱼ has positive mass, first best strictly decreases while
+minimum loss stays positive and does not decrease, contradicting
+optimality. Otherwise first best is unchanged and the modified pair
+also minimizes. Its moved positive cost lies strictly below the least
+buyer. Collapse all such costs to zero by the pointwise comparison
+of ../../../continuous/SUPPORT.md §3 (it uses only attainment and
+a lower buyer bound). This gives fewer costs at the same guarantee,
+contradicting strict decrease in ADJACENT.md.
+
+## Consequences for the one-high buyer
+
+Choose the buyer of ADJACENT §2 and scale its high value to 1.
+Every other value is at most b=θ_m(1)<c_m. Define
+
+    Vⱼ = min_{l>j} (F_l c_l−Fⱼ cⱼ)/(F_l−Fⱼ),
+
+with empty minimum infinite. Condition (1) requires a buyer in
+(cⱼ,Vⱼ]. Thus if Vⱼ<1 (a high bypass), necessarily cⱼ<b.
+In particular Y_{m−1}≥Y_m when m≥2: otherwise every bid in
+[c_{m−1},c_m) loses strictly to c_m at the high value, implying
+b≤c_{m−1}, impossible. Consequently b=1−(1−c_m)/F_{m−1}
+by comparing the reserve with the top price on [c_{m−1},c_m).
+Each positive cost ≥b is a high contact.
+
+More generally, if all bids in [cⱼ,c_l) lose to some bid ≥c_l at
+the high value, then θ_l(1)≤cⱼ. For a bypassed j with this property
+the exposing low buyer must descend from a first-level edge of rank
+strictly greater than l in the canonical tree (F): all earlier
+branches have values ≤θ_l(1), including their descendants. This
+gives a restriction on nonterminal holes, not a proof of their absence.
