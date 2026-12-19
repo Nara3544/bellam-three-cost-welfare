@@ -180,3 +180,10 @@ and labels runs restricted by --slices as PARTIAL. Use --jobs to
 control concurrency. At initial check-in the full subdivision is
 still in progress. This note records necessary tests only until
 complete coverage and review are available.
+
+Run Python 3.12 -B verify_order_margin.py for an independent
+rational check against the actual adjoint differences before
+imposing stationarity. It also verifies suffix flow and the
+children subtractions. Among the seeded active examples 1195
+have zero covariance loss and 204 have positive loss. These
+finite regressions are separate from interval coverage.
