@@ -160,7 +160,7 @@ negative terms is required.
 ## Subdivision protocol
 
 Use FIRST_GLOBAL through the chord, then the same bounds as
-FULL_ORDER §1 and GAP_CONTACT for d. The five original scalar
+FULL_ORDER §1 and GAP_CONTACT for d. The scalar
 tests in this note use outward interval operations as in
 HYBRID_BOX. The inverse log arguments have the same lower
 r guard as FIRST_GLOBAL. The additional cover function bisects
@@ -177,9 +177,22 @@ Require exit zero and a PASS line for each slice separately.
 The Python driver replay_order_split.py compiles into a temporary
 directory, checks the exit status and slice index of each process,
 and labels runs restricted by --slices as PARTIAL. Use --jobs to
-control concurrency. At initial check-in the full subdivision is
-still in progress. This note records necessary tests only until
-complete coverage and review are available.
+control concurrency. The local run of verify_order_split.cpp
+(SHA-256 5daec4c2c32393c0db3d2399890d1a8c16e43da876c700965400c49cf697c335)
+produced PASS on every slice. Outer nodes in increasing slice order:
+
+    7907509 1251009 430345 171243 146047 127445 160919 227829
+    406123 761797 814355 100159 8353 3069 1457 1179
+    1031 769 471 437 315 289 251 249 121 107 103 99 91 91
+
+The total is 12523262, counting internal outer nodes but not
+subdivisions of P,h,b. The original parallel shell driver did
+not propagate every process exit status. All 30 individual logs
+were checked for their unique PASS line, which is emitted only
+after rec returns normally. The Python driver also checks
+individual process return codes. The result excludes a strict
+first drop subject to the stated dependencies and interval
+protocol. Independent review of this step remains outstanding.
 
 Run Python 3.12 -B verify_order_margin.py for an independent
 rational check against the actual adjoint differences before

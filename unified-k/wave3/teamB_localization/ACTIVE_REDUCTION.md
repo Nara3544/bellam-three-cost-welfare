@@ -3,8 +3,10 @@
 Use an attaining adverse pair with k≥8 from continuous/ADJACENT,
 normalizing the highest buyer to one. Write K=γ_k/(1−γ_k),
 q=f₀ and n for the canonical prefix in units 1/(1−γ_k).
-Full activation means n(θ₁(1))>0. The following implication
-requires complete subdivision in ORDER_SPLIT.
+Full activation means n(θ₁(1))>0. Under the dependencies and interval protocol below, an
+attaining pair with full activation implies γ_k=τ_D^(k).
+The ORDER_SPLIT computation is complete. Its analytic and
+implementation review remains outstanding.
 
 1. By TOP_CONTACT §§1–4, every positive rank up to the last
    maximum of Y_i=F_i(1−c_i)/q has that maximum. This uses
@@ -21,8 +23,8 @@ requires complete subdivision in ORDER_SPLIT.
    sum. Raising only the first lower profit keeps the order,
    giving a nonpositive adjoint there. The two-sided variation
    of its hazard is ORDER_ROWS. ORDER_SPLIT combines these
-   necessary conditions. If every closed box in that note
-   rejects, this case is impossible.
+   necessary conditions. All 30 slices of its closed box cover
+   rejected (12523262 outer nodes), excluding this case.
 4. Hence all positive profits coincide. With s=1−Y₁, full
    activation implies s>0, and c₁<1 gives s<1. The normalized
    seller has a_i=f_i/F_i in (0,1) and c_i=1−(q/F_i)(1−s).
@@ -36,7 +38,7 @@ This route does not use GAP_CONTACT's additional contact
 conclusion, HYBRID_BOX's local subdivision result, or the
 earlier large-k switch analysis. It does use the scalar
 derivations specifically cited in the component notes.
-SHORT_STARTUP gives full activation for k≥112001, so complete
-coverage would leave only inactive extremizers for 8≤k≤112000
+SHORT_STARTUP gives full activation for k≥112001, so the remaining case
+is inactive extremizers for 8≤k≤112000
 in the stated range. A finite grid regression or a partial
 set of slices is insufficient for step 3.
