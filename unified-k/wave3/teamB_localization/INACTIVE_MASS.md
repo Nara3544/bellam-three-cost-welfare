@@ -31,16 +31,14 @@ Thus Σs_i=C, s_i≤L z_i, Σa_i≤t. At the selected child v_i,
     L_{v_i} ≤ 1−μ+p_i−y_i.
 
 In fact v_i≤θ_i(1)<c_i, and the cutoff is at least c_l.
-At the cutoff a bid missing i must match at least F y_i
-in profit. With acceptance at most F_{i−1} and price at
-least the cutoff, this implies F_{i−1}(1−θ_i(1))≥F y_i.
-Expand E at the cutoff, replacing the positive parts for
-ranks l<j<i below which the cutoff lies with care: if some
-such cost exceeds the cutoff the expansion with signed gains
-would underestimate E. Instead let r<i be the largest rank
-at or below the winning missed bid price P. Then
-E(θ_i(1))≤E(P), and E(P)/F=1−μ+Σ_{l<j≤r} z_j−F_r(1−P)/F,
-which proves the bound also across holes.
+For each reserve R between c_l and the cutoff where i is
+missed, the winning price P covers some last rank r with
+l≤r<i. Since bidding c_i is feasible, F_r(1−P)≥F y_i.
+Monotonicity gives E(R)≤E(P), and direct summation gives
+E(P)/F=1−μ+Σ_{l<j≤r} z_j−F_r(1−P)/F.
+Pass to the cutoff by continuity of E. If the cutoff equals
+c_l, use R=c_l directly since the high contact wins there.
+This avoids signed gains from costs above the reserve.
 
 Now Σs_i y_i≥C²/(Lt) by Cauchy since Σs_i/y_i≤Lt.
 Also Σs_i(z−p_i)≥Σ_i s_i Σ_{j≥i}s_j/L≥C²/(2L).
@@ -48,7 +46,8 @@ So Σs_i L_{v_i}≤C D*, where
 
     D*=1−μ+z−C/(2L)−C/(Lt)>0.
 
-Cauchy gives Σ_first w n_v=Σs_i/L_{v_i}≥C/D*. In particular
+Cauchy gives Σ_first w n_v=Σs_i/L_{v_i}≥C/D*. By radial stationarity
+L−C/Q>0 since (L−C/Q)H≥C/Q+C/D*. Hence
 
     H ≥ (C/Q+C/D*)/(L−C/Q).                                 (2)
 
