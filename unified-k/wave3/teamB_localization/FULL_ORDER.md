@@ -62,14 +62,26 @@ write y for its profit in Y units and η=1−y/x. Complete every
 later rank with profit y as well. Use the actual repaired mean,
 which dominates the completed mean. For the original ordered
 seller after exclusion, take y=Y_m with no change in costs.
-In either use all ranks before the terminal level have normalized
-gain at most .17(1+r) in total by SPLIT_JOINT. If η=0 use
+In either use, all ranks strictly above the terminal profit
+level have normalized gain at most .17(1+r) in total by
+SPLIT_JOINT. Indeed the block algorithm ends each block at
+the first maximum of its remaining suffix. Before the first
+nonsingleton block every rank is therefore a suffix maximum.
+In particular if that block starts after the last strict drop,
+all intervening ranks tie Y_m. Any earlier rank strictly below
+its suffix maximum would itself have begun a nonsingleton
+block. The completion is thus ordered. Only the ranks strictly
+above y need to be charged to the prefix before the last drop.
+The ranks already tied at y have the same deficit η as the
+completed tail. If η=0 use
 UNIFORM directly. Otherwise 0<η≤3/20 by §1.
 
 Use the notation B,t,u,h,C,R of UNIFORM (C now denotes its
 exponential lower bound minus one). The total hazard A exceeds
-.27 since exp(A)≤κ(A+A²/4) by FIRST_GLOBAL on the original
-seller, impossible for A≤.27 by exp(A)≥1+A+A²/2. Hence B>.27.
+.26 since exp(A)≤κ(A+A²/4) by FIRST_GLOBAL on the original
+seller, impossible for A≤.26 since
+1+A+A²/2−κ(A+A²/4) is decreasing there and equals
+.033905 at .26. Hence B>.26.
 For η in [l,e], set J=.17/(1−e). The hazards preceding the
 terminal level sum to at most J(1+r), since each such gain
 per hazard is at least 1−e. Therefore
@@ -111,7 +123,7 @@ Two improvements to UNIFORM's ordered strip test suffice.
   weight only after this subtraction.
 
 Run python3 -B verify_wide.py. The rational subdivisions for
-[0,.10], [.10,.125], [.125,.15] visit 2993, 2257, 4915 boxes.
+[0,.10], [.10,.125], [.125,.15] visit 3007, 2283, 5085 boxes.
 The lower ratio update using B−J is skipped unless its lower
 endpoint is positive. For f use lower r/B,t,h and upper e/B
 (the quotient increases in r/B). The Taylor cap decreases
@@ -129,3 +141,27 @@ is unchanged because the original buyer is fixed. Thus the
 strict high credit dominates all low debits, a contradiction.
 Every block is a singleton. Applying §2 once more to the original
 seller gives the asserted raw agreement.
+
+
+## Review clarification
+
+The .27 cutoff of the initial version was invalid. The .26
+cutoff and counts above supersede it. FIRST_PROOF C10 is
+not a dependency.
+
+For the transfer, let r* be the last index of the repaired
+block. For v≤c_{r*}, ranks beyond r* have no positive gain.
+They cannot affect E(v), feasible positive bids, or arguments
+of children. Induction on the cost cells therefore identifies
+the prefix with the completed recursion using the repaired
+mean. At larger low buyer values only the block cutoffs
+are differentiated in TOP_CONTACT §3. For each moved cost,
+the varying argument t lies between its repaired cutoff
+and its original cost, hence never exceeds c_{r*}. Earlier
+positive ranks have Y_j≤x, so the jump payment uses
+(1−t)(1/P_j−1)≤Y_j(1−P_j)≤t−s. With l=1−P_previous y,
+the high increments telescope from l, and the low charge
+uses the same factor qy by the repaired spacings. The
+moment Σ w(v−s)/(1−v) concerns the original buyer throughout,
+so it remains strictly below one. The comparison remains
+strict since the repaired cells have positive increments.

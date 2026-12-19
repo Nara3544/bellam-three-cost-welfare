@@ -20,7 +20,7 @@ def check(box, gap):
     l=B*(1-t-u)
     h=sum((-l)**i/factorial(i) for i in range(10))
     if h<=0:raise ArithmeticError("Taylor lower bound")
-    if gap and B<=Q(27,100):return True
+    if gap and B<=Q(26,100):return True
     if gap and not b:return False
     w=(u+t*h)*(1-gap)
     v=b*r+w
