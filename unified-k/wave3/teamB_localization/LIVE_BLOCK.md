@@ -7,12 +7,17 @@ high rank (zero if none), F=F_l, Q=q/F, C=1/F,
 Let U=θ_m(1), D=E(U)/F, and use H from TERMINAL_GLOBAL.
 
 If l>0 put h=M/(qK). Then h<c₁ by INACTIVE_TRANSFER.
+Below and at c₁ there are no positive-cost gains, so the
+canonical formula is n(v)=max(0,K−M/(qv)) for 0<v≤c₁.
+In particular n(c₁)>0. Above c₁ monotonicity keeps n positive.
 Consequently the inactive ranks form exactly the first high
 record block: a reserve c₁ yields positive envelope score, and
 at c₁ the smallest maximizing cost index l' has all ranks through
 l' covered, with every higher rank missed. Below c₁ only the
 zero-cost group can displace this bid, hence all these first
-l' cutoffs coincide. Thus l=l'. In particular c_l is a high
+l' cutoffs coincide with the first one, which has zero score
+by hypothesis. Every later cutoff is at least c₁ and hence
+has positive score. Thus l=l'. In particular c_l is a high
 contact. At reserve c_l it still wins, so every live high bid
 profit divided by F is at most 1−c_l. With a=Σ_{i>l} fᵢ/Fᵢ,
 
@@ -42,7 +47,15 @@ Consequently C/D≤KH−dΣ w/L_v. Cauchy gives
 Σ w/L_v≥H²/(Σ w L_v)≥Q U H²/(Dz), proving (2).
 
 The exact sum in (1) also gives C/D≤KH−KdH²/(C+dH)
-by the same Cauchy argument, hence H≥C/(KD−d) with KD>d.
+by the same Cauchy argument. Multiplying by D(C+dH)/C gives
+0<C≤(KD−d)H, proving KD>d and H≥C/(KD−d).
+Changing normalization from q to F scales all edge gains,
+denominators and mean by the same Q. Child weights are ratios
+and scores are unchanged. The affine variation proving (2) in
+INACTIVE_TRANSFER uses only positivity of retained arguments
+and high equality, so applies also when l=0. In unnormalized
+units its root derivative is 1 and each nonroot source is
+1−q(K+1−n_v), yielding Σw(K+1−n_v)=(1+H)/q with 1/q=C/Q.
 For the radial identity (2) in INACTIVE_TRANSFER the first-level
 scores alone contribute at least C/D. Thus
 
