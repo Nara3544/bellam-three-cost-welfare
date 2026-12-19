@@ -33,3 +33,7 @@ the remaining derivatives multiplies each source by its tree weight.
 At the root only the child sum enters. This identity reduces the
 lower portion of the tree to its total mass, leaving a sign problem
 over the higher nodes.
+
+Python 3.12 with -B on verify_switch.py checks all 36 switches of
+eight rational diagonal examples using forward hazard differentiation
+and the ordered adjoint. These include the three k=8,9,10 witnesses.
