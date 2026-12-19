@@ -49,3 +49,30 @@ scores alone contribute at least C/D. Thus
     (K+1−C/Q)H ≥ C/Q+C/D.
 
 These estimates remain valid for an arbitrary choice of maximizers.
+
+## At least two high branches are live
+
+Suppose only rank m is live. Put b=f_m. Then F=1−b,
+C=1/(1−b), U=1−(1−c_m)/F by EXPOSURE, z=b(1−U),
+D=U−μ. Set d₀=b²/(1−b)+bU, so d=d₀+μ. Necessarily
+
+    μ≥d₀(1−Q)/((K+1)Q−1),   d<KQU,
+    (K+1−C/Q)Kz ≥ d(C/Q+C/D).
+
+The first bound uses μ≥(1−Q)h and the positive denominator
+from radial stationarity. The second uses c₁≤U. The third
+uses H≤z/(Qh)=Kz/d by cancellation, since every selected
+value exceeds h by the minimum-value argument.
+
+Finally n=n(U)=C/z≤K+1. At its selected maximizing value v,
+all child scores are ≤n, so nQv+d≤K L_v. Convexity gives
+L_v≤Dv/U, whence
+
+    n Q U + d ≤ K D.
+
+Run python3 -B verify_live.py (PASS 2549). The cube coordinates
+are b,U,Q. Use K≤91/20 everywhere, C and d₀ at lower endpoints,
+z at upper b and lower U, μ at lower d₀ and upper Q. The radial
+test multiplies by z only when its coefficient is nonnegative
+(otherwise rejection is automatic). All rejected boxes contradict
+one of the displayed necessary conditions or the score ceiling.
