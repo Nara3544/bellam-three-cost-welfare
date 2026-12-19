@@ -17,6 +17,8 @@ def check(c, f):
     if not h<c[1] or 1-profit(l,1)/q>h:return None
     H=Y=M=AY=D=B=E=Gsum=X=loss=Q(0)
     ties=0
+    L0=L1=Q(0)
+    previous=None
     for v in sorted({Q(i,24) for i in range(1,25)}|{c[1]+s}):
         y=v-c[1]
         if y<=0:continue
@@ -28,6 +30,11 @@ def check(c, f):
         assert j<=l and (j==1)==(y<=s)
         assert g+t>=c[1] and t<=c[1]-r*y and g<=o*y
         assert j!=1 or g==r*y
+        ell=K*(1-h*(t+g)/t**2)
+        if previous is not None: assert ell<=previous
+        previous=ell
+        L0+=w*ell
+        L1+=w*y*ell
         ties+=int(y==s)
         H+=w
         Y+=w*y
@@ -40,6 +47,7 @@ def check(c, f):
         X+=w*g/t
         loss+=w*y*(c[1]-t)
     if not Y:return None
+    assert L0*Y>=H*L1
     a=AY/Y
     assert B<=a*E and c[1]*E<=D
     assert Gsum+(1+r)*B<=(o+(1+2*r-o)*a)*D/c[1]
