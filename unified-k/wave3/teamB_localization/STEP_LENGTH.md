@@ -69,7 +69,7 @@ in [24,30] with lower r at least .0015. Elsewhere it pays
 .006 on the base price. No change to the optional errors.
 
 Run python3 -B verify_step_price.py or add --python to use
-the second integral implementation. The C++ integral counts
+the second integral implementation. The C++ box counts
 are 9899 11407 222893 3961 4561 7467 17199 21987 28473.
 Together with FINITE_GAP this gives full activation for
 k≥2401 under the inherited hypotheses.
