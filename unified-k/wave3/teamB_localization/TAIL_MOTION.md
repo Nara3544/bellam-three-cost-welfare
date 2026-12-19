@@ -1,7 +1,7 @@
 # Moving any suffix below a strict high-profit record
 
 Use TERMINAL_GLOBAL's attaining seller, high normalization and full
-activation. Suppose Y_{j−1}>x=max_{i≥j} Yᵢ for some j≥2. Even when
+activation (n(θ₁(1))>0). Suppose Y_{j−1}>x=max_{i≥j} Yᵢ for some j≥2. Even when
 both sides have holes, the normalized tail gain must satisfy
 
     B=Σ_{i≥j} zᵢ > 1/10,    zᵢ=fᵢ(1−cᵢ)/q.
@@ -108,6 +108,7 @@ with n̄≥1/(qZ)=(1+Z+d)/Z. After division by K we obtain
     G = D(H+1+1/Z)/κ − t + h(D/Z+1−1/D) ≤ 0.
 
 Here D=s+t. If t≥3/10, F is bounded below by testing 3/10.
+By the first section B>1/10, so t<Z−1/10.
 G is concave in t (second derivative −2h/D³), so it suffices
 to exclude both endpoints of [3/10,Z_upper−1/10] when F
 does not exclude the box. Freeze H at its logarithmic lower
