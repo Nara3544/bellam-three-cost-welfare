@@ -20,7 +20,9 @@ sign even if a discarded edge has cutoff zero. At a nonroot node
 E'=E−q, M'=M−1+q, and all positive-cost gains scale.
 Using unnormalized gains and denominators in TERMINAL_GLOBAL's
 unfolding gives local source 1−q−q(K−n_v), since
-(K−n_v)E+Σgᵢ n_child=M. The root source is 1. Hence
+(K−n_v)E+Σgᵢ n_child=M. The root source is 1. The frozen score equals 1 initially
+and is bounded above by 1 for both signs of the perturbation
+by TERMINAL_GLOBAL. Its derivative therefore vanishes. Hence
 
     Σ_nonroot w(K+1−n_v)=(1+H)/q.                             (2)
 
@@ -51,11 +53,11 @@ applying (2) proves (1).
 A stronger test follows by retaining the leaf motion term:
 replace K−d/c in (1) by
 
-    max_{c≤v≤1} (1−c/v)[K−d/c−p d v/c²]₊.
+    max_{c≤v≤1} (1−c/v)[K−d/c−p d (v−c)/c²]₊.
 
 Indeed at a retained first edge the combined debit per unit v
-is (1−c/v)(K−d/T−p d v/T²), increasing in T≤c. Missing
-edges have zero debit. In particular c>(1+p)h is necessary.
+is (1−c/v)(K−d/T−p d (v−T)/T²), increasing in T≤c. Missing
+edges have zero debit.
 This restriction uses neither first-rank contact nor full activation.
 
 ## Charging the surplus of the moved leaf
@@ -66,13 +68,18 @@ Its incoming weight relative to its parent is p(v−c)/T.
 Each such leaf has a unique parent. Hence a further valid
 replacement coefficient in (1) is
 
-    max_{c≤v≤1} (1−c/v)[K−(d+p(c−h))/c−p d v/c²]₊
-    ≤ [√[K−(d+p(c−h))/c]₊ − √(p d/c)]₊²,
+    max_{c≤v≤1} (1−c/v)[K−(d+p(c−h))/c−p d (v−c)/c²]₊
+    ≤ [√[K−(d+p(c−h))/c+p d/c]₊ − √(p d/c)]₊²,
 
 where the first square root is of the positive part. To see
-this put y=v/c≥1, A=K−(d+p(c−h))/c and B=p d/c.
+this put y=v/c≥1, A=K−(d+p(c−h))/c+p d/c and B=p d/c.
 If A≤B the maximum vanishes; otherwise use A/y+By≥2√(AB).
-In particular p<K and h/c<(K−p)/(K−p+pK). Also (2) and
+Since A−B=(K−p)(1−h/c), necessarily p<K. Also (2) and
 strict positivity of all retained scores force q(K+1)>1 and
 H>1/[q(K+1)−1]. These are constraints on every attaining seller
 with an inactive first branch, including sellers with bypasses.
+
+
+Correction after TRANSFER_REVIEW: the motion term contains v−T.
+The former claims c>(1+p)h and h/c<(K−p)/(K−p+pK) are
+withdrawn. Neither is used in the main estimate or LIVE_BLOCK.
