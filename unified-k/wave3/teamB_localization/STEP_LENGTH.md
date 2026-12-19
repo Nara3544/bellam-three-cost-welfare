@@ -73,3 +73,9 @@ the second integral implementation. The C++ integral counts
 are 9899 11407 222893 3961 4561 7467 17199 21987 28473.
 Together with FINITE_GAP this gives full activation for
 k≥2401 under the inherited hypotheses.
+
+The independent Python integral implementation matched the C++
+box and cell counts for all nine bands (maximum scaled sum
+2348604283144). The x-floor constants in the scalar check were
+corrected separately to .135 and .185 before the final C++
+replay. This change does not affect either integral source.
