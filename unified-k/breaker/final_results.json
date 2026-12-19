@@ -1,0 +1,58 @@
+{
+  "H1a_in_gap_scan": {
+    "4": {
+      "K": 5.602330448745053,
+      "n_Sge1_tested": 3,
+      "max_S_minus_Sp": -0.06908463521180286
+    },
+    "5": {
+      "K": 5.1431631471212516,
+      "n_Sge1_tested": 0,
+      "max_S_minus_Sp": -1000000000.0
+    },
+    "6": {
+      "K": 4.8884165379398645,
+      "n_Sge1_tested": 0,
+      "max_S_minus_Sp": -1000000000.0
+    }
+  },
+  "H2d_at_exact_staircase_hazards": {
+    "4": "HELD",
+    "5": "HELD",
+    "6": "HELD",
+    "7": "HELD",
+    "8": "HELD"
+  },
+  "H4_fixed_recheck": {
+    "3": {
+      "best_S_at_Kd": 0.9999999999999984,
+      "diff_from_1": -1.5543122344752192e-15,
+      "tag": "staircase_baseline"
+    },
+    "4": {
+      "best_S_at_Kd": 0.9999999999999993,
+      "diff_from_1": -6.661338147750939e-16,
+      "tag": "staircase_baseline"
+    },
+    "5": {
+      "best_S_at_Kd": 0.999999999999999,
+      "diff_from_1": -9.992007221626409e-16,
+      "tag": "staircase_baseline"
+    },
+    "6": {
+      "best_S_at_Kd": 0.999999999999998,
+      "diff_from_1": -1.9984014443252818e-15,
+      "tag": "staircase_baseline"
+    },
+    "7": {
+      "best_S_at_Kd": 0.9999999999999984,
+      "diff_from_1": -1.5543122344752192e-15,
+      "tag": "staircase_baseline"
+    },
+    "8": {
+      "best_S_at_Kd": 0.9999999999999987,
+      "diff_from_1": -1.3322676295501878e-15,
+      "tag": "staircase_baseline"
+    }
+  }
+}
