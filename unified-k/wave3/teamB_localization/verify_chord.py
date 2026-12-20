@@ -4,12 +4,13 @@ if not __debug__: raise RuntimeError('assertions required')
 scale=10**16
 def down(x):return F(x.numerator*scale//x.denominator,scale)
 def up(x):return -down(-x)
-def witness(m,K):
-    x=F(93644,100000)
+def witness(m,K,*,x=F(93644,100000),profile=None):
     s=1-x
     P=[F(1)]
     for i in range(m):
         hazard=(F(5725,10000)+F(1,5)*(F(2*i+1,m)-1))/m
+        if profile is not None:
+            hazard=profile(F(2*i+1,m)-1)/m
         P.append(down(P[-1]*(1-hazard)))
         assert 0<P[-1]<P[-2]
     a=[1-p/q for p,q in zip(P[1:],P)]

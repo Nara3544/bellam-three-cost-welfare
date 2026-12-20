@@ -44,6 +44,7 @@ on the unrestricted theorem and the dependencies in those notes.
 
 | Costs | Activation argument |
 |---|---|
+| 164–165 | CUBIC_CHORD with INTERIOR_TANGENT |
 | 166–172 | INTERIOR_TANGENT |
 | 173–181 | ABOVE_COST |
 | 182–190 | INITIAL_RATIO |
@@ -59,7 +60,7 @@ on the unrestricted theorem and the dependencies in those notes.
 | 601–900 | SHIFT_PRICE |
 | 901 and above | WIDER_PRICE and the larger-count results it cites |
 
-This leaves inactive extremizers for 8≤k≤165 in the stated
+This leaves inactive extremizers for 8≤k≤163 in the stated
 range. A finite grid regression or a partial set of slices is
 insufficient for step 3.
 
