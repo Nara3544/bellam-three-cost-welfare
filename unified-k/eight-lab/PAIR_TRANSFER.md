@@ -54,3 +54,46 @@ This excludes the remaining inactive case conditional on the
 attaining reduction, prior live-count and Q bounds and the cone.
 It does not certify global minimization of the diagonal family.
 Run python3 -B check_pair_transfer.py for the scalar check.
+
+## Direct two-atom calculation answering AUDIT_LOW_PAIR O1 and O2
+
+The following replaces the appeal to LOW_PAIR's Jensen step above.
+Use ξ=w/(1−w), z_i=(U_i+ξ)/(1+ξ), a=s/(s+ξ), and
+H_aligned=(M+ξ)/(1+ξ) as in INACTIVE-ONE §1. Put p_c=u, p_b=v,
+λ_d=p_d d/w, t_d=H_aligned/(Tqa d). Since n(c)>0 and
+g_b≥g_c≥n(c), both t_d are strictly between zero and one.
+In particular no truncation at 1 is needed. The weights sum to one.
+
+First compute the denominator *once*. For every z≥b,
+
+    Qz+u(z−c)+v(z−b)=z−w.
+
+At z_i this equals U_i/(1+ξ). Adding aligned live gains gives
+D_i/(1+ξ), in units of q. Now divide each low positive numerator
+by q/(1+ξ), without changing this common denominator. Exactly,
+
+    (1+ξ)p_d(z_i−d)g_d
+      = λ_d ξ T(1−t_d) [z_i/d−1]
+      = λ_d ξ T(1−t_d) [Tq t_d a(U_i+ξ)/(M+ξ)−1].
+
+Since U_i≥s, a(U_i+ξ)≤U_i. Write B_i=Tq U_i/(M+ξ).
+For t=Σλ_d t_d=H_aligned(u+v)/(Tqa w), the sum is therefore at most
+
+    ξT [(1−t)(B_i t−1) − B_i λ_c λ_b (t_c−t_b)²].
+
+This is a polynomial identity after the one inequality just given.
+Dropping the nonpositive variance term gives exactly the single
+parameter expression at all five positions. No fictitious change
+of the denominator or of any seller mass is involved.
+
+For strictness, let n_i>0 denote the original live scores and G_i
+their original gains at 1. The raw slack η holds at every positive
+argument, so passage to the supremum at a live cutoff gives
+n_i+η≤H_i(t). Thus H_i(t)−η≥0 and G_i≤qW_i/(1+ξ) imply
+
+    J = Σ G_i n_i ≤ q Σ W_i H_i(t)/(1+ξ) − η q S/(1+ξ)
+      ≤ 1 − η q S/(1+ξ) < 1.
+
+Here S=ΣW_i>0. The penultimate inequality uses only the non-strict
+cone bound of INACTIVE-ONE §3 with this t. The one-inactive
+multiplicative sharpening is unnecessary.
