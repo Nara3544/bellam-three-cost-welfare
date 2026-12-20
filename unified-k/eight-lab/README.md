@@ -182,3 +182,17 @@ attaining seller at eight costs has equal positive profits and
 floor already gives γ₈≥907/1107. Reaching the stated milestone
 by the same route requires a stronger diagonal certificate, or
 a certificate restricted to the possible attaining diagonals.
+
+## Exterior pilot at the milestone
+
+The [diagonal bridge pilot](DIAG_BRIDGE.md) gives a direct
+orthant certificate at radius 1/1173. The
+[pattern-specific shift check](diag_bridge_orthant_load.py)
+extends it to radius 1/1160. Its coordinate-axis forced
+residual crossings do not bound the full eight-dimensional
+negative region. An exact mixed-direction point has radius
+greater than .02, negative forced residual and positive
+two-generation corrected residual. The corrected residual's
+point scan is a diagnostic for a future global proof. The
+exterior of the certified centered box remains open at the
+milestone odds.
