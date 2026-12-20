@@ -15,6 +15,18 @@ so this argument needs no optimality or monotonicity
 property of the search. Use the right record at a shared
 endpoint. At S=32 both adjacent band checks apply.
 
+## Reading the error tables
+
+All three windows follow SHORTER_FLOOR and PREFIX_MEAN. In
+units of 10⁻⁵ the original projected records include 3000,
+3000 and 1000 at the band ends 24, 29 and 30 respectively.
+The script dictionaries give additions to these values.
+The tables below include both parts. For instance, in the
+129–133 window 4369+3000=7369, 5402+3000=8402 and
+6064+1000=7064. Each replacement on [29,30] similarly
+subtracts 1000 for the projection and uses the total in the
+optional integral. For all later bands the base error is zero.
+
 ## Window 129–133
 
 Run verify_upper407.py and verify_129.py with assertions enabled.
@@ -24,7 +36,8 @@ and .070, with legacy bound .084. Below 20 use .119, then
 .0731 below 24 reduced to .0719 for r_lo≥.0221. The mass
 floor on [24,30] is 1.42, verified by the same substitution
 in verify_band_mass.py as in both integral implementations.
-The length floor for the band ending at 29 is .232.
+The length floor for the band ending at 29 is .232. For the
+band ending at 36 the coarse and final floors are .104 and .164.
 
 Totals in units of 10⁻⁵ have initial values 7369, 8402, 7064,
 6232, 3900 and 378 through the band ending at 42. The later
