@@ -60,3 +60,7 @@ error is larger than .018 in INTERIOR_TANGENT because the
 window here uses the higher odds cap. The 11e/4 allowance
 enters the local coefficient for 24≤S≤30, while 10e/4
 enters the scalar check of 1.11 for 20≤S≤24.
+
+The Python and C++ integral implementations agreed on every
+band's box count, cell count and depth. replay_activation.py
+157 reports MATCH with 2455819 boxes and 91527035 cells.
