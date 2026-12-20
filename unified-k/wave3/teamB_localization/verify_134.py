@@ -1,9 +1,9 @@
-"""Apply the dual-gap test to 134 through 138 costs."""
+"""Apply the dual-gap test to 134 through 143 costs."""
 from pathlib import Path
 src=Path(__file__).with_name('verify_mean_gap.py').read_text()
 for a,b,n in [
- ('213,g0','133,g0',1),('214..226','134..138',1),
- ('4055','4065',1),('5055','5065',2),('226','138',3),('452','276',4),
+ ('213,g0','133,g0',1),('214..226','134..143',1),
+ ('4055','4065',1),('5055','5065',2),('226','143',3),('452','286',4),
  ('24:23,29:30,30:36,32:37,36:29','24:4152,29:5149,30:5803,32:5963,36:5130,42:51',1),
  ('24?23:u.Shi==29?30:u.Shi==30?36:u.Shi==32?37:u.Shi==36?29',
   '24?4152:u.Shi==29?5149:u.Shi==30?5803:u.Shi==32?5963:u.Shi==36?5130:u.Shi==42?51',1),
@@ -23,7 +23,7 @@ src=src.replace("replace('A=405*U','A=406*U')","replace('A=405*U//100','A=4065*U
 from adaptive_bins import adapt, normalize
 src=adapt(src)
 assert src.count('=finite(tangent_cut.')==2
-src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\nfrom prefix_mean import improve\ntangent_cut.cpp=improve(trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,138),False),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=improve(trials(tighten(extend(finite(tangent_cut.py,True),True),True,138),True),True)')
+src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\nfrom prefix_mean import improve\ntangent_cut.cpp=improve(trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,143),False),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=improve(trials(tighten(extend(finite(tangent_cut.py,True),True),True,143),True),True)')
 src=src.replace('134000000+0*box_x','133000000+0*box_x')
 for key,bonus in [
     ('        slope-=md(dd(min(a,box_x),P),max(0,box_w-slope))',"""
@@ -96,12 +96,14 @@ def refine(data,env):
             out.append([u,mu,k*(2 if n>1 else 1),fine])
         L=U
     assert all(any(4*row[0]==i*Q for row in out) for seq in steps.values() for i,_ in seq)
+    assert all(any(8*row[0]==i*Q for row in out) for i,_ in optional)
     return out
 
 for op in ('/','//'):
     old=f'md(4037*U{op}1000,4037*U{op}1000)'
     assert src.count(old)==1
     src=src.replace(old,old.replace(',4037',',4064'))
+optional=list(enumerate((6704,6599,6489,6374,6254,6129,5999),233))
 steps={32: [(122,5398),(124,5290),(125,4923),(126,4538),(127,4133)],
        36: [(129,4680),(130,4214),(131,3731),(132,3230),(134,2174),(136,1049)]}
 
@@ -133,6 +135,11 @@ def scale(source):
         source=source.replace('u.error+=','u.price=(u.Shi==29?71*U/100:u.Shi==30?84*U/100:u.Shi==32?87*U/100:u.Shi==36?91*U/100:u.price);u.error+=')
         source=source.replace('    low_mass=143','    price={29:71,30:84,32:87,36:91}.get(hi,price)\\n    low_mass=143')
     if 'get(cap,0)' in source:
+        assert source.count('30:5803')==1
+        expr='5803'
+        for boundary,total in optional:
+            expr=f'({total-1000} if 8*L>={boundary}*Q else {expr})'
+        source=source.replace('30:5803',f'30:{expr}')
         for hi,initial in ((32,5963),(36,5130)):
             key=f'{hi}:{initial}'
             assert source.count(key)==1
@@ -145,11 +152,21 @@ def scale(source):
         b='I price=u.price,error=u.error;'
         assert source.count(a)==source.count(b)==1
         py,cpp=a,b
+        for boundary,total in optional:
+            test=f'8*md(p,U+k)>={boundary-8}*U'
+            py+=f'\n    if band[1]==30 and {test}:err={total*10000}'
+            cpp+=f'\n    if(u.Shi==30 && {test})optional_error={total*10000};'
+        cpp=cpp.replace(b,b+'\n    I optional_error=u.error;',1)
+        assert source.count('u.price,u.error,')==1
+        source=source.replace('u.price,u.error,','u.price,optional_error,')
         for hi,seq in steps.items():
             for boundary,amount in seq:
                 test=f'4*md(p,U+k)>={boundary-4}*U'
                 py+=f'\n        if band[1]=={hi} and {test}:chosenerr={amount*10000}'
                 cpp+=f'\n    if(u.Shi=={hi} && {test})error={amount*10000};'
+        flags=py.index('\n    if band[1]==30')
+        after=py.index('\n        if band[1]==32')
+        py=py[:flags]+py[after:]+py[flags:after]
         source=source.replace(a,py).replace(b,cpp)
     if 'get(cap,0)' not in source:
         assert source.count('witness(133,g0/(1-g0)+delta)')==1

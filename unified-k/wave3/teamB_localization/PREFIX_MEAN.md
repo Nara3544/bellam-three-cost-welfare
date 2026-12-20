@@ -43,3 +43,20 @@ coarser two splits of LOCAL_DENSITY for this window.
 The projected margin is now 683700 trillionths over 534
 records and 144024 cells. This is a partial check pending
 coverage of the startup bands.
+
+## Extension through 143
+
+Take the same chord with 133 steps, κ=4.065 and δ≤.027,
+but allow N=143 throughout the harmonic, AM-GM and finite
+gap bounds. This covers 134 through 143 in one run. For the
+optional price .84 on [29,30] use total errors in units of 10⁻⁵
+
+    6803 6704 6599 6489 6374 6254 6129 5999
+
+on successive eighths. Each internal endpoint belongs to the
+refined mesh. The projection dictionary subtracts the existing
+1000 from each entry. The integral uses the total directly
+and changes only the optional comparison. The same lower
+endpoint argument as for the quarters applies. Minimum
+projected margin remains 683700 trillionths. The separate
+verify_139.py is unnecessary for this test.
