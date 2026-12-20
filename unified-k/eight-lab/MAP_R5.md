@@ -425,7 +425,12 @@ python3 -B replay_r5.py to recompute all three batches sequentially
 in a fresh directory. The first batch deliberately stops after 599
 successful controls (exit 2, PARTIAL). Four redundant controls for
 the special suffix are discarded. The second batch covers 238 and
-the final batch verifies the two halves. Only their union suffices.
+the final batch verifies the two halves. Only their union suffices. The fresh arithmetic replay reached
+`PASS r=5 arithmetic replay` with 599 initial roots, 238
+remaining roots and 14 local controls. After discarding the
+four redundant roots the coverage check counted 595+238 full
+root controls and verified both closed halves for the one
+remaining suffix.
 
 ## 11. Every high test with at least two inactive positive ranks
 

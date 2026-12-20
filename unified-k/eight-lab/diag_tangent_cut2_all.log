@@ -1,0 +1,95 @@
+RESOURCE thread_env=1 pid=62114
+E0 exact-center: maxden=156250000000000000000000000 root=4.543610211082804 star=+1.224743183341e-06 high=+6.146146806041e-08 pass*= True passHigh=True (0.05s)
+E0 cap-10: maxden=10 root=4.543609855180454 star=+1.121114278292e-06 high=-4.216744236859e-08 pass*= True passHigh=False (0.05s)
+E0 cap-20: maxden=17 root=4.543610131330378 star=+1.201521485597e-06 high=+3.823976976667e-08 pass*= True passHigh=True (0.05s)
+E0 cap-50: maxden=47 root=4.543610204997869 star=+1.222971418934e-06 high=+5.968970364759e-08 pass*= True passHigh=True (0.05s)
+E0 cap-100: maxden=97 root=4.543610210905192 star=+1.224691467811e-06 high=+6.140975252774e-08 pass*= True passHigh=True (0.05s)
+E0 cap-200: maxden=199 root=4.543610211018509 star=+1.224724462557e-06 high=+6.144274727492e-08 pass*= True passHigh=True (0.05s)
+E0 cap-500: maxden=487 root=4.543610211042923 star=+1.224731571035e-06 high=+6.144985575367e-08 pass*= True passHigh=True (0.05s)
+E0 cap-1000: maxden=997 root=4.543610211081060 star=+1.224742675596e-06 high=+6.146096031591e-08 pass*= True passHigh=True (0.05s)
+E0 cap-2000: maxden=1853 root=4.543610211082802 star=+1.224743182938e-06 high=+6.146146765783e-08 pass*= True passHigh=True (0.05s)
+SELECTED cap-20
+IDENTITY cap-20 rounded CENTER: PASS; residual=+1.201521485597e-06 error=2.322e-08 minT=+1.017e+00
+IDENTITY cap-20 full CENTER: PASS; residual=+1.172625071543e-06 error=2.344e-08 minT=+1.017e+00
+IDENTITY cap-20 increasing: PASS; residual=+1.954259954892e-01 error=1.389e-07 minT=+1.001e+00
+IDENTITY cap-20 decreasing: PASS; residual=+1.173368814991e-01 error=1.888e-06 minT=+1.003e+00
+IDENTITY cap-20 mixed: PASS; residual=+6.458274526202e-02 error=2.766e-07 minT=+1.003e+00
+EXACT-E0 center replay: PASS (zero tangent error)
+DEGREE DAG nodes=1376 upper=(14, 14, 13, 11, 9, 7, 3, 15)
+DEGREE var=0 specializations=14,14 upper=14
+DEGREE var=1 specializations=14,14 upper=14
+DEGREE var=2 specializations=13,13 upper=13
+DEGREE var=3 specializations=11,11 upper=11
+DEGREE var=4 specializations=9,9 upper=9
+DEGREE var=5 specializations=7,7 upper=7
+DEGREE var=6 specializations=3,3 upper=3
+DEGREE var=7 specializations=15,15 upper=15
+DEGREE upper metrics: tensor=193,536,000 int64=1.442GiB guard=794991001396181990400 pass=False
+DEGREE measured metrics: {'degrees': (14, 14, 13, 11, 9, 7, 3, 15), 'tensor_entries': 193536000, 'int64_GiB': 1.44195556640625, 'bernstein_guard': 794991001396181990400, 'guard_pass': False}
+FACE moderate-s=0: N + (+8.829329e-04), Q 0
+FACE moderate-s=1/2: N + (+3.833428e+02), Q +
+FACE moderate-s=1: N + (+4.509700e+04), Q +
+FACE a1=0,s=1/2: N + (+2.436071e+02), Q +
+FACE a1=1,s=1/2: N + (+3.129704e+05), Q +
+FACE a2=0,s=1/2: N + (+1.850631e+02), Q +
+FACE a2=1,s=1/2: N + (+7.610764e+04), Q +
+FACE a3=0,s=1/2: N + (+1.655378e+02), Q +
+FACE a3=1,s=1/2: N + (+2.084907e+04), Q +
+FACE a4=0,s=1/2: N + (+1.697404e+02), Q +
+FACE a4=1,s=1/2: N + (+6.812991e+03), Q +
+FACE a5=0,s=1/2: N + (+1.934989e+02), Q +
+FACE a5=1,s=1/2: N + (+2.690728e+03), Q +
+FACE a6=0,s=1/2: N + (+2.383117e+02), Q +
+FACE a6=1,s=1/2: N + (+1.273229e+03), Q +
+FACE a7=0,s=1/2: N + (+2.567199e+02), Q +
+FACE a7=1,s=1/2: N + (+9.340139e+02), Q +
+FACE all-a=0,s=0: N 0 (+0.000000e+00), Q 0
+FACE all-a=1,s=0: N + (+3.896381e+09), Q 0
+FACE alternating,s=0: N 0 (+0.000000e+00), Q 0
+FACE all-a=0,s=1/2: N + (+1.101001e+01), Q +
+FACE all-a=1,s=1/2: N + (+9.708816e+07), Q +
+FACE alternating,s=1/2: N + (+1.617150e+05), Q +
+FACE all-a=0,s=1: N + (+4.509700e+04), Q +
+FACE all-a=1,s=1: N + (+4.509700e+04), Q +
+FACE alternating,s=1: N + (+4.509700e+04), Q +
+GUARD probe=0 negativeT=10 tan=+1.022e+03 forced=+1.005e+03 der1=+1.006e+03 true=+2.527e+03
+GUARD probe=1 negativeT=6 tan=+5.209e+02 forced=+5.087e+02 der1=+5.106e+02 true=+1.173e+03
+GUARD probe=3 negativeT=10 tan=+1.119e+02 forced=+9.979e+01 der1=+1.009e+02 true=+1.618e+02
+GUARD probe=4 negativeT=14 tan=+2.407e+00 forced=+2.540e+00 der1=+2.572e+00 true=+2.583e+00
+GUARD probe=5 negativeT=12 tan=+2.370e+00 forced=+2.488e+00 der1=+2.520e+00 true=+2.530e+00
+GUARD probe=6 negativeT=5 tan=+1.995e+00 forced=+2.032e+00 der1=+2.046e+00 true=+2.049e+00
+GUARD probe=7 negativeT=10 tan=+1.918e+00 forced=+2.031e+00 der1=+2.048e+00 true=+2.053e+00
+GUARD probe=8 negativeT=15 tan=+3.972e+00 forced=+4.730e+00 der1=+4.962e+00 true=+5.166e+00
+GUARD probe=9 negativeT=3 tan=+3.145e+00 forced=+3.141e+00 der1=+3.186e+00 true=+3.198e+00
+GUARD probe=10 negativeT=2 tan=+1.527e+01 forced=+1.259e+01 der1=+1.354e+01 true=+1.594e+01
+GUARD probe=11 negativeT=8 tan=+2.188e+00 forced=+2.288e+00 der1=+2.311e+00 true=+2.318e+00
+GUARD probe=12 negativeT=5 tan=+1.822e+00 forced=+1.862e+00 der1=+1.872e+00 true=+1.875e+00
+GUARD probe=13 negativeT=14 tan=+2.441e+00 forced=+3.013e+00 der1=+3.084e+00 true=+3.127e+00
+GUARD probe=14 negativeT=9 tan=+1.234e+00 forced=+1.235e+00 der1=+1.235e+00 true=+1.235e+00
+GUARD probe=15 negativeT=13 tan=+4.074e+00 forced=+4.978e+00 der1=+5.280e+00 true=+5.701e+00
+GUARD probe=16 negativeT=6 tan=+2.004e+00 forced=+2.110e+00 der1=+2.133e+00 true=+2.143e+00
+GUARD probe=17 negativeT=7 tan=+1.734e+00 forced=+1.739e+00 der1=+1.744e+00 true=+1.744e+00
+GUARD probe=18 negativeT=11 tan=+3.239e+00 forced=+4.164e+00 der1=+4.311e+00 true=+4.483e+00
+GUARD probe=19 negativeT=9 tan=+1.582e+00 forced=+1.613e+00 der1=+1.618e+00 true=+1.620e+00
+GUARD probe=20 negativeT=13 tan=+2.527e+00 forced=+3.143e+00 der1=+3.226e+00 true=+3.278e+00
+GUARD probe=21 negativeT=8 tan=+4.083e+00 forced=+4.116e+00 der1=+4.274e+00 true=+4.372e+00
+GUARD probe=22 negativeT=12 tan=+2.382e+00 forced=+2.565e+00 der1=+2.608e+00 true=+2.626e+00
+GUARD probe=23 negativeT=5 tan=+6.152e+00 forced=+5.854e+00 der1=+6.153e+00 true=+6.633e+00
+GUARD probe=24 negativeT=13 tan=+3.847e+00 forced=+4.443e+00 der1=+4.644e+00 true=+4.836e+00
+GUARD probe=25 negativeT=11 tan=+2.760e+00 forced=+3.716e+00 der1=+3.851e+00 true=+3.967e+00
+GUARD probe=26 negativeT=12 tan=+2.074e+00 forced=+2.102e+00 der1=+2.113e+00 true=+2.115e+00
+GUARD probe=27 negativeT=12 tan=+1.786e+01 forced=+1.434e+01 der1=+1.510e+01 true=+1.961e+01
+GUARD probe=28 negativeT=8 tan=+1.670e+00 forced=+1.705e+00 der1=+1.711e+00 true=+1.712e+00
+GUARD probe=29 negativeT=11 tan=+7.888e+00 forced=+7.347e+00 der1=+7.828e+00 true=+8.878e+00
+GUARD probe=30 negativeT=4 tan=+1.566e+00 forced=+1.571e+00 der1=+1.574e+00 true=+1.574e+00
+GUARD probe=31 negativeT=9 tan=+3.946e+00 forced=+4.026e+00 der1=+4.162e+00 true=+4.255e+00
+GUARD profiles=32 with_negative_T=31
+MARGIN-REPLAY points=115 nonpositive=0 min_residual=+1.172583008839e-06 max_tangent_error=2.971e-08
+MARGIN-REPLAY best_index=72 cut2_residual=+1.196025882049e-06 true_residual=+2.513283620137e-06
+TILE r=1/100000000 visited=7 certified=4 negative=0 undecided=0
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+  CERT depth=2 N=[+6.936e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.192e-08 width=1.896e-09
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+VERIFY-TILES PASS parent_radius=1/100000000 leaves=4 min_residual_lb=+8.192102840731e-08 max_N_width=1.896e-09
+VERIFY-TILES exact_min_residual_lb=9969368054401406079604062005424592527189901284877253098668708762210114072774220987138777913918798180553404496969536687924555596704182331397945282866546988819307627528028498735344943632671258549411997618586309206880991431649805676230255781021686835957385426797027346403518546736097393872436287440679967644359267640807316043670183857214990033888550946271113208015687345005031723867357514510609110814193835582206373477/121694859649874928538923594921696184241110197430469272627805022183046388450674643818984274473676699448942402692930158349215242098723217274214856197991266630969080945720188447861328125000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+DONE mode=all elapsed=5.04s maxrss=30769152 bytes

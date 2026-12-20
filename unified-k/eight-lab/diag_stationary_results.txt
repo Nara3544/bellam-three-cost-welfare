@@ -1,0 +1,49 @@
+IDENTITY PASS CENTER E7 3.1716763249682856e-79 Er -7.53770819239489e-79
+IDENTITY PASS witness E7 -4.02162588504214e-08 Er 3.522041423978607e-08
+IDENTITY PASS perturbed E7 0.0046677744419786026 Er -0.030288493235200258
+IDENTITY PASS conversion-point E7 -0.4837549553837805 Er -1.3392582806502729
+IDENTITY PASS exact E7/F_a7 and Er/F_x conversion
+SCALAR initial bounds PASS A>1/4, A<7/4, r<11
+SCALAR PASS visited 1975 rejected 837 retained 151 unresolved 0 seconds 0.228
+SCALAR BOX A (Fraction(139, 512), Fraction(719, 512)) r (Fraction(9, 1024), Fraction(73, 64)) x (Fraction(64, 137), Fraction(1024, 1033))
+SCALAR q_min 47703245824/407648986119 0.11702039609654413 ai_upper 359945740295/407648986119 0.8829796039034559
+MEAN axis 7 radius 1/1000 offset 0.01 gate None direct 0.25372003476696475 helpful False
+MEAN axis 7 radius 1/1000 offset -0.01 gate None direct 0.21624710238072262 helpful False
+MEAN axis 7 radius 1/1000 offset 0.02 gate (7, '+') direct 208.55966908529464 helpful False
+MEAN axis 7 radius 1/1000 offset -0.02 gate (7, '-') direct 205.70764177912923 helpful False
+MEAN axis 7 radius 1/1000 offset 0.05 gate (2, '+') direct 2057.4455651517383 helpful False
+MEAN axis 7 radius 1/1000 offset -0.05 gate (1, '-') direct 1995.773819298941 helpful False
+MEAN axis 7 radius 1/500 offset 0.01 gate None direct -146.15609235681288 helpful False
+MEAN axis 7 radius 1/500 offset -0.01 gate None direct -144.29118031774 helpful False
+MEAN axis 7 radius 1/500 offset 0.02 gate None direct -31.867178670715685 helpful False
+MEAN axis 7 radius 1/500 offset -0.02 gate None direct -30.31498562593932 helpful False
+MEAN axis 7 radius 1/500 offset 0.05 gate None direct 1533.2630111570986 helpful False
+MEAN axis 7 radius 1/500 offset -0.05 gate (7, '-') direct 1487.148907616288 helpful False
+MEAN axis 7 radius 1/200 offset 0.01 gate None direct -1393.621074370673 helpful False
+MEAN axis 7 radius 1/200 offset -0.01 gate None direct -1360.103348592297 helpful False
+MEAN axis 7 radius 1/200 offset 0.02 gate None direct -1574.640885855144 helpful False
+MEAN axis 7 radius 1/200 offset -0.02 gate None direct -1508.2585865792578 helpful False
+MEAN axis 7 radius 1/200 offset 0.05 gate None direct -902.1051866922286 helpful False
+MEAN axis 7 radius 1/200 offset -0.05 gate None direct -773.7571411316728 helpful False
+MEAN axis 8 radius 1/1000 offset 0.01 gate None direct 116.25428555440475 helpful False
+MEAN axis 8 radius 1/1000 offset -0.01 gate None direct 100.10554873868043 helpful False
+MEAN axis 8 radius 1/1000 offset 0.02 gate (8, '+') direct 874.1867399819728 helpful False
+MEAN axis 8 radius 1/1000 offset -0.02 gate (8, '-') direct 588.2122487938185 helpful False
+MEAN axis 8 radius 1/1000 offset 0.05 gate (1, '+') direct 11566.485699791194 helpful False
+MEAN axis 8 radius 1/1000 offset -0.05 gate (1, '-') direct 3543.582062134397 helpful False
+MEAN axis 8 radius 1/500 offset 0.01 gate None direct -89.82202636291977 helpful False
+MEAN axis 8 radius 1/500 offset -0.01 gate None direct -56.704650991013835 helpful False
+MEAN axis 8 radius 1/500 offset 0.02 gate None direct 460.2998701316642 helpful False
+MEAN axis 8 radius 1/500 offset -0.02 gate None direct 349.470172556085 helpful False
+MEAN axis 8 radius 1/500 offset 0.05 gate None direct 9592.208835023823 helpful False
+MEAN axis 8 radius 1/500 offset -0.05 gate (8, '-') direct 3141.8386002982998 helpful False
+MEAN axis 8 radius 1/200 offset 0.01 gate None direct -1648.133539571252 helpful False
+MEAN axis 8 radius 1/200 offset -0.01 gate None direct -1214.817028874481 helpful False
+MEAN axis 8 radius 1/200 offset 0.02 gate None direct -1928.697415471799 helpful False
+MEAN axis 8 radius 1/200 offset -0.02 gate None direct -971.299156392921 helpful False
+MEAN axis 8 radius 1/200 offset 0.05 gate None direct 281.5745281012602 helpful False
+MEAN axis 8 radius 1/200 offset -0.05 gate None direct 1498.0638106956567 helpful False
+MEAN SUMMARY {'boxes': 36, 'gate': 10, 'direct_positive': 20, 'helpful': 0} seconds 64.298
+SHELL radius 1/200 evals 500 counts {'value': 0, 'scale': 0, 'last': 235, 'other': 0, 'unresolved': 0, 'denominator': 0, 'unprocessed': 286} stored_unresolved 286 seconds 16.076
+SHELL VOLUME excluded 1.3358203432289883e-11 remaining 0.9999999999866418 by_gate {'value': 0.0, 'scale': 0.0, 'last': 1.3358203432289883e-11, 'other': 0.0}
+SHELL INCONCLUSIVE sample ((0.04260680601235337, 0.05484306365801384, 0.0642003573586093, 0.07106150911247397, 0.07634556283793388, 0.08076519534704256, 0.08480632879611126, 0.9116799511908691), (0.04760680601235337, 0.05984306365801384, 0.0692003573586093, 0.07606150911247396, 0.08134556283793387, 0.08576519534704256, 0.08980632879611125, 0.9166799511908691))

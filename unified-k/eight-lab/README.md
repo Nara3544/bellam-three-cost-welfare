@@ -207,3 +207,22 @@ mixed-direction probe.
 The [candidate search](DIAG_MARGIN_SEARCH.md) replayed 115 rational
 points with positive corrected and true residuals. These tests leave
 the global sign of the two-generation bound open.
+
+## Latest exact checks
+
+The fresh combined five-live replay reached
+`PASS r=5 arithmetic replay`. It recomputed the initial batch
+of 599 root controls, the remaining 238 controls and the 14
+half-interval controls of the exceptional suffix. The index
+check reported 595 usable controls from the initial batch
+and no missing controls in the union. This verifies the
+arithmetic of the multiple-inactive exclusion.
+
+The [axis-wise Bernstein converter](BERNSTEIN_AXIS.md) avoids
+the global binomial product guard and certifies several
+low-dimensional tangent restrictions. The
+[stationary domain check](DIAG_STATIONARY.md) and its finite
+hazard refinement give A∈[647/2048,959/1024],
+31/2000<r<2/5 and a_i<37/100 for a hypothetical minimizing
+diagonal below the milestone. Neither check covers the
+remaining eight-dimensional candidate domain.
