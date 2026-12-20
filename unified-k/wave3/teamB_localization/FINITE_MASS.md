@@ -39,3 +39,28 @@ reduced to .0847 at r≥.0261. Initial projected totals are
 7542,9085,8298,7461,5354,2098 in units of 10⁻⁵. Use the
 driver's optional and steps lists as in PROJECTED_MASS.
 These scalar checks alone do not prove activation.
+
+## Extension to the moment test for 98–109
+
+Take N=109, κ=4.075, e=.037. In verify_step_moment.py
+compute the exponential upper bound on C with the original
+upper t endpoint T. Only then replace T by A(T). In order,
+the subsequent occurrences use the bound on Σa_i for z≤A·Σa_i
+(here A=1−b or its upper bound), the first-level reciprocal
+and unused-gain budget of HARMONIC, the Cauchy bound for W,
+the prefix rectangle shift, and the tax with z≤A·Σa_i.
+Every one uses an upper bound on Σa_i. The moment test keeps
+the older 1/2 coefficient on C/B. The separate scalar mass
+and length checks use 110/218, as above.
+
+Use UPPER408. The 97-step witness excess is 29808002 trillionths.
+The shifted allowances .10175 and .0925 use coefficient caps
+1.11 and 1.12. The local denominator is 4.037·4.074. Use
+.158 below 20, .097 below 24 and .095 for r≥.0293 there.
+The initial length in the finite decrement remains .133.
+The initial projected totals through 24,29,30,32,36,42 are
+8457,10112,9396,8595,6560,3473 in units of 10⁻⁵. Root refresh
+on every band gives 534 intervals, 144024 cells and minimum
+margin 1053404 trillionths. The mass and band mass checks
+use 227 and 603 boxes respectively. The six moment tests use
+2253,1183,1227,1119,393,169. These are preparatory checks.

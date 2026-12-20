@@ -78,3 +78,6 @@ byte for byte with the inputs to the new integral tests.
 Both passed. With UPPER408 for 110–112 and UPPER407 for 113–116
 this excludes inactive extremizers there under the previous
 hypotheses. Neither run depends on BUYER_CEILING.
+
+End-to-end replays of verify_110.py and verify_113.py subsequently
+passed, including the respective projection and chord checks.
