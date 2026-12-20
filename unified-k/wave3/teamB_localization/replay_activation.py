@@ -7,6 +7,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 CASES = {
+    166: (172, "166"),
     173: (181, "above"),
     182: (190, "182"),
     191: (201, "191"),
