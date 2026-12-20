@@ -43,3 +43,26 @@ Run `python3 -B a2_hessian.py` here for the eight-cost local test.
 The displayed endpoints differ by 3/2^18 per coordinate. The center
 gradient and Hessian checks constrain only this box. No conclusion
 about sellers outside the box follows from strong convexity there.
+
+## Branch correction following C2
+
+Under LIVE_BLOCK's attaining-seller hypotheses with an inactive first
+rank, let h be the least positive index maximizing (1−c_i)F_i.
+At reserve c₁ this bid is available, and posting inside any subsequent
+flat interval cannot improve profit. The adverse rule selects h among
+ties. Thus ranks 1 through h have their common cutoff at or below c₁,
+and all later ranks are missed at c₁. By LIVE_BLOCK the score at c₁
+is positive. Nesting and first-rank inactivity therefore imply l=h.
+
+In particular a strict first bypass implies l≥2. A surviving relaxed
+grid point for that bypass cannot reopen l=1. For k=8, under the
+prerequisites summarized at the end of JOINT_GAIN, l=1 is excluded
+by the weak-record results, and at least five positive ranks are live,
+leaving l=2. This is conditional on the previous reductions.
+
+The Y coordinates of seven-cost/INACTIVE-ONE §1 refer to the active
+suffix after grouping. Each successive block maximum is weakly smaller
+because the set of eligible indices shrinks. This does not require raw
+profits to be ordered. For l=2 at eight costs the same five active
+positions remain. The extra low atom changes the shading estimate.
+No claim that the original polynomial still suffices follows.
