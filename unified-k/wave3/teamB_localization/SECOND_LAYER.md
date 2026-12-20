@@ -63,3 +63,7 @@ The other parameters follow WINDOW, including UPPER406.
 C++ box counts in band order are
 
     5241 8339 212553 198975 47759 16317 13415 16571 20105
+
+The Python replay matches all nine triples of box count, cell
+count and depth. Totals are 539275 boxes and 13874873 cells.
+The chord excess at m=241 is at least 17903906 trillionths.
