@@ -4,6 +4,8 @@ from fractions import Fraction as F
 from math import factorial
 import tangent_cut
 if not __debug__: raise RuntimeError('assertions required')
+assert 11*F(16,1000)/4==F(44,1000)
+assert 10*F(16,1000)/4==F(40,1000)
 here=Path(__file__).resolve().parent
 assert sum(F(163,100)**i/factorial(i) for i in range(7))>F(506,100)
 assert F(506,100)/(F(406,100)*F(163,100)-1)>F(8,10)
@@ -58,6 +60,7 @@ def finite(c,py):
         assert c.count(test)==1
         c=c.replace(test,f'{key}+=md({key},{key}){div}482{semi}\n        '+test)
     start='if budget<=j:' if py else 'if(budget<=j)'
+    assert c.count(start)==1
     c=c.replace(start,f'''{decl}lam=md(dd(4037000000,B),dd(l,U+l)){semi}
         {decl}unused={mx}0,md(p,k)-L-du(S+B-U,B)){semi}
         {decl}frac=dd(unused,S){semi}

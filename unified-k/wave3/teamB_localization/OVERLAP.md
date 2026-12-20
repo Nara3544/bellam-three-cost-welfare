@@ -71,3 +71,22 @@ the tangent test.
 C++ box counts in band order are
 
     5221 8603 270849 299353 72809 26325 13247 16271 19703
+
+## Audit clarifications
+
+The unrestricted bound in WINDOW gives K≥4.037. Summing
+w_i≥λz_i over **all live ranks** gives Z≥λz, because
+Σz_i n_i=C. This holds for every actual configuration in
+the box, and still holds with the smaller rounded λ. It is
+not a comparison of independent box endpoints. In particular
+the triangle ends at λ(z−Z)/(1−λ)≤Z without a numerical
+precondition. This argument concerns the actual score floor,
+not the larger trial parameter used later in DUAL_GAP.
+
+Both shift allowances are attained at the upper bound on δ.
+Only weak inequalities are required. The wrapper checks both
+equalities with fractions. The saved box_x is the fourth
+validated lower bound in TANGENT_PRICE, with no limit taken.
+
+The independent Python replay agrees on all nine triples of
+boxes, cells and depth, totaling 732381 boxes and 21823984 cells.

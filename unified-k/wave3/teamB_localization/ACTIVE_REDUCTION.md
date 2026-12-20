@@ -44,6 +44,7 @@ on the unrestricted theorem and the dependencies in those notes.
 
 | Costs | Activation argument |
 |---|---|
+| 191–201 | QUARTER_PROJECTED |
 | 202–213 | REFINED_PROJECTED |
 | 214–226 | DUAL_GAP (sharper integral) |
 | 227–241 | OVERLAP |
@@ -55,6 +56,6 @@ on the unrestricted theorem and the dependencies in those notes.
 | 601–900 | SHIFT_PRICE |
 | 901 and above | WIDER_PRICE and the larger-count results it cites |
 
-This leaves inactive extremizers for 8≤k≤201 in the stated
+This leaves inactive extremizers for 8≤k≤190 in the stated
 range. A finite grid regression or a partial set of slices is
 insufficient for step 3.
