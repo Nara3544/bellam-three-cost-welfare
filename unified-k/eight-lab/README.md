@@ -273,3 +273,18 @@ Replay from eight-lab with assertions enabled.
     python3 -B diag_taylor_dag.py --order 5 1/550
     python3 -B diag_cut2_moments.py
     python3 -B diag_scale_extension.py
+
+## A continuous neighborhood joining the two probes
+
+The [moving Taylor boxes](DIAG_TAYLOR_COVER.md) also give a uniform
+closed tube of sup-norm radius 1/10000 around the entire segment
+between the two eight-coordinate centers in (a,s), where s=1−x.
+Run B starts at t=35309281/469071900. Up to that point the distance
+from the segment to the boundary of the centered radius-1/550 box
+is at least 426429/2000000000 > 1/10000. From there the five closed
+boxes of run B cover every parameter through 1 with at least the
+required thickness. This joins the neighborhoods at the interpolated
+scale. The all-scale argument above applies at the endpoint hazard boxes.
+
+Run `python3 -B diag_taylor_cover_verify.py` after the centered
+order-five certificate to check the moving boxes and the join.
