@@ -26,7 +26,9 @@ inactive ranks E(c_j)/F≤b−μ=D−A−z. All Y_j≤A by LIVE_BLOCK.
 
 Let M be the previous lower bound on total nonroot mass H.
 For v>h and c_j>h, (v−c_j)₊/(1−c_j)≤(v−h)/(1−h).
-By flow cancellation Σ_nonroot wv≤z/Q=hJ. Consequently
+Every retained nonroot has positive score, hence v>h by
+INACTIVE_TRANSFER. We may therefore sum w(v−h) over all
+nonroots to bound the first level. By flow cancellation Σ_nonroot wv≤z/Q=hJ. Consequently
 T_j≤Bρz_j for live ranks with ρ=h(J−M)/(1−h).
 All child scores here are bounded by B as in INACTIVE_MASS.
 Thus, using t≥log C,
@@ -44,7 +46,7 @@ Use zero when d=0. The code uses rounded-down d throughout
 the rescaling and upper endpoints for e and S/p.
 
 With F₀ the HARMONIC first-level score floor and R≤C/Q,
-radial stationarity gives (B−R)H≥R+F₀+N. Take the maximum
+the full nonroot sum in INACTIVE_TRANSFER (2), with 1/q=C/Q, gives (B−R)H≥R+F₀+N. Take the maximum
 of this floor and the earlier GEOMETRIC_WEIGHT floor. Adding
 the prefix correction to N could double count second-level nodes.
 

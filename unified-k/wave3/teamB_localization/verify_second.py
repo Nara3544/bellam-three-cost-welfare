@@ -12,7 +12,11 @@ assert F(53)/(1+1/F(406,100))<43 and 2*43*F(406,100)<400
 def patch(name,pairs):
     src=(here/name).read_text()
     for a,b in pairs:
-        if a not in src:raise ValueError(a)
+        repeats={'4050':2 if name=='verify_cap4050.py' else 4,
+                 '-l-low_mass':2,'dd(md(jlo,jlo),656*P)':2,'F(405,100)':2,
+                 '12000000':4,'656*P':2,'30800000':2,'31400000':2,
+                 '51000000':2,'9000000':2}
+        if src.count(a)!=repeats.get(a,1):raise ValueError((name,a,src.count(a)))
         src=src.replace(a,b)
     return src
 common=[('4050','4053'),('24:12,29:18,30:22,32:23,36:14','24:19,29:25,30:31,32:32,36:23')]
