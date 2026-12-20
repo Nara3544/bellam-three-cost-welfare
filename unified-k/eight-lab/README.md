@@ -111,3 +111,23 @@ of SLACK §8 on the residual directly. The center Hessian passes the
 congruence test and the dyadic intervals enclose the Hessian change
 on every segment in the box. The printed floor is in trillionths
 of the scaled residual, not welfare. No exterior claim follows.
+
+## Orthant check for a larger box
+
+Run `python3 -B curvature.py`. For r=1/1200 around the same CENTER
+the direct tree residual stays strictly positive. This check uses
+the full Hessian enclosure from direct_box, without splitting off
+the forced expression as in INNER.md.
+
+Work in units of 1/SCALE. For each displacement d with |d_i|≤r,
+choose the symmetric matrix M from the upper triangle of the interval
+Hessian, using lower endpoints for d_i d_j ≥ 0 and upper endpoints
+otherwise. Zero components can take either sign. Then along the
+segment dᵀH d ≥ dᵀM d term by term. Simultaneous sign reversal leaves
+M invariant, so the 128 sign patterns exhaust the possibilities.
+Let b be the center value lower endpoint minus r times the sum of
+absolute gradient bounds. Put h=floor(b/(4r²))−1 > 0.
+Every M+hI is positive definite by Sylvester's criterion, with
+leading determinants computed by exact Bareiss elimination.
+Taylor's inequality gives residual ≥ (b−4hr²)/SCALE > 0 since
+‖d‖² ≤ 8r². The result covers this closed box only.
