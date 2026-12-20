@@ -68,3 +68,7 @@ C++ box counts in order are
     5857 9955 1166553 175419 135623 16885 12451 14983 17949
 
 This extension has not been independently reviewed.
+
+The paired replay for 173–181 matched on all nine bands, including
+depths and cell counts. replay_activation.py 173 reports MATCH
+with 1555675 boxes and 48764594 cells.
