@@ -297,3 +297,24 @@ the original centered and mixed box certificates and TRUE-RADIAL.
 The [audit](AUDIT_TUBE_SCALE.md) describes the pre-repair snapshot.
 The main verifier now requires both recorded runs, exact adjacency,
 positive interval lengths and the specified thickness in every box.
+
+## All scales along the seven-hazard segment
+
+The [radial tube certificate](RADIAL_TUBE.md) gives welfare strictly
+above 0.819612 for every x in (0,1) when the seven hazards lie within
+sup-norm distance 1/100000 of the segment joining the two hazard
+vectors above. Each of ten closed parameter intervals has its own
+scale bracket. The radial signs place the minimizing scale inside
+the corresponding Taylor box. Run `python3 -B radial_tube_verify.py`
+to recompute the ten bounds. The earlier 1/10000 tube constrains the
+eighth coordinate too.
+
+## Adjacent hazards
+
+[Equal-pair counterexamples](EQUAL_ADJACENT.md) rule out extending
+the proposed derivative signs to arbitrary hazards. The seven-hazard
+example has sum 6.3 and violates both the individual cap and sum
+bound in DIAG_STATIONARY §10. The sign question on the restricted
+domain remains open. Run `python3 -B equal_adjacent_replay.py`.
+[The first-pair exchange](SWAP_ORDER.md#9-strict-gain-improvement-for-the-first-pair)
+proves a strict gain improvement for that pair alone.

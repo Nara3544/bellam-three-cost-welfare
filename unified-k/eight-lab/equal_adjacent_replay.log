@@ -1,0 +1,11 @@
+LOCAL PAIR PASS 360 arbitrary-rank/incoming-state cases; root pair delta-H > 0 and nonroot s=1 pair delta-H < 0
+FULL TREE PASS 56 exact equal-pair trees, ranks 2..8; path classes {'below': 438, 'above': 438, 'jump': 606, 'both': 1538, 'single': 3076}; below/above/jump derivatives all zero
+RANK 2 PASS delta-G=0, delta-H=a^2/(r(r+a)^2)>0, Theta<0
+RANK 3 EXACT C1 COUNTEREXAMPLE al=[9/10,9/10,9/10], r=1/10, m=0
+  delta-G=0; delta-H=-173421/68590; Theta=135788643/72178150000 > 0
+RANK 4 INTERIOR-PAIR EXACT C1/C1a' COUNTEREXAMPLE al=[1/10,9/10,9/10,4/5], r=1/5, m=1
+  delta-G=873/189280 > 0; delta-H=-15888255/311663716 < 0; Theta=2339831389400997/26720628494100800000 > 0
+RANK 7 OUT-OF-D' EXACT SIGN PASS al=[9/10]*7, r=1/10, m=0 (exact fraction omitted only for readability)
+  delta-G=-5.887765545460e-02; delta-H=-4.386619887511e+00; Theta=+1.617359185320e-03 > 0
+ORIGINAL D' CONTROL PASS 54 deterministic exact points; delta-G<0<delta-H and Theta<0, cross-checked against adjacent_gate (finite pilot, not a coverage proof)
+EQUAL ADJACENT REPLAY OK: arbitrary-rank counterexamples are exact; the original seven-hazard D' conjecture remains open
