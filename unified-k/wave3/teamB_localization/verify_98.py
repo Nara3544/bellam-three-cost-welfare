@@ -201,7 +201,7 @@ def scale(source):
         from live_gap import strengthen as charge
         source=charge(source,109)
         assert source.count('with tempfile.')==1
-        source=source.replace('with tempfile.', 'from projected_mass import strengthen as boost\nfrom clipped_gap import strengthen as credit\nfrom kernel_price import strengthen as kernel\ns=kernel(credit(boost(s,109),109,37000000))\nfrom joint_reciprocal import strengthen as combine\ns=combine(s)\nwith tempfile.')
+        source=source.replace('with tempfile.', 'from projected_mass import strengthen as boost\nfrom clipped_gap import strengthen as credit\nfrom kernel_price import strengthen as kernel\ns=kernel(credit(boost(s,109),109,37000000))\nfrom joint_reciprocal import strengthen as combine\ns=combine(s)\nfrom mixed_trials import strengthen as extra_trials\ns=extra_trials(s)\nwith tempfile.')
     return source
 assert src.count('    return src')==1
 src=src.replace('    return src','    return scale(src)')
