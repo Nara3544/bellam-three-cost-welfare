@@ -27,3 +27,10 @@ r-threshold substitutions, so they cannot match the new
 C++ box counts in band order are
 
     5655 9273 574367 121921 85667 26323 12771 15493 18593
+
+The startup rectangle still uses the common outer cap 4.06
+of WINDOW. The witness cap 4.057 is used for the projected
+records, mass and tangent tests. The .0560 assertion in
+the wrapper is the legacy linear estimate of
+verify_tangent_price.py. The integral uses the local
+box expression of WINDOW and OVERLAP instead.
