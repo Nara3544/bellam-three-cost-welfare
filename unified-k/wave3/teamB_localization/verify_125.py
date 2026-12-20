@@ -192,6 +192,8 @@ def scale(source):
     if 'get(cap,0)' not in source:
         assert source.count('143*U/')==2
         source=source.replace('143*U/','142*U/').replace("replace('r=(1+4/S)/B'", "replace('F(143,100)','F(142,100)').replace('r=(1+4/S)/B'")
+        from live_gap import strengthen as charge
+        source=charge(source,128)
     return source
 assert src.count('    return src')==1
 src=src.replace('    return src','    return scale(src)')
