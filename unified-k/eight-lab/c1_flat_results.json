@@ -1,0 +1,83 @@
+[
+  {
+    "k_const": 462573,
+    "total_pos": 6,
+    "r": 1,
+    "j": 5,
+    "leaves": 8,
+    "maxdepth": 5,
+    "status": "PASS"
+  },
+  {
+    "k_const": 462573,
+    "total_pos": 6,
+    "r": 2,
+    "j": 4,
+    "leaves": 17,
+    "maxdepth": 8,
+    "status": "PASS"
+  },
+  {
+    "k_const": 462573,
+    "total_pos": 6,
+    "r": 3,
+    "j": 3,
+    "leaves": 24,
+    "maxdepth": 11,
+    "status": "PASS"
+  },
+  {
+    "k_const": 462573,
+    "total_pos": 6,
+    "r": 4,
+    "j": 2,
+    "leaves": 49,
+    "maxdepth": 17,
+    "status": "PASS"
+  },
+  {
+    "k_const": 454362,
+    "total_pos": 7,
+    "r": 1,
+    "j": 6,
+    "leaves": 8,
+    "maxdepth": 5,
+    "status": "PASS"
+  },
+  {
+    "k_const": 454362,
+    "total_pos": 7,
+    "r": 2,
+    "j": 5,
+    "leaves": 14,
+    "maxdepth": 7,
+    "status": "PASS"
+  },
+  {
+    "k_const": 454362,
+    "total_pos": 7,
+    "r": 3,
+    "j": 4,
+    "leaves": 22,
+    "maxdepth": 11,
+    "status": "PASS"
+  },
+  {
+    "k_const": 454362,
+    "total_pos": 7,
+    "r": 4,
+    "j": 3,
+    "leaves": 32,
+    "maxdepth": 16,
+    "status": "PASS"
+  },
+  {
+    "k_const": 454362,
+    "total_pos": 7,
+    "r": 5,
+    "j": 2,
+    "leaves": 118,
+    "maxdepth": 25,
+    "status": "PASS"
+  }
+]
