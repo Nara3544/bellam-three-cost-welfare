@@ -42,3 +42,36 @@ Projection gives 534 intervals and 144024 cells with least
 margin 952270 trillionths. The chord excess is 24984504
 trillionths. The earlier construction failed to resolve
 [32,36]. The refreshed test on this band gives 11929 boxes.
+
+## Smaller trial windows
+
+The same proof and mass floor 1.42 apply with the following
+changes. The thresholds for each list remain those above,
+including eighths on [29,30]. Run verify_125.py and
+verify_121.py respectively. A projection or chord check
+alone does not establish activation.
+
+| Quantity | 125–128 | 121–124 |
+|---|---:|---:|
+| κ | 4.067 | 4.068 |
+| δ ceiling | .029 | .030 |
+| denominator after factor 4.037 | 4.066 | 4.067 |
+| N | 128 | 124 |
+| chord steps | 124 | 120 |
+| chord excess in trillionths | 56735668 | 68209640 |
+| shifts | .07975, .0725 | .0825, .075 |
+| legacy linear bound | .087 | .090 |
+| below 20 | .124 | .128 |
+| below 24 | .0757 | .0783 |
+| reduced error and minimum r | .0744 at .0229 | .077 at .0237 |
+| length at 29, coarse and final | .140, .230 | .138, .229 |
+| length at 36, coarse and final | .104, .164 | .104, .162 |
+| initial totals | 7586,8655,7325,6502,4200,743 | 7802,8907,7586,6771,4500,1070 |
+| replacements through 30 | 7227,7125,7017,6904,6786,6663,6535 | 7489,7388,7281,7169,7052,6930,6804 |
+| replacements through 32 | 5945,5847,5484,5103,4703 | 6219,6125,5765,5386,4988 |
+| replacements through 36 | 3800,3350,2900,2400,1400,400 | 4100,3650,3200,2700,1700,700 |
+| minimum projected margin in trillionths | 406573 | 87489 |
+
+Both projection replays covered 534 records and 144024 cells.
+The separate integral runs on [32,36] passed with 14671 and
+19535 boxes, respectively.
