@@ -1,7 +1,7 @@
 # DIAG_NEAR_FACE — Deletion of a small diagonal hazard near any a_i = 0 face
 
 **Result.** Every hypothetical minimizing eight-cost diagonal below `K*`
-has `a_i > 3/125000` for each of the seven hazards. Section 1 identifies the
+has `a_i > 3/50000` for each of the seven hazards. Section 1 identifies the
 tree on any zero-hazard face. Section 9 transports its seven-cost margin
 using a derivative bound for the tree's total gain.
 
@@ -253,12 +253,14 @@ In particular,
 The same last bound covers the derivative of the root factor `a_i`.
 Differentiate each path product without dividing by any hazard. Summing
 the terms with the factor `1_{i=k}` costs at most
-`∏_{i≠k}(1+a_i)`. The other terms cost at most
-`∏(1+a_i)Σ_i a_i/(1+a_i)/r_lo`. Hence with
-`V=T(1+A_hi/r_lo)` we have
+`∏_{i≠k}(1+a_i)`. The root factor has derivative exactly
+`1_{i=k}`, so only nonroot factors incur the additional cost
+`a_i/r_lo`. A path with d ranks has d−1 such factors, at most
+binom(d,2). Sum over pairs of ranks in the path to bound this cost by
 
-    |G'| ≤ Σ_v |W_v'| ≤ V,
-    |H'| ≤ V/r + (T−1)/r².
+    Σ_{i<j} a_i a_j ∏_{l≠i,j}(1+a_l)/r_lo ≤ T A_hi²/(2r_lo).
+
+Thus `Σ_v |W_v′| ≤ V=T(1+A_hi²/(2r_lo))`.
 
 All denominators are positive along the segment, including at `t=0`.
 Also `M=1−q(1+xA)` has
@@ -266,18 +268,24 @@ Also `M=1−q(1+xA)` has
 at the original minimizing diagonal gives
 `M(t₁)< K r q(t₁)x` by FAMILY-INTERIOR. Therefore throughout the segment
 `0≤M(t)≤K* r q(t)x`. For `R=B−K*L`, the terms `M'H` and
-`−K*q'xG` in its derivative are nonnegative. The remaining terms give
+`−K*q'xG` in its derivative are nonnegative. Group the remaining terms by node before
+taking absolute values. The same derivative of W occurs in both sums.
 
-    R'(t) ≥ −K* q(t)x [2V+(T−1)/r_lo].
+    R′ ≥ Σ_v [(M/D_v − K* qx) W_v′ − M W_v D_v′/D_v²].
+
+Since `0≤M/D_v≤K* qx`, the absolute coefficient of W_v′ is at most
+`K* qx`. Also `|D_v′|≤1` and `Σ_v W_v≤T−1`, giving
+
+    R′(t) ≥ −K* q(t)x [V+(T−1)/r_lo].
 
 At `t=0`, deletion and the seven-cost floor give
 `R(0)≥(231/50−K*)q(0)x(A(t₁)−t₁)`, using the root gain alone.
 Integrating the derivative bound with `q(t)≤q(0)` gives
 
     R(t₁)/(q(0)x) ≥ (231/50−K*)(A_lo−t₁)
-                    − t₁ K* [2V+(T−1)/r_lo].
+                    − t₁ K* [V+(T−1)/r_lo].
 
-The right side is strictly positive at `t₁=3/125000` by the rational
+The right side is strictly positive at `t₁=3/50000` by the rational
 check in [diag_near_face_transport.py](diag_near_face_transport.py) and
 decreases in `t₁`. This contradicts `B/L<K*` throughout that closed
 slab, uniformly in the deleted rank.

@@ -9,13 +9,13 @@ def main():
     seven_cost_floor = Q(231, 50)
     min_hazard_sum, max_hazard_sum = Q(177, 512), Q(403, 512)
     min_radius = Q(19, 1000)
-    slab_width = Q(3, 125000)
+    slab_width = Q(3, 50000)
 
     product_cap = (1 + max_hazard_sum / 7) ** 7
     gain_cap = product_cap - 1
-    gain_derivative_cap = product_cap * (1 + max_hazard_sum / min_radius)
+    gain_derivative_cap = product_cap * (1 + max_hazard_sum**2 / (2 * min_radius))
     transport_cost = target_odds * (
-        2 * gain_derivative_cap + gain_cap / min_radius
+        gain_derivative_cap + gain_cap / min_radius
     )
     odds_margin = seven_cost_floor - target_odds
     margin = odds_margin * (min_hazard_sum - slab_width) - slab_width * transport_cost

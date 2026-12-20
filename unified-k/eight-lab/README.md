@@ -240,7 +240,7 @@ additional gain on deeper branches separately.
 
 [Zero-hazard face transport](DIAG_NEAR_FACE.md#9-uniform-transport-bound-using-strict-activation)
 also shows that every hazard of a hypothetical minimizing diagonal
-below the milestone is above `3/125000`. Deleting a zero hazard
+below the milestone is above `3/50000`. Deleting a zero hazard
 identifies the seven-cost tree, and the derivative of the eight-cost
 tree controls the loss of its certified margin.
 
