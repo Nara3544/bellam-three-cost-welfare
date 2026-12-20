@@ -34,3 +34,6 @@ records, mass and tangent tests. The .0560 assertion in
 the wrapper is the legacy linear estimate of
 verify_tangent_price.py. The integral uses the local
 box expression of WINDOW and OVERLAP instead.
+
+Independent Python replay matched all nine C++ box, cell and depth
+triples (870063 boxes, 20468437 cells).
