@@ -16,8 +16,22 @@ has profit p=(1−b)/y and level (b−μ)/y=1+L. Consequently
     h=(1+r)/(1+r+p), C=(S+K)y, z=Jy, J=pk'−L,
     1−(p+1+L)y=μ, b≤(1+L)h.
 
+Indeed at reserve c₁ the least maximizing rank is l by
+LIVE_BLOCK. Its price b remains available up to b. Below c₁
+the only additional competitor is posting to the zero group,
+whose profit is strictly decreasing with reserve. At h that
+profit is at most the rank-l profit by inactivity. A tie at
+h does not change the value of the maximum. On (h,b) any
+posting bid strictly below b either loses or would contradict
+minimality of l at c₁ (on a flat CDF portion the left endpoint
+strictly improves it). At b posting wins even against later
+ties. Thus the right contact is exactly b, including when the
+left endpoint is itself a contact. Scaling by the level unit
+f₀h gives both p and 1+L as stated.
+
 Here use STEP_LENGTH's z−μ=Sy−1 and μ≤(1−Q)b.
 Also μ≥(1−Q)h implies (p+L)y≤1−h, so
+1/Q≥(p+L)h/(1−h)≥(p+L)/p since h≥1/(1+p). Hence
 α=(1−Q)/Q≥L/p. Thus y≥[1−(1+D)h]₊/p and
 y≤1/(p+1+L).
 
@@ -35,7 +49,9 @@ the right, omitting weight, is at most
 where h(1+u) is the first leaf cutoff and 0<u≤x≤L.
 Indeed the dropped g term is nonpositive. Testing the bid b
 against posting below c bounds this cutoff by b−α(v−b)
-when v>b. For v≤b the bound holds since the cutoff is ≤c.
+when v>b. In fact at each reserve R missing rank one,
+f₀(v−R)≥F_l(v−b). Divide by f₀ and take the supremum
+over R. For v≤b the bound holds since the cutoff is ≤c.
 Thus for P the box upper p,
 
     u ≤ D − (D/P)(T−D)   if T≥D.
