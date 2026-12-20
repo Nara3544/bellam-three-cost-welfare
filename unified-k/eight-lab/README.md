@@ -196,3 +196,14 @@ two-generation corrected residual. The corrected residual's
 point scan is a diagnostic for a future global proof. The
 exterior of the certified centered box remains open at the
 milestone odds.
+
+The [reduced one-generation polynomial](DIAG_LOW_DEGREE.md) has
+about 37.8 million tensor entries after denominator cancellation.
+At the milestone its margin is negative at CENTER. The
+[two-generation moment bound](DIAG_CUT2_MOMENTS.md) avoids new cutoff
+denominators and retains the full correction at its reference point.
+It certifies one additional box of radius 1/750 about the rational
+mixed-direction probe.
+The [candidate search](DIAG_MARGIN_SEARCH.md) replayed 115 rational
+points with positive corrected and true residuals. These tests leave
+the global sign of the two-generation bound open.
