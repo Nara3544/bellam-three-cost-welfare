@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact replay of radial_tube_results.json.
+"""Exact replay of radial_tube_results.json.
 
 Run from eight-lab with assertions enabled:
 
@@ -79,10 +79,30 @@ def check_attempt(attempt, expansion):
         return None, str(error)
 
 
+def check_certificate(data):
+    """Pin the published proof while allowing new timing measurements."""
+    assert q(data["tube_radius"]) == Q(1, 100000)
+    assert q(data["t_half_length"]) == Q(1, 20)
+    assert q(data["scale_halfwidth"]) == Q(1, 1000)
+    assert q(data["x_guess_0_search_only"]) == Q(916688931, 10**9)
+    assert q(data["x_guess_1_search_only"]) == Q(915895544, 10**9)
+    assert len(data["boxes"]) == 10
+    for index, box in enumerate(data["boxes"]):
+        orders = [attempt["order"] for attempt in box["taylor_attempts"]]
+        assert orders == ([2, 3] if index == 0 else [2])
+        assert box["selected_order"] == orders[-1]
+    canonical = json.dumps(proof_payload(data), sort_keys=True,
+                           separators=(",", ":")).encode()
+    digest = hashlib.sha256(canonical).hexdigest()
+    assert digest == "cca3024ad4e145cc8e59ce77f3ea7e77afc7d512ad7c1ad9775d40c4a0a54155"
+    return digest
+
+
 def main():
     started = time.monotonic()
     raw = RESULT.read_bytes()
     data = json.loads(raw)
+    digest = check_certificate(data)
     assert data["format"] == "radial-tube-exact-v1"
     assert q(data["target_odds"]) == KSTAR
     assert q(data["target_welfare"]) == Q(819612, 1000000)
@@ -168,6 +188,8 @@ def main():
             expansion = evaluate_dag(poly, center, radii, order)
             assert expansion.c[ZERO] == poly.eval(center)
             floor, _error = check_attempt(attempt, expansion)
+            if attempt is not attempts[-1]:
+                assert floor is None or floor <= 0
             if order == record["selected_order"]:
                 assert attempt is attempts[-1]
                 selected_expansion = expansion
@@ -229,10 +251,8 @@ def main():
           "and uniform X signs for all 10 boxes", flush=True)
     print(f"VERIFY PASS: all-scale seven-hazard tube radius {eta} on [0,1]",
           flush=True)
-    canonical = json.dumps(proof_payload(data), sort_keys=True,
-                           separators=(",", ":")).encode()
     print(f"RAW_SHA256 {hashlib.sha256(raw).hexdigest()}", flush=True)
-    print(f"PROOF_SHA256 {hashlib.sha256(canonical).hexdigest()}", flush=True)
+    print(f"PROOF_SHA256 {digest}", flush=True)
     print(f"elapsed={time.monotonic() - started:.2f}s", flush=True)
 
 

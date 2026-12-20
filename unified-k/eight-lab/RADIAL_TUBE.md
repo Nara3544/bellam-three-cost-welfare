@@ -277,3 +277,15 @@ constructor runs, while the verifier recomputed all proof fields.
    Larger subdivisions and widths were explored during the search, but failed
    or unresolved exploratory attempts are not represented as impossibility
    theorems.
+
+## Audit and replay contract
+
+The [independent review](AUDIT_RADIAL_TUBE.md) covers the original
+verifier. The updated verifier pins the published widths, search
+centers, order sequence and canonical proof digest. It also checks
+that the first box's quadratic attempt failed before accepting the
+cubic result. The raw file digest can change when timings change.
+A new mathematical certificate requires reviewing its parameters and
+updating the expected proof digest. The verifier shares the Taylor
+and radial arithmetic routines with the constructor. The universal
+scale conclusion uses TRUE-RADIAL §4.
