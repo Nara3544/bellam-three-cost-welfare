@@ -6,7 +6,8 @@ n(θ₁(1))>0. Then
     x=Y₁≥Y₂≥...≥Y_m>17x/20.
 
 In particular all high cutoffs are the adjacent affine cutoffs,
-and the raw recursion agrees with the envelope on [1−x,c_m].
+and the raw recursion agrees with the envelope on [1−x,U_m],
+where U_m=1−P_{m−1}Y_m=c_{m−1} by the terminal tie.
 Equality of all profits remains a separate question.
 
 ## 1. Bound the final decline before ruling out holes
@@ -165,3 +166,30 @@ uses the same factor qy by the repaired spacings. The
 moment Σ w(v−s)/(1−v) concerns the original buyer throughout,
 so it remains strictly below one. The comparison remains
 strict since the repaired cells have positive increments.
+
+### Endpoint needed by the block repair and active reduction
+
+TERMINAL_GLOBAL gives Y_{m−1}=Y_m before the repair. A
+nonsingleton block [p,r] cannot end at m, since the first
+maximizer would occur at m−1 or earlier. Thus r≤m−1. The ordered
+completion keeps the repaired end cost c_r and fixes profit
+y from rank r through m. Its last cutoff is therefore its
+penultimate cost and is at least c_r. The slope induction with
+the repaired mean only needs to reach c_r for TOP_CONTACT's
+debit. The unchanged higher original costs affect this induction
+only through that mean, as above.
+
+After ordering, the whole high-score tree uses the interval
+[1−x,U_m] below its root: every first cutoff is at most U_m
+and subsequent cutoffs decrease along edges. Thus raw agreement
+through U_m gives the high-score equality. The ORDER_ROWS child
+slopes are taken on this prefix. A zero-gap term at U_m has
+zero gain, and the structural zero gap stays zero in the hazard
+motion, so no slope beyond U_m is needed there.
+The comparison for perturbed ordered sellers is one-sided:
+the canonical high score dominates the raw high score because
+the canonical running maximum includes evaluation at the actual
+cutoff at each edge. Hence at fixed attained odds the raw score
+is bounded by one after variation and equals one at the base
+seller. These arguments require slopes only on the stated
+interval at the base seller.

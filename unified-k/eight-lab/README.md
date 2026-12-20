@@ -167,6 +167,14 @@ ties across consecutive singleton blocks.
 The current verify_wide.py replays give 3007, 2283 and 5085
 boxes for gap caps 1/10, 1/8 and 3/20, respectively.
 
+The [independent audit](AUDIT_ACTIVATION_ORDER_EIGHT.md) reproduces
+the split accounting and the debit transfer through the repaired
+block's end cost. It identified excess scope in the claimed
+raw/envelope agreement. The certified interval ends at the last
+high cutoff, which is the penultimate cost by the terminal tie.
+The block repair and the raw high-score tree fit in that interval.
+FULL_ORDER and ACTIVE_REDUCTION now use that endpoint.
+
 If the dependencies of ACTIVE_REDUCTION and ONE_INACTIVE are
 accepted along with the multiple-inactive certificates, the
 attaining seller at eight costs has equal positive profits and

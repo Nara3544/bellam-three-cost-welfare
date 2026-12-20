@@ -17,7 +17,9 @@ implementation review remains outstanding.
    gain preceding the first drop to (.03,.17) in original
    gain units divided by q. FULL_ORDER bounds the last decline
    and extends the repair to every block, so all Y_i are ordered.
-   It gives strict raw increase through the final seller cost.
+   It gives strict raw increase through the last high cutoff
+   U_m=c_{m−1} by the terminal tie. All nonroot values in
+   the raw high-score tree lie in that interval.
 3. If a strict drop remains, choose the first one. Varying the
    entire preceding plateau either way gives its zero adjoint
    sum. Raising only the first lower profit keeps the order,
@@ -29,7 +31,7 @@ implementation review remains outstanding.
    activation implies s>0, and c₁<1 gives s<1. The normalized
    seller has a_i=f_i/F_i in (0,1) and c_i=1−(q/F_i)(1−s).
    The tight high score equals the raw score since every
-   descendant is on the increasing prefix. Thus by
+   descendant is on the increasing prefix [s,U_m]. Thus by
    ../../prover/DIAGONAL_TELESCOPING.md,
    0=1−S_raw=B_k−K L_k with L_k>0. Consequently K≥K_D^(k).
    The staircase upper bound gives the reverse inequality.
