@@ -1,6 +1,6 @@
 # Feeding the first-cost lower bound back into the hazard estimate
 
-Use COUPLED_PRICE and TANGENT_PRICE for L≤1. In the 134–138
+Use COUPLED_PRICE and TANGENT_PRICE for L≤1. In the 134–143
 window the independent mass floors are M=1.43 for the two
 bands covering [24,30] and M=1.2 elsewhere. The global mass
 test and verify_band_mass.py with the window's substitutions
@@ -41,8 +41,8 @@ of thresholds with the box's larger error is safe. The
 two bands have zero original epsilon. This supersedes the
 coarser two splits of LOCAL_DENSITY for this window.
 The projected margin is now 683700 trillionths over 534
-records and 144024 cells. This is a partial check pending
-coverage of the startup bands.
+records and 144024 cells. This projection alone needs
+coverage of the startup bands, supplied below.
 
 ## Extension through 143
 
@@ -60,3 +60,19 @@ and changes only the optional comparison. The same lower
 endpoint argument as for the quarters applies. Minimum
 projected margin remains 683700 trillionths. The separate
 verify_139.py is unnecessary for this test.
+
+## Complete C++ check
+
+Run python3 -B verify_upper407.py for S≥54, then
+python3 -B verify_134.py. The latter checks the projected
+records, chord excess 42845030 trillionths, mass and length
+floors, and the complete startup integral. The nine box counts
+in order are
+
+    6921 10329 795531 493547 515039 467327 11871 13951 16551
+
+with 2331067 boxes and 56910378 cells, maximum depth 53.
+Thus the inactive case is excluded for 134–143 under the
+inherited assumptions of LOCAL_DENSITY, SLOPE_TRIALS and
+the earlier startup reductions. For independent arithmetic
+use python3 -B replay_activation.py 134.
