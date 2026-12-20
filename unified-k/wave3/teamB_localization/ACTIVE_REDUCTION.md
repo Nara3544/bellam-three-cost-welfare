@@ -44,7 +44,7 @@ on the unrestricted theorem and the dependencies in those notes.
 
 | Costs | Activation argument |
 |---|---|
-| 121–128 | PROJECTED_MASS with LIVE_GAP |
+| 117–128 | PROJECTED_MASS with LIVE_GAP |
 | 129–133 | ROOT_REFRESH |
 | 134–143 | PREFIX_MEAN with SLOPE_TRIALS |
 | 144–149 | SHORTER_FLOOR |
@@ -66,12 +66,12 @@ on the unrestricted theorem and the dependencies in those notes.
 | 601–900 | SHIFT_PRICE |
 | 901 and above | WIDER_PRICE and the larger-count results it cites |
 
-This leaves inactive extremizers for 8≤k≤120 in the stated
+This leaves inactive extremizers for 8≤k≤116 in the stated
 range. A finite grid regression or a partial set of slices is
 insufficient for step 3.
 
 Run `python3.12 -B replay_activation.py` for paired integral
-replays of the windows from 121 through 300. A single lower
+replays of the windows from 117 through 300. A single lower
 endpoint restricts the replay to that window. The optional
 `--logs CPP PYTHON` compares existing transcripts only.
 The implementations share generated inequalities and parameters.

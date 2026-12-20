@@ -98,3 +98,13 @@ For 113–116 use log(12)<2.486 in the uniform shift estimate,
 verified by the same positive exponential polynomial. This change
 is solely in the scalar check. These parameter and projection
 checks alone do not establish activation.
+
+## Complete run for 117–120
+
+python3 -B verify_117.py passed all stages and all nine bands:
+
+    7883 8855 2099549 851693 650533 12019 13127 12341 14695
+
+Total 3670695 boxes, 114076959 cells, maximum depth 50.
+Together with UPPER407 this excludes inactivity for 117–120
+under the same assumptions.
