@@ -194,6 +194,8 @@ def scale(source):
         source=source.replace('143*U/','142*U/').replace("replace('r=(1+4/S)/B'", "replace('F(143,100)','F(142,100)').replace('r=(1+4/S)/B'")
         from live_gap import strengthen as charge
         source=charge(source,124)
+        assert source.count('with tempfile.')==1
+        source=source.replace('with tempfile.', 'from projected_mass import strengthen as boost\ns=boost(s,124)\nwith tempfile.')
     return source
 assert src.count('    return src')==1
 src=src.replace('    return src','    return scale(src)')

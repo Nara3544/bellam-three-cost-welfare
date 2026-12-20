@@ -1,0 +1,48 @@
+# Using the projected density at level one
+
+Use LIVE_GAP notation. The finite high value in level units is S+K
+and the projected one is (1+p)barX. Thus for a trial D in
+{.10,.25,.50,1}, if Δ≤D then
+
+    barX ≥ 1+(pk'+4.037−D)/(1+p) ≥ X,
+
+where X uses upper p and lower k' (k'≤1.63<4.037−D).
+We use the trial only when X is at least the previous rounded
+exponential floor.
+
+On a noncontact piece of length v with projected profit P constant,
+−(log bar x)'=1/P. On contact pieces this derivative is zero by
+BRIDGE (1) and P'=−1. The projected inverse derivative is continuous
+and ends at one. Hence
+Σ v/P=log bar x(d)=log barX−L/p. By the same piecewise estimate
+as LIVE_GAP, T≥Σ(v/P)²/2. With t a nonnegative lower bound on
+(log X−L/p)₊, this gives pT≥p t²/(2m). Take C to be the larger
+of the two rounded tail floors. The implementation uses the first
+four positive terms of 2atanh((X−1)/(X+1)), rounded down, and
+subtracts an upper bound on L/p.
+
+To remove the condition Δ≤D, first require q_low>L_hi+.01.
+Since P₀(1+s)≥q−s, I≤L(p−q+L)/(q−L). Test
+
+    X [R+(1+1/q_low)(L_hi(del+L_hi)/(q_low−L_hi)+C)] ≤ D
+
+with R and del upper bounds for r and p−q. All test operations
+round up, treating X and C as the exact chosen constants. If Δ>D
+this guarantees Δ≥X[r+(1+1/q)(I+C)] directly. If Δ≤D the same
+inequality follows by LIVE_GAP. Only this combined inequality is
+used in the integral test. Neither X nor C is used as an independent
+bound outside it. Failed trials leave the previous test intact.
+
+## Window 121–124
+
+Use verify_121.py with the ROOT_REFRESH parameters, LIVE_GAP and
+this guard. The projection and scalar checks (including chord excess
+68209640 trillionths) ran separately from the strengthened integral
+test. The regenerated C++ source was byte-identical to the one run.
+All nine bands passed, in order:
+
+    7571 10635 1057071 532685 537571 10707 12557 12493 14897
+
+Total 2196187 boxes, 52832233 cells, maximum depth 48.
+This excludes inactivity for this window conditional on the same
+inputs. Run python3 -B verify_121.py to reproduce both stages.
