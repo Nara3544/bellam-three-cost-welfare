@@ -7,7 +7,7 @@ def md(a,b): return a*b//U
 def dd(a,b): return a*U//b
 
 count = 0
-for n in (124,128):
+for n in (116,120,124,128):
     old = f'dd(md(J,J),{2*n}*P)'
     expr = compile(strengthen(old+'\n'+old,n).splitlines()[0],'<charge>','eval')
     for P in (800000001, 20000000003, 43000000000):

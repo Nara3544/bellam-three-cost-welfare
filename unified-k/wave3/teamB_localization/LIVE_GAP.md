@@ -28,3 +28,10 @@ It uses J lower, P=p upper, qhi=q upper and downward products and
 quotients. The separate base error estimate is unchanged.
 
 Run python3 -B verify_live_gap.py for a rational regression.
+
+Here l≥1 because the inactive prefix includes the first positive
+rank. COUPLED_PRICE, Matching the coordinates, proves that c_l
+corresponds to level d. For the guarded tests, projected_mass.py
+consumes the exact output of strengthen(), checking that the tail
+expression occurs once in each generated engine before replacing it.
+See PROJECTED_MASS for the alternative combined estimate.
