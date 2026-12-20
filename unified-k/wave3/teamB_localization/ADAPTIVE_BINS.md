@@ -80,3 +80,7 @@ covers 534 records and 144024 cells with minimum margin
 This excludes the inactive case in this window conditional on
 the inherited results. The paired replay and analytic review
 are separate checks.
+
+As in LOCAL_DENOMINATOR the first-cost lower bound uses ten
+iterations. The redundant first bin can only prevent use of
+the stronger correction, never exclude a box by itself.
