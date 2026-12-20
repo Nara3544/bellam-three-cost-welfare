@@ -44,6 +44,7 @@ on the unrestricted theorem and the dependencies in those notes.
 
 | Costs | Activation argument |
 |---|---|
+| 150–156 | ADAPTIVE_BINS |
 | 157–163 | LOCAL_DENOMINATOR |
 | 164–165 | CUBIC_CHORD with INTERIOR_TANGENT |
 | 166–172 | INTERIOR_TANGENT |
@@ -61,12 +62,12 @@ on the unrestricted theorem and the dependencies in those notes.
 | 601–900 | SHIFT_PRICE |
 | 901 and above | WIDER_PRICE and the larger-count results it cites |
 
-This leaves inactive extremizers for 8≤k≤156 in the stated
+This leaves inactive extremizers for 8≤k≤149 in the stated
 range. A finite grid regression or a partial set of slices is
 insufficient for step 3.
 
 Run `python3.12 -B replay_activation.py` for paired integral
-replays of the windows from 157 through 300. A single lower
+replays of the windows from 150 through 300. A single lower
 endpoint restricts the replay to that window. The optional
 `--logs CPP PYTHON` compares existing transcripts only.
 The implementations share generated inequalities and parameters.
