@@ -26,3 +26,17 @@ Initial total errors in units of 1e−5 are 9599,11424,10767,
 The 86-step chord excess was 107521890 trillionths.
 The integral is still open. The baseline driver uses MIXED_TRIALS
 without the two additional rows above.
+
+## Diagnostics
+
+Run python3 -B probe_high_trials.py. This runs the generated
+C++ proof with both extra rows only on boxes containing any of
+seven previously unresolved lower corners (r=0). The four old
+91–97 corners were accepted at depths 46,47,44,49. For 98–109
+one old corner in [29,30] took depth 41 and the two corners in
+[30,32] together took maximum depth 57. Skipping all other boxes
+makes this a regression test only. No conclusion about the entire
+old boxes, much less whole bands, follows from this check.
+
+Separately, replay_activation.py 125 matched 1171203 boxes and
+22512592 cells for the earlier 125–128 window across both engines.
