@@ -141,3 +141,37 @@ The smaller shift leaves a certified scaled residual of at least
 45019931503/10¹² at radius 1/1200. This is a residual, not a
 welfare increment. The same test was inconclusive at 1/1100 and
 1/1050. The audit concerns the earlier shift.
+
+## Full activation and the last strict split
+
+The attaining reduction supplies the hypotheses at the start of
+wave3's [ACTIVE_REDUCTION](../wave3/teamB_localization/ACTIVE_REDUCTION.md),
+once the inactive cases are excluded. Its computation reports
+coverage of all 30 first-drop slices. The derivations and interval
+implementation of the active reduction still require review.
+
+For the gain cap in
+[FULL_ORDER §2](../wave3/teamB_localization/FULL_ORDER.md), write
+Z_i=max_{h≥i} Y_h. A strict split at j is exactly Z_{j−1}>Z_j,
+since Z_{j−1}=max(Y_{j−1},Z_j). If j_* is the last such j, then
+Z_i=Y_m for every i≥j_*, including j_* itself. If p is the start
+of the first nonsingleton block, each i<p was a singleton and
+satisfies Y_i=Z_i. The completed seller has profits y=Z_p≥Y_m
+at every rank i≥p. Thus an index with completed profit above y
+has i<p and i<j_*. The completed prefix is weakly decreasing
+and ends at height at least y. Its gain above y uses only ranks
+strictly before j_*, exactly the range of the SPLIT_JOINT cap.
+When there is no strict split, every suffix maximum equals Y_m
+and the set of ranks to charge is empty. This argument includes
+ties across consecutive singleton blocks.
+
+The current verify_wide.py replays give 3007, 2283 and 5085
+boxes for gap caps 1/10, 1/8 and 3/20, respectively.
+
+If the dependencies of ACTIVE_REDUCTION and ONE_INACTIVE are
+accepted along with the multiple-inactive certificates, the
+attaining seller at eight costs has equal positive profits and
+γ₈ equals the diagonal infimum. Under that chain, the diagonal
+floor already gives γ₈≥907/1107. Reaching the stated milestone
+by the same route requires a stronger diagonal certificate, or
+a certificate restricted to the possible attaining diagonals.
