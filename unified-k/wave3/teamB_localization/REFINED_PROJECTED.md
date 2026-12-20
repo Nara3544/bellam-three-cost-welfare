@@ -50,3 +50,6 @@ intervals and 73112 cells. UPPER406 is unchanged.
 C++ box counts in band order are
 
     5501 8737 325417 56383 41123 16775 12917 15745 19015
+
+Both integral implementations matched in each band, including
+depth, with 501613 boxes and 9360080 cells in total.
