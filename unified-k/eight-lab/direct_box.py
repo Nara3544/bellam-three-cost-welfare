@@ -24,6 +24,8 @@ def residual(al,x):
 
     tree(7, 1, 1 + 0 * al[0])
     B = 1 + M * SM
+    denominator = B + SG
+    assert (denominator.v.lo if isinstance(denominator, AD) else denominator) > 0
     return 180388*B-819612*SG
 
 def evaluate(r):

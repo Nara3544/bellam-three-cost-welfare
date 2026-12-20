@@ -126,8 +126,15 @@ otherwise. Zero components can take either sign. Then along the
 segment dᵀH d ≥ dᵀM d term by term. Simultaneous sign reversal leaves
 M invariant, so the 128 sign patterns exhaust the possibilities.
 Let b be the center value lower endpoint minus r times the sum of
-absolute gradient bounds. Put h=floor(b/(4r²))−1 > 0.
+absolute gradient bounds. Put h=floor(9b/(40r²)) > 0.
 Every M+hI is positive definite by Sylvester's criterion, with
 leading determinants computed by exact Bareiss elimination.
 Taylor's inequality gives residual ≥ (b−4hr²)/SCALE > 0 since
 ‖d‖² ≤ 8r². The result covers this closed box only.
+
+After AUDIT_CURVATURE the replay checks B+SG positivity, interval
+Hessian symmetry and the actual count of successful orthants.
+The smaller shift leaves a certified scaled residual of at least
+45019931503/10¹² at radius 1/1200. This is a residual, not a
+welfare increment. The same test was inconclusive at 1/1100 and
+1/1050. The audit concerns the earlier shift.
