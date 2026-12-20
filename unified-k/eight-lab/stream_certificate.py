@@ -329,6 +329,23 @@ def write_results(path, results):
     path.write_text(json.dumps(results, indent=2, sort_keys=True) + "\n")
 
 
+def remaining_indices():
+    return tuple(c for c in itertools.product(range(5,7),range(6),range(5),range(4))
+                 if c[1:] != (5,4,3))
+
+
+def subset_status(records):
+    if any(v["status"] == "ERROR" for v in records):
+        return "ERROR"
+    if any(v["status"] != "PASS" or not v.get("full_cube_pass_contribution") for v in records):
+        return "UNDECIDED"
+    expected = remaining_indices()
+    actual = [tuple(v["control"]) for v in records]
+    if len(set(actual)) != len(actual) or not set(actual).issubset(expected):
+        return "ERROR"
+    return "PASS_SUBSET" if len(actual) == len(expected) else "PARTIAL"
+
+
 def run(args):
     started = time.monotonic()
     guards = Guards(args.max_rss_mb, args.max_seconds)
@@ -382,8 +399,10 @@ def run(args):
         if getattr(args, "remaining_r5", False):
             if args.r != 5 or args.ratio_control is not None or args.last_only or args.convert_only:
                 raise ValueError("remaining-r5 requires the standard r=5 proof")
-            controls = itertools.product(range(5,7),range(6),range(5),range(4))
-            controls = (c for c in controls if c[1:] != (5,4,3))
+            controls = remaining_indices()
+            results["requested_controls"] = len(controls)
+            if args.max_slices:
+                controls = controls[:args.max_slices]
             results["subset"] = "remaining_r5"
         elif args.ratio_control is not None:
             control = tuple(args.ratio_control)
@@ -491,7 +510,9 @@ def run(args):
         limited = (args.last_only or args.ratio_control is not None or
                    (args.max_slices > 0 and attempted < total_controls) or
                    args.convert_only)
-        if all_attempted and all_pass and not limited:
+        if results.get("subset") == "remaining_r5":
+            results["status"] = subset_status(results["slice_results"])
+        elif all_attempted and all_pass and not limited:
             results["status"] = "PASS"
             results["full_cube_pass"] = True
         elif any(record["status"] == "ERROR"
@@ -518,7 +539,7 @@ def run(args):
         results["error"] = "%s: %s" % (type(error).__name__, error)
     timed_records = [record for record in results["slice_results"]
                      if "seconds" in record]
-    total_controls = results.get("ratio_controls_total")
+    total_controls = results.get("requested_controls", results.get("ratio_controls_total"))
     attempted = results.get("ratio_controls_attempted", 0)
     if timed_records and total_controls and attempted < total_controls:
         mean_seconds = sum(record["seconds"] for record in timed_records) / len(timed_records)
@@ -540,7 +561,7 @@ def run(args):
                        "ratio_controls_attempted", "ratio_controls_total",
                        "max_rss_bytes", "elapsed_seconds")}, sort_keys=True),
           flush=True)
-    return 0 if results["status"] in ("PASS", "PASS_SLICE") else 2
+    return 0 if results["status"] in ("PASS", "PASS_SLICE", "PASS_SUBSET") else 2
 
 
 def main():

@@ -282,3 +282,16 @@ For other suffixes the original root controls suffice if certified.
 `python3 -B stream_certificate.py --remaining-r5 --output stream_remaining.json`
 for the other 238. Run `python3 -B coverage_r5.py` to count missing
 indices (exit 1 if incomplete). This last command only checks logs.
+
+## Subset completion and replay
+
+The initial remaining-r5 process started before the reporting fix.
+It can label 238 successes PARTIAL and report 602 further controls.
+Keep its original output unchanged. For a completed log use
+`python3 -B -c 'import json,stream_certificate as s; print(s.subset_status(json.load(open("stream_remaining.json"))["slice_results"]))'`.
+The updated runner reports PASS_SUBSET for exactly those 238 successes,
+keeping full_cube_pass false. The original 840 is the root tensor size.
+Run `python3 -B test_remaining.py` to check subset accounting.
+Neither this check nor coverage_r5.py verifies the recursive arithmetic.
+Reproduce it using the STREAM root command, the HALVES direct runs
+and the remaining-r5 command above.
