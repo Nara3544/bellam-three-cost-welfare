@@ -1,0 +1,1244 @@
+{
+  "base_degrees": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    7,
+    6
+  ],
+  "base_variables": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "s",
+    "h"
+  ],
+  "base_variables_free": true,
+  "build_seconds": 106.893479208,
+  "degrees": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    7,
+    6,
+    5,
+    4,
+    3,
+    6
+  ],
+  "elapsed_seconds": 210.87890083300002,
+  "full_cube_pass": false,
+  "full_polynomial_counterexample": false,
+  "full_tensor_allocated": false,
+  "guard_checks": 5951,
+  "k": 454362,
+  "local_controls": [
+    {
+      "approx_value_for_display_only": "142364222.2268151",
+      "control": [
+        0,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "1",
+      "exact_value_denominator": "130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+      "exact_value_numerator": "18560066714809604300651596124046393609542157621666468592211864422275120522975619368292949770931987655",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 0.5614894999999933,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          0,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "L",
+      "slice_monomials": 16469,
+      "slice_scale": "2170305042631859520",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        0
+      ],
+      "weight_vectors": {
+        "0": "1"
+      }
+    },
+    {
+      "approx_value_for_display_only": "81613619.288403481",
+      "control": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "12",
+      "exact_value_denominator": "130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+      "exact_value_numerator": "10639992233558018602045176342101345838897927278301122078534376376529699722873233956436328118423741895",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 0.5940859589999832,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          0,
+          5,
+          4,
+          3
+        ],
+        [
+          1,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "L",
+      "slice_monomials": 43990,
+      "slice_scale": "39490137718901397312",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        0,
+        1
+      ],
+      "weight_vectors": {
+        "0": "1/2",
+        "1": "1/2"
+      }
+    },
+    {
+      "approx_value_for_display_only": "46580815.127577081",
+      "control": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "60",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "194328158662369639918139582924628724086732514196358748490121224995097888170386298643957940168603394035",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 0.7034618330000058,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          0,
+          5,
+          4,
+          3
+        ],
+        [
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "L",
+      "slice_monomials": 85551,
+      "slice_scale": "322267264818855792960",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        0,
+        1,
+        2
+      ],
+      "weight_vectors": {
+        "0": "1/4",
+        "1": "1/2",
+        "2": "1/4"
+      }
+    },
+    {
+      "approx_value_for_display_only": "26470375.504099753",
+      "control": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "480",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "110430427563897450340246339582767639324149594465154565351190777051954734112339780147631904548625320345",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 0.9245011250000061,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          0,
+          5,
+          4,
+          3
+        ],
+        [
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          5,
+          4,
+          3
+        ],
+        [
+          3,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "L",
+      "slice_monomials": 134744,
+      "slice_scale": "4423218230807120498688",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weight_vectors": {
+        "0": "1/8",
+        "1": "3/8",
+        "2": "3/8",
+        "3": "1/8"
+      }
+    },
+    {
+      "approx_value_for_display_only": "14978569.01805808",
+      "control": [
+        4,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.5771511250000003,
+        "max_coeff": 1578907558398,
+        "min_coeff": -156498578,
+        "quantum_bits": 62,
+        "scale": "3943090962963632503296",
+        "scale_bits": 72,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "240",
+      "exact_value_denominator": "2085924839766513752338888384931203236916703635113918720651407820138886450957656787131798913024",
+      "exact_value_numerator": "31244169178924467437623216991132086220148632460171721998818608335050194994793147218068861657239689385",
+      "leaves": 2,
+      "max_depth": 1,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 3,
+      "proof_seconds": 0.0928522909999856,
+      "ranking_seconds": 1.2292367920000231,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 3.9424376660000178,
+      "side": "L",
+      "slice_monomials": 177596,
+      "slice_scale": "3943090962963632503296",
+      "status": "PASS",
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "weight_vectors": {
+        "0": "1/16",
+        "1": "1/4",
+        "2": "3/8",
+        "3": "1/4",
+        "4": "1/16"
+      }
+    },
+    {
+      "approx_value_for_display_only": "8441416.2177881803",
+      "control": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.5754025409999883,
+        "max_coeff": 897318240699,
+        "min_coeff": -55097582,
+        "quantum_bits": 62,
+        "scale": "28973935799203130687040",
+        "scale_bits": 75,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "960",
+      "exact_value_denominator": "2085924839766513752338888384931203236916703635113918720651407820138886450957656787131798913024",
+      "exact_value_numerator": "17608159771492259652884296577378311032467763934945091252586962457618068041282667224625828867658066255",
+      "leaves": 2,
+      "max_depth": 1,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 3,
+      "proof_seconds": 0.0933077499999797,
+      "ranking_seconds": 1.4842301659999748,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 4.226094374999974,
+      "side": "L",
+      "slice_monomials": 202808,
+      "slice_scale": "28973935799203130687040",
+      "status": "PASS",
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_vectors": {
+        "0": "1/32",
+        "1": "5/32",
+        "2": "5/16",
+        "3": "5/16",
+        "4": "5/32",
+        "5": "1/32"
+      }
+    },
+    {
+      "approx_value_for_display_only": "4739235.2478242172",
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.5742490840000016,
+        "max_coeff": 494295670387,
+        "min_coeff": -17998296,
+        "quantum_bits": 62,
+        "scale": "54411467610814625168640",
+        "scale_bits": 76,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "960",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "19771377049867089945660826161130805339752358838494098642816090040444180960789610763179816005696448765",
+      "leaves": 2,
+      "max_depth": 1,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 3,
+      "proof_seconds": 0.096059624999981,
+      "ranking_seconds": 1.6079292920000228,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 4.332192042000003,
+      "side": "L",
+      "slice_monomials": 208510,
+      "slice_scale": "54411467610814625168640",
+      "status": "PASS",
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "0": "1/64",
+        "1": "3/32",
+        "2": "15/64",
+        "3": "5/16",
+        "4": "15/64",
+        "5": "3/32",
+        "6": "1/64"
+      }
+    },
+    {
+      "approx_value_for_display_only": "4739235.2478242172",
+      "control": [
+        0,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.6118732079999916,
+        "max_coeff": 494295670387,
+        "min_coeff": -17998296,
+        "quantum_bits": 62,
+        "scale": "54411467610814625168640",
+        "scale_bits": 76,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "960",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "19771377049867089945660826161130805339752358838494098642816090040444180960789610763179816005696448765",
+      "leaves": 2,
+      "max_depth": 1,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 3,
+      "proof_seconds": 0.0945296669999891,
+      "ranking_seconds": 1.659127041000005,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 4.417358458999985,
+      "side": "R",
+      "slice_monomials": 208510,
+      "slice_scale": "54411467610814625168640",
+      "status": "PASS",
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "0": "1/64",
+        "1": "3/32",
+        "2": "15/64",
+        "3": "5/16",
+        "4": "15/64",
+        "5": "3/32",
+        "6": "1/64"
+      }
+    },
+    {
+      "approx_value_for_display_only": "1037054.2778602551",
+      "control": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.6042874169999948,
+        "max_coeff": 338394092358,
+        "min_coeff": -10282215,
+        "quantum_bits": 62,
+        "scale": "82128693286916188726080",
+        "scale_bits": 77,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "960",
+      "exact_value_denominator": "1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "exact_value_numerator": "1081608639187415146388264791876247153642297451774503695114563791413056459753471769276993569019191255",
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.20380099999999857,
+      "ranking_seconds": 1.6090085000000158,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 4.469526166999998,
+      "side": "R",
+      "slice_monomials": 209155,
+      "slice_scale": "82128693286916188726080",
+      "status": "PASS",
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "1": "1/32",
+        "2": "5/32",
+        "3": "5/16",
+        "4": "5/16",
+        "5": "5/32",
+        "6": "1/32"
+      }
+    },
+    {
+      "approx_value_for_display_only": "169845.13820223036",
+      "control": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.567353333,
+        "max_coeff": 230291029980,
+        "min_coeff": -19215217,
+        "quantum_bits": 62,
+        "scale": "30927335239550330338944",
+        "scale_bits": 75,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "240",
+      "exact_value_denominator": "2085924839766513752338888384931203236916703635113918720651407820138886450957656787131798913024",
+      "exact_value_numerator": "354284192689608717407683003880452769782294397379554274102938585466284751241699845925178198000321895",
+      "leaves": 8,
+      "max_depth": 7,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 15,
+      "proof_seconds": 0.6904013340000006,
+      "ranking_seconds": 1.582700999999986,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 4.966556875000009,
+      "side": "R",
+      "slice_monomials": 209199,
+      "slice_scale": "30927335239550330338944",
+      "status": "PASS",
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "2": "1/16",
+        "3": "1/4",
+        "4": "3/8",
+        "5": "1/4",
+        "6": "1/16"
+      }
+    },
+    {
+      "approx_value_for_display_only": "17925.973384308934",
+      "control": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.579738333999984,
+        "max_coeff": 155807787238,
+        "min_coeff": -27364552,
+        "quantum_bits": 62,
+        "scale": "92926452602881453067712",
+        "scale_bits": 77,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "480",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "74784466318646807295755742784373256426531326176697715074144309367420520710859183613070560028952275",
+      "leaves": 23,
+      "max_depth": 16,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 45,
+      "proof_seconds": 2.2608082499999966,
+      "ranking_seconds": 1.5754710420000038,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 6.501391624999997,
+      "side": "R",
+      "slice_monomials": 208780,
+      "slice_scale": "92926452602881453067712",
+      "status": "PASS",
+      "support": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "3": "1/8",
+        "4": "3/8",
+        "5": "3/8",
+        "6": "1/8"
+      }
+    },
+    {
+      "approx_value_for_display_only": "5912.5241387068709",
+      "control": [
+        4,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.5694869589999882,
+        "max_coeff": 104800136776,
+        "min_coeff": -22891154,
+        "quantum_bits": 62,
+        "scale": "17394130441309663015488",
+        "scale_bits": 74,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "convexity_identity_at_witness_point": true,
+      "denominator": "60",
+      "exact_value_denominator": "4171849679533027504677776769862406473833407270227837441302815640277772901915313574263597826048",
+      "exact_value_numerator": "24666161933295548061519462708727418770966142784619743380052021419915752282193765032071888132861675",
+      "leaves": 34,
+      "max_depth": 18,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 67,
+      "proof_seconds": 3.3761285000000214,
+      "ranking_seconds": 1.5845641249999858,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": false,
+      "seconds": 7.584853124999995,
+      "side": "R",
+      "slice_monomials": 208748,
+      "slice_scale": "17394130441309663015488",
+      "status": "PASS",
+      "support": [
+        4,
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "4": "1/4",
+        "5": "1/2",
+        "6": "1/4"
+      }
+    },
+    {
+      "approx_value_for_display_only": "7263.7753442032235",
+      "control": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "12",
+      "exact_value_denominator": "2085924839766513752338888384931203236916703635113918720651407820138886450957656787131798913024",
+      "exact_value_numerator": "15151689420957062735153172564200978811068659920520153829672753596614692636318650490039233403723595",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 1.5730056669999897,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          5,
+          5,
+          4,
+          3
+        ],
+        [
+          6,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "R",
+      "slice_monomials": 207697,
+      "slice_scale": "5188949609463902262144",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        5,
+        6
+      ],
+      "weight_vectors": {
+        "5": "1/2",
+        "6": "1/2"
+      }
+    },
+    {
+      "approx_value_for_display_only": "5324.1439963486864",
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "convexity_identity_at_witness_point": true,
+      "denominator": "1",
+      "exact_value_denominator": "1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "exact_value_numerator": "5552882106238739582786794992609414108475477406100397524121001424511634853153697609903047546322005",
+      "max_rss_bytes": 2256470016,
+      "method": "exact_de_Casteljau_convexity",
+      "ranking_seconds": 1.5942976670000064,
+      "requested_slice_pass_contribution": true,
+      "reuse_possible": true,
+      "reused_root_controls": [
+        [
+          6,
+          5,
+          4,
+          3
+        ]
+      ],
+      "seconds": 0.0,
+      "side": "R",
+      "slice_monomials": 204027,
+      "slice_scale": "641967658253934671232",
+      "status": "PASS_BY_CONVEXITY",
+      "support": [
+        6
+      ],
+      "weight_vectors": {
+        "6": "1"
+      }
+    }
+  ],
+  "max_depth": 80,
+  "max_rss_bytes": 2256470016,
+  "max_rss_limit_bytes": 2936012800,
+  "max_seconds": 7200,
+  "monomials": 3914258,
+  "new_controls_attempted": 8,
+  "r": 5,
+  "ranking_basis": "New (not convexity-reusable) controls first, then increasing exact rational value at the STREAM base point; ties use R before L and then the local index. This orders tests, not mathematical difficulty.",
+  "ratio_axes": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "ratio_shape": [
+    7,
+    6,
+    5,
+    4
+  ],
+  "requested_suffix_pass": true,
+  "root_controls": [
+    {
+      "approx_value_for_display_only": "-80.860825636725977",
+      "control": [
+        4,
+        5,
+        4,
+        3
+      ],
+      "denominator": "15",
+      "exact_value_denominator": "521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256",
+      "exact_value_numerator": "-42167401189918913000043713532562371347849825160083377586242174400999068644919169051765564131755",
+      "interpretation": "This root slice is not nonnegative on the base cube and cannot be reused by convexity.",
+      "matches_stream_witness": true,
+      "max_rss_bytes": 1915944960,
+      "method": "exact_rational_evaluation",
+      "seconds": 2.129220540999995,
+      "slice_monomials": 177098,
+      "status": "NEGATIVE_AT_POINT"
+    },
+    {
+      "approx_value_for_display_only": "9203.4066920577607",
+      "control": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.537380374999998,
+        "max_coeff": 128402176668,
+        "min_coeff": -38130970,
+        "quantum_bits": 62,
+        "scale": "1435201318839710509824",
+        "scale_bits": 71,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "6",
+      "exact_value_denominator": "521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256",
+      "exact_value_numerator": "4799403657359161576183188785795782351296591257209878152775876086051528891582476440068092928700795",
+      "leaves": 39,
+      "max_depth": 20,
+      "max_rss_bytes": 2256453632,
+      "method": "bernstein_recursive",
+      "nodes": 77,
+      "proof_seconds": 3.9216237079999985,
+      "requested_slice_pass_contribution": true,
+      "seconds": 8.767665832999995,
+      "slice_monomials": 201385,
+      "slice_scale": "1435201318839710509824",
+      "status": "PASS"
+    },
+    {
+      "approx_value_for_display_only": "5324.1439963486864",
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.5185667079999945,
+        "max_coeff": 47658542104,
+        "min_coeff": -61602439,
+        "quantum_bits": 62,
+        "scale": "641967658253934671232",
+        "scale_bits": 70,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "1",
+      "exact_value_denominator": "1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "exact_value_numerator": "5552882106238739582786794992609414108475477406100397524121001424511634853153697609903047546322005",
+      "leaves": 118,
+      "max_depth": 25,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 235,
+      "proof_seconds": 12.820707084000006,
+      "requested_slice_pass_contribution": true,
+      "seconds": 17.877062124999995,
+      "slice_monomials": 204027,
+      "slice_scale": "641967658253934671232",
+      "status": "PASS"
+    },
+    {
+      "approx_value_for_display_only": "110716.00547885968",
+      "control": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.4594833749999907,
+        "max_coeff": 865838759848,
+        "min_coeff": -118352039,
+        "quantum_bits": 62,
+        "scale": "661522017781854087360",
+        "scale_bits": 70,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "20",
+      "exact_value_denominator": "1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "exact_value_numerator": "115472632994039419029625820142557778864894726354996263973029813840426227630939325990140108324168305",
+      "leaves": 19,
+      "max_depth": 15,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 37,
+      "proof_seconds": 1.9109844170000088,
+      "requested_slice_pass_contribution": true,
+      "seconds": 5.94920808400002,
+      "slice_monomials": 134544,
+      "slice_scale": "661522017781854087360",
+      "status": "PASS"
+    },
+    {
+      "approx_value_for_display_only": "2233005.5835094876",
+      "control": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.3727879169999824,
+        "max_coeff": 2052935069192,
+        "min_coeff": -175789320,
+        "quantum_bits": 62,
+        "scale": "191661712538706758400",
+        "scale_bits": 68,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "15",
+      "exact_value_denominator": "1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "exact_value_numerator": "2328940906989879057906708969756806118336102264054590714716096324348461222247766984339038546499554635",
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.48001020799998173,
+      "requested_slice_pass_contribution": true,
+      "seconds": 3.912944500000009,
+      "slice_monomials": 85498,
+      "slice_scale": "191661712538706758400",
+      "status": "PASS"
+    },
+    {
+      "approx_value_for_display_only": "20863016.349991858",
+      "control": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.3417703749999816,
+        "max_coeff": 4526400228858,
+        "min_coeff": -974182697,
+        "quantum_bits": 62,
+        "scale": "30809777780614586496",
+        "scale_bits": 65,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "6",
+      "exact_value_denominator": "130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+      "exact_value_numerator": "2719917752306432903438756560156298068253696934935775564856888330784278922770848544579706465915496135",
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.199053833999983,
+      "requested_slice_pass_contribution": true,
+      "seconds": 3.3954327920000082,
+      "slice_monomials": 43987,
+      "slice_scale": "30809777780614586496",
+      "status": "PASS"
+    },
+    {
+      "approx_value_for_display_only": "142364222.2268151",
+      "control": [
+        0,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.2500685419999797,
+        "max_coeff": 9179577620778,
+        "min_coeff": -6281079047,
+        "quantum_bits": 62,
+        "scale": "2170305042631859520",
+        "scale_bits": 61,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "1",
+      "exact_value_denominator": "130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+      "exact_value_numerator": "18560066714809604300651596124046393609542157621666468592211864422275120522975619368292949770931987655",
+      "leaves": 2,
+      "max_depth": 1,
+      "max_rss_bytes": 2256470016,
+      "method": "bernstein_recursive",
+      "nodes": 3,
+      "proof_seconds": 0.0919713330000036,
+      "requested_slice_pass_contribution": true,
+      "seconds": 3.1121292500000095,
+      "slice_monomials": 16469,
+      "slice_scale": "2170305042631859520",
+      "status": "PASS"
+    }
+  ],
+  "scale_bits": 62,
+  "scope": "Fourteen local slices on the two first-ratio halves with suffix (5,4,3); all seven base variables are free. This is not a full 11-variable cube certificate.",
+  "slice_int64_bytes": 13547520,
+  "split_at": "1/2",
+  "split_axis": 0,
+  "status": "PASS_SUFFIX",
+  "suffix": [
+    5,
+    4,
+    3
+  ],
+  "t": 100000,
+  "test_order": [
+    {
+      "control": [
+        4,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "R"
+    },
+    {
+      "control": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "R"
+    },
+    {
+      "control": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "R"
+    },
+    {
+      "control": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "R"
+    },
+    {
+      "control": [
+        0,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "R"
+    },
+    {
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "L"
+    },
+    {
+      "control": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "L"
+    },
+    {
+      "control": [
+        4,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": false,
+      "side": "L"
+    },
+    {
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "R"
+    },
+    {
+      "control": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "R"
+    },
+    {
+      "control": [
+        3,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "L"
+    },
+    {
+      "control": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "L"
+    },
+    {
+      "control": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "L"
+    },
+    {
+      "control": [
+        0,
+        5,
+        4,
+        3
+      ],
+      "reuse_possible": true,
+      "side": "L"
+    }
+  ],
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "total_positive": 7,
+  "witness_point_for_ranking_only": [
+    "1/524288",
+    "29/256",
+    "61/512",
+    "65/512",
+    "35/256",
+    "3/2048",
+    "1/8"
+  ]
+}

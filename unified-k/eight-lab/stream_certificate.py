@@ -379,7 +379,13 @@ def run(args):
             "full_tensor_allocated": False,
             "build_seconds": time.monotonic() - started,
         })
-        if args.ratio_control is not None:
+        if getattr(args, "remaining_r5", False):
+            if args.r != 5 or args.ratio_control is not None or args.last_only or args.convert_only:
+                raise ValueError("remaining-r5 requires the standard r=5 proof")
+            controls = itertools.product(range(5,7),range(6),range(5),range(4))
+            controls = (c for c in controls if c[1:] != (5,4,3))
+            results["subset"] = "remaining_r5"
+        elif args.ratio_control is not None:
             control = tuple(args.ratio_control)
             if len(control) != len(ratio_shape) or any(
                     k < 0 or k >= n for k, n in zip(control, ratio_shape)):
@@ -473,7 +479,7 @@ def run(args):
             print("slice %s %s %.3fs rss=%.1fMiB" %
                   (control, record["status"], record["seconds"],
                    record["max_rss_bytes"] / 1048576), flush=True)
-            if record["status"] not in ("PASS", "CONVERTED"):
+            if record["status"] not in ("PASS", "CONVERTED") and not getattr(args, "remaining_r5", False):
                 stop = True
             if args.convert_only and args.max_slices == 0 and not args.last_only:
                 # Conversion-only is a benchmark, never a full certificate.
@@ -540,6 +546,7 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--r", type=int, default=5)
+    parser.add_argument("--remaining-r5", action="store_true")
     parser.add_argument("--last-only", action="store_true")
     parser.add_argument("--ratio-control", type=int, nargs="*")
     parser.add_argument("--max-slices", type=int, default=0)
