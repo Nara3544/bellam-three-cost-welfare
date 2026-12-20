@@ -162,6 +162,14 @@ def main() -> None:
         F_str = f"{float(res['F']):.12f}"
         b_str = "+" if beta > 0 else ("0" if beta == 0 else "-")
         if ok:
+            b = u = slope = Q(0)
+            model = ForcedMajorant(seller, K_hi)
+            for a, D, Z, W in zip(seller.a, model.D, model.Z, model.W):
+                assert 0 <= b < D and u >= b / D
+                slope += W * (1 + u - b / D)
+                u += a * (1 - b / Z)
+                b = (1 - a) * b + a * Z
+            assert beta == seller.q * slope >= seller.q * model.S > 0
             # Interval verdict: beta > 0 and F(K_hi) <= 1 excludes all K in [d/s, K_hi].
             if beta > 0 and res["F"] <= 1:
                 verdict = "EXCLUDED-ALL"
