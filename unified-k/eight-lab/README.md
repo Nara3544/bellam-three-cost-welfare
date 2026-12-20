@@ -100,8 +100,7 @@ no upper limit on what a tighter comparison could prove.
 Run `python3 -B a1_diagonal_lower.py 907 200 80` with NumPy.
 The full cube passed with 1328 leaves and maximum depth 48.
 The odds floor 907/200 gives welfare at least 907/1107 within this
-family. AUDIT_A1.md reviewed the earlier 453/100 case. The stronger
-run has not had a separate independent replay.
+family. AUDIT_A1.md reviewed the earlier 453/100 case. A fresh replay with NumPy reproduced the 1328 leaves and depth 48.
 
 ## Direct tree certificate at the milestone
 
