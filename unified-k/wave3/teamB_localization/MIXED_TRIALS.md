@@ -48,3 +48,30 @@ on [30,32] at lower coordinates (20969373267,430612371,0,388389314)
 in billionths. This is a subdivision failure, not a counterexample.
 For the previous 113–116 window, replay_activation.py 113 matched
 both implementations on all nine bands (498431 boxes, 6783221 cells).
+
+### Conventions and dependencies for reproduction
+
+In the 91–97 window the six initial additions in verify_91.py
+are 6142,7893,9219,9444,7464,4503 in units of 10⁻⁵. Add the
+base eps entries of continuous/global/verify_projected.py BANDS
+in hundredths, i.e. 3000,3000,1000,0,0,0 in the same units.
+This gives the six totals above. For 98–109 the additions
+5457,7112,8396,8595,6560,3473 similarly give initial totals
+8457,10112,9396,8595,6560,3473. Later threshold adjustments
+use the same units.
+
+The parameter m=90 in verify_chord.witness(m,K) is the number
+of hazards (one interpolation interval per positive cost); the
+ten iterations in the integral's bound refinement are unrelated.
+The FINITE_MASS substitutions are in scale() in both drivers.
+Run python3 -B verify_upper408.py separately for the upper tail.
+The lower endpoint 4.037 in d is inherited from WINDOW and FAMILY:
+the unrestricted odds exceed 4.037 by the rational comparison
+in verify_window.py, and the finite infimum is at least the
+unrestricted one. The upper endpoint κ enters B=1+κ separately.
+For α≥λ there is no compensation term. Writing y=√α gives
+y−(1−c)y²−c=(1−y)((1−c)y−c)≥0 by the row's chord condition,
+so the entire remaining interval is covered without binning.
+
+The independent 134–143 integral comparison via replay_activation.py
+134 matched all nine rows (2331067 boxes and 56910378 cells).
