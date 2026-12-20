@@ -23,7 +23,7 @@ src=src.replace("replace('A=405*U','A=406*U')","replace('A=405*U//100','A=4065*U
 from adaptive_bins import adapt, normalize
 src=adapt(src)
 assert src.count('=finite(tangent_cut.')==2
-src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\ntangent_cut.cpp=trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,138),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=trials(tighten(extend(finite(tangent_cut.py,True),True),True,138),True)')
+src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\nfrom prefix_mean import improve\ntangent_cut.cpp=improve(trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,138),False),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=improve(trials(tighten(extend(finite(tangent_cut.py,True),True),True,138),True),True)')
 src=src.replace('134000000+0*box_x','133000000+0*box_x')
 for key,bonus in [
     ('        slope-=md(dd(min(a,box_x),P),max(0,box_w-slope))',"""
@@ -95,13 +95,16 @@ def refine(data,env):
                 fine.append([mid,x,a])
             out.append([u,mu,k*(2 if n>1 else 1),fine])
         L=U
-    assert any(row[0]==33*Q for row in out)
+    assert all(any(4*row[0]==i*Q for row in out) for seq in steps.values() for i,_ in seq)
     return out
 
 for op in ('/','//'):
     old=f'md(4037*U{op}1000,4037*U{op}1000)'
     assert src.count(old)==1
     src=src.replace(old,old.replace(',4037',',4064'))
+steps={32: [(122,5398),(124,5290),(125,4923),(126,4538),(127,4133)],
+       36: [(129,4680),(130,4214),(131,3731),(132,3230),(134,2174),(136,1049)]}
+
 def scale(source):
     source=source.replace('30,215,134','30,215,133').replace('30:134','30:133').replace('134,1000','133,1000')
     source=source.replace('))/4<F(111,100)', '))/F(4037,1000)<F(111,100)')
@@ -130,16 +133,24 @@ def scale(source):
         source=source.replace('u.error+=','u.price=(u.Shi==29?71*U/100:u.Shi==30?84*U/100:u.Shi==32?87*U/100:u.Shi==36?91*U/100:u.price);u.error+=')
         source=source.replace('    low_mass=143','    price={29:71,30:84,32:87,36:91}.get(hi,price)\\n    low_mass=143')
     if 'get(cap,0)' in source:
-        assert source.count('32:5963')==1
-        source=source.replace('32:5963','32:(5290 if L>=31*Q else 5963)')
-        assert source.count('36:5130')==1
-        source=source.replace('36:5130','36:(3230 if L>=33*Q else 5130)')
+        for hi,initial in ((32,5963),(36,5130)):
+            key=f'{hi}:{initial}'
+            assert source.count(key)==1
+            expr=str(initial)
+            for boundary,amount in steps[hi]:
+                expr=f'({amount} if 4*L>={boundary}*Q else {expr})'
+            source=source.replace(key,f'{hi}:{expr}')
     else:
         a='chosen,chosenerr=price,err'
         b='I price=u.price,error=u.error;'
         assert source.count(a)==source.count(b)==1
-        source=source.replace(a,a+'\n        if band[1]==32 and md(p,U+k)>=30*U:chosenerr=52900000\n        if band[1]==36 and md(p,U+k)>=32*U:chosenerr=32300000')
-        source=source.replace(b,b+'\n    if(u.Shi==32 && md(p,U+k)>=30*U)error=52900000;\n    if(u.Shi==36 && md(p,U+k)>=32*U)error=32300000;')
+        py,cpp=a,b
+        for hi,seq in steps.items():
+            for boundary,amount in seq:
+                test=f'4*md(p,U+k)>={boundary-4}*U'
+                py+=f'\n        if band[1]=={hi} and {test}:chosenerr={amount*10000}'
+                cpp+=f'\n    if(u.Shi=={hi} && {test})error={amount*10000};'
+        source=source.replace(a,py).replace(b,cpp)
     if 'get(cap,0)' not in source:
         assert source.count('witness(133,g0/(1-g0)+delta)')==1
         source=source.replace('witness(133,g0/(1-g0)+delta)', 'from verify_cubic_chord import profile\nwitness(133,g0/(1-g0)+delta,x=F(93565,100000),profile=profile)')
