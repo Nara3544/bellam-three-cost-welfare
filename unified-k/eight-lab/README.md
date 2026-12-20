@@ -99,3 +99,15 @@ The full cube passed with 1328 leaves and maximum depth 48.
 The odds floor 907/200 gives welfare at least 907/1107 within this
 family. AUDIT_A1.md reviewed the earlier 453/100 case. The stronger
 run has not had a separate independent replay.
+
+## Direct tree certificate at the milestone
+
+Run `python3 -B direct_box.py`. On the closed box of radius 1/3000
+in each coordinate about A2's rational CENTER, the actual diagonal
+tree satisfies 180388 B − 819612 L > 183/1000. Here SG is L in
+A2's tree recurrence. Dividing by the positive 1000000(B+L) proves
+welfare above 819612/1000000. This uses the centered Hessian estimate
+of SLACK §8 on the residual directly. The center Hessian passes the
+congruence test and the dyadic intervals enclose the Hessian change
+on every segment in the box. The printed floor is in trillionths
+of the scaled residual, not welfare. No exterior claim follows.
