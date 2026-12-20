@@ -288,3 +288,12 @@ scale. The all-scale argument above applies at the endpoint hazard boxes.
 
 Run `python3 -B diag_taylor_cover_verify.py` after the centered
 order-five certificate to check the moving boxes and the join.
+
+For a separate check run `python3 -B audit_tube_scale_check.py`.
+It independently computes the quadratic sign tests and interval joins,
+checks the polynomial identity at two off-center points per box and
+replays the radial signs. It shares the Taylor expansion and relies on
+the original centered and mixed box certificates and TRUE-RADIAL.
+The [audit](AUDIT_TUBE_SCALE.md) describes the pre-repair snapshot.
+The main verifier now requires both recorded runs, exact adjacency,
+positive interval lengths and the specified thickness in every box.

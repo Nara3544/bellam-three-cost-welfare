@@ -20,8 +20,7 @@ Rigorous sector specification (exact rationals, polynomial coordinates
 
 Method.  One fixed tangent model N = Q(1-F+cut2_tan) with the cap-20
 anchors at c (pilot 1 measured its pointwise tangent error <= 2.8e-8
-along the whole ray, far below every margin, so the fixed tangent is safe
-on this sector; the global open-cube chain of DIAG_TANGENT_CUT2 §2 makes
+at sampled points only; the global open-cube chain of DIAG_TANGENT_CUT2 §2 makes
 N>0 with Q>0 imply the milestone on any box inside the open cube).
 Boxes are centered exactly on the ray at gamma(t_c) with anisotropic
 radii r_i = rho*|Delta_i| + eps, so a box claims the parameter interval

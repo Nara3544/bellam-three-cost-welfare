@@ -42,10 +42,7 @@ contains `gamma([0, t_exit])` exactly, since `t·|Delta_i| ≤ t_exit·max|Delta
 ## 2. Method
 
 **One fixed tangent model.**  `N = Q·(1−F+cut2_tan)` is built once with the
-cap-20 anchors at `c` (the same model as DIAG_TAYLOR_DAG).  Fixed anchors are
-safe on this sector: the exact pointwise replay (`diag_taylor_cover_pilot1.py`)
-measures tangent error ≤ 2.8e-8 at every sampled ray point while the tangent
-residual margin is ≥ 1.15e-5 there (table in §5).  Per DIAG_TANGENT_CUT2 §2,
+cap-20 anchors at `c` (the same model as DIAG_TAYLOR_DAG).  Per DIAG_TANGENT_CUT2 §2,
 on the whole open cube `Q > 0`, `E_ij = D_j + W_j·H_ij > D_j > 0`,
 `A_ij ≥ 0`, and `cut2_tan ≤ cut2 ≤ F − S_raw`, so for any box strictly inside
 the open cube, `N > 0` on the box implies `B_ret − K*·L_ret > 0` on the box,
@@ -210,9 +207,8 @@ remains on `S`.
 | 0.75 | +8.107e-4 | 2.45e-8 | +8.108e-4 | +8.121e-4 |
 | 1.0 | +1.447e-3 | 2.80e-8 | +1.447e-3 | +1.448e-3 |
 
-The fixed cap-20 tangent error stays ≤ 2.8e-8, three orders below the
-smallest margin, so one model serves all boxes; per-box exact anchors would
-change these residuals by at most the same 2.8e-8.
+The table measures tangent error at sampled points only. The global
+convexity inequality in §2 justifies using fixed anchors on each box.
 
 ## 6. Non-claims
 

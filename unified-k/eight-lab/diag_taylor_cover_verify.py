@@ -67,7 +67,7 @@ def main():
     rng = random.Random(20261219)
     total_boxes = 0
     tube = Q(1, 10000)
-    assert str(tube) in data["runs"]
+    assert set(data["runs"]) == {str(tube), str(Q(1, 2**20))}
     for run_key in sorted(data["runs"], key=lambda k: Q(k)):
         run = data["runs"][run_key]
         eps = Q(run_key)
@@ -75,10 +75,10 @@ def main():
         assert run["unresolved_from"] is None
         assert Q(run["covered_to"]) == 1
         # Chain verification from the recorded claims.
-        assert Q(boxes[0]["claim_lo"]) <= t_exit
+        assert Q(boxes[0]["claim_lo"]) == t_exit - Q(1, 100)
         for a, b in zip(boxes, boxes[1:]):
-            assert Q(b["claim_lo"]) <= Q(a["claim_hi"])
-        assert Q(boxes[-1]["claim_hi"]) >= 1
+            assert Q(b["claim_lo"]) == Q(a["claim_hi"])
+        assert Q(boxes[-1]["claim_hi"]) == 1
         min_thickness = None
         for b in boxes:
             total_boxes += 1
@@ -92,7 +92,7 @@ def main():
             # Containment re-derived.
             lo, hi = covered_interval(c, delta, center, radii)
             assert lo == Q(b["exact_lo"]) and hi == Q(b["exact_hi"])
-            assert lo <= claim_lo and hi >= claim_hi
+            assert lo <= claim_lo < claim_hi <= hi
             # Box inside the open cube.
             bounds = tuple((x - r, x + r) for x, r in zip(center, radii))
             assert all(0 < bb[0] < bb[1] < 1 for bb in bounds)
@@ -132,7 +132,7 @@ def main():
                        abs(gamma(c, delta, claim_hi)[i] - center[i]))
                    for i in range(N)]
             thickness = min(radii[i] - dev[i] for i in range(N))
-            assert thickness == Q(b["tube_thickness"]) and thickness > 0
+            assert thickness == Q(b["tube_thickness"]) and thickness >= eps
             min_thickness = (thickness if min_thickness is None
                              else min(min_thickness, thickness))
             # Empirical validation: 200 pseudo-random exact interior points.

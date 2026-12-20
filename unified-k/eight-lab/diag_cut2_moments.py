@@ -82,12 +82,16 @@ def tangent_formula(a, x, anchors, beta):
     return residual
 
 
-def verify_exterior_box(anchors):
-    """Certify a box around the joint-coordinate probe of DIAG_BRIDGE."""
-    point = tuple(Q(n, 10**8) for n in (
+MIXED_CENTER = tuple(Q(n, 10**8) for n in (
         4628405, 5774758, 6655780, 7304271, 7801693, 8212345, 11112145, 91693281,
     ))
-    radius = Q(1, 750)
+MIXED_RADIUS = Q(1, 750)
+
+
+def verify_exterior_box(anchors):
+    """Certify a box around the joint-coordinate probe of DIAG_BRIDGE."""
+    point = MIXED_CENTER
+    radius = MIXED_RADIUS
     lower = [v - radius for v in point]
     upper = [v + radius for v in point]
     assert all(0 < lo < hi < 1 for lo, hi in zip(lower, upper))

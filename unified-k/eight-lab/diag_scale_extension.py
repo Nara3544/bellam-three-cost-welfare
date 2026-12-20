@@ -1,6 +1,7 @@
 """Extend the two certified welfare boxes to arbitrary interior scales."""
 from fractions import Fraction as Q
 
+from diag_cut2_moments import MIXED_CENTER, MIXED_RADIUS
 from diag_radial_bracket import box_flow_mean, mixed_probe, rounded_center
 from diag_taylor_dag import rounded_center as taylor_center
 
@@ -18,7 +19,11 @@ def check(center, width, hazard_radius):
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("enable assertions")
+    assert mixed_probe() == MIXED_CENTER
+    assert MIXED_RADIUS == Q(1, 750)
     profile = taylor_center()
     assert rounded_center() == tuple(profile.a) + (1 - profile.s,)
     check(rounded_center(), Q(1, 550), Q(1, 2000))
-    check(mixed_probe(), Q(1, 750), Q(1, 10000))
+    check(mixed_probe(), MIXED_RADIUS, Q(1, 10000))
