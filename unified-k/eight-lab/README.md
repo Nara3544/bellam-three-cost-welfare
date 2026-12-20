@@ -33,3 +33,13 @@ three research groups and 20 reserved for independent review. Initial
 seven assignments request at most two hours each, not a usage report.
 Independent review follows the actual proofs, checking denominators,
 outward rounding, seams, missing boxes and the adverse tie convention.
+
+The additional seven-cost global family test
+`uv run --offline --with numpy --python 3.12 python -B verify_diagonal_lower.py`
+in seven-cost passed with 64633 polynomial terms, tensor dimensions
+(9,8,7,6,5,4,8), 1036 leaves and depth 47 for odds 4.620.
+
+Run `python3 -B a2_hessian.py` here for the eight-cost local test.
+The displayed endpoints differ by 3/2^18 per coordinate. The center
+gradient and Hessian checks constrain only this box. No conclusion
+about sellers outside the box follows from strong convexity there.
