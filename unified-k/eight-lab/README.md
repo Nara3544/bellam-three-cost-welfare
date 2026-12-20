@@ -91,3 +91,11 @@ on the whole cube at 4.54 or at the milestone odds 819612/180388.
 The actual tree ratio at this same point exceeds 819612/1000000.
 This resolves the depth-limit ambiguity in A1 §4 for 4.54. It places
 no upper limit on what a tighter comparison could prove.
+
+## Global bound within the diagonal family
+
+Run `python3 -B a1_diagonal_lower.py 907 200 80` with NumPy.
+The full cube passed with 1328 leaves and maximum depth 48.
+The odds floor 907/200 gives welfare at least 907/1107 within this
+family. AUDIT_A1.md reviewed the earlier 453/100 case. The stronger
+run has not had a separate independent replay.
