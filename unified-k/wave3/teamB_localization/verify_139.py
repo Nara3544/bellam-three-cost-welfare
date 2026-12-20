@@ -1,4 +1,4 @@
-"""Apply the dual-gap test to 139 through 143 costs."""
+"""Historical 139–143 experiment. Use verify_134.py for the current certificate."""
 from pathlib import Path
 src=Path(__file__).with_name('verify_mean_gap.py').read_text()
 for a,b,n in [

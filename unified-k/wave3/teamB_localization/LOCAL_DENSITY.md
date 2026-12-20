@@ -15,17 +15,7 @@ odds still use κ. The cap .85 is unchanged.
 Run python3 -B verify_local_density.py for 3150 rational checks
 of the centered increment. This does not check the startup integral.
 
-## Trial for 134–138 costs
+## Current application
 
-Run python3 -B verify_134.py. Use κ=4.065, e=.027, N=138 in
-the finite hazard correction, denominator 4.037·4.064, and
-133 chord steps. Base allowances below 20 and 24 are .115
-and .0705, reduced to .0693 at r_lo≥.0213. Shift allowances
-are .07425 and .0675. The legacy linear check uses .081.
-The projected totals through band 42 are .07152, .08149,
-.06803, .05963, .05130 and .00051. On [31,32] and [33,36]
-the totals reduce to .05290 and .03230. See SHORTER_FLOOR
-for the accounting convention. The 534 projection records
-(144024 cells) gave minimum margin 1583675 trillionths and
-the chord excess was 42845030 trillionths. Integral coverage
-must be verified separately before using this window.
+Use PREFIX_MEAN and verify_134.py for the complete 134–143
+window with N=143. The earlier N=138 trial is superseded.

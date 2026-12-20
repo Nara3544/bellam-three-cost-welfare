@@ -6,9 +6,12 @@ bands covering [24,30] and M=1.2 elsewhere. The global mass
 test and verify_band_mass.py with the window's substitutions
 precede the integrals. Thus M is available before HARMONIC.
 
-With J=z/y, R≤C/Q and E≥J−M, necessity gives
+With J=z/y and 0<R≤C/Q let T denote the weighted sum of
+retained parent excesses in TANGENT_PRICE before subtracting
+any first-cost floor. By flow cancellation,
+T≤J−H≤J−M≤J_hi−M=:E. Thus necessity gives
 
-    0 < R(1+M) ≤ κ x E/(1+x)²,     x=c₁/h−1.
+    0 < R(1+M) ≤ κ x T/(1+x)² ≤ κ x E/(1+x)²,     x=c₁/h−1.
 
 Use E=J_hi−M, discard E≤0, and iterate the TANGENT_PRICE
 update six times with the same E. Start at zero. Each step
