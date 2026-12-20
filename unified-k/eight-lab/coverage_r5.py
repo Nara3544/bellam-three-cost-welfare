@@ -2,7 +2,8 @@
 import json
 from itertools import product
 from pathlib import Path
-here=Path(__file__).resolve().parent
+import sys
+here=Path(sys.argv[1]) if len(sys.argv)==2 else Path(__file__).resolve().parent
 def read(name):
     d=json.loads((here/name).read_text())
     assert (d['r'],d['k'],d['t'],d['total_positive'])==(5,454362,100000,7)

@@ -192,11 +192,13 @@ contradicting the certificate. Equality cases (`S = 1`) are not classified.
   (`≥` in the engine's tie rule), `s = θ_3 = c_2` exactly, and `θ_j = c_2` for
   every `j` tied at the top (B1 §5.4's observation). Verified exactly in
   `map_r5.py` (case `B1-pert tie Y2=Y3`, in-regime, full chain PASS).
-- **Within-block structure**: the first-maximizer rule makes block interiors
-  strictly increasing up to the last index; the engine's `m_i` (smallest
-  argmax) equals the block's selected node at every index — checked exactly.
-- **Cross-block ties** (`Y^ck_{m+1} = Y^ck_m`): produce singleton blocks with
-  equal `Y^IN`, hence `ρ_i = 1`; verified exactly (case T3).
+- **Within-block structure**. Every earlier member has profit strictly
+  below the selected last member by first maximization. Earlier members
+  can occur in any order. The selected member remains the first suffix
+  maximizer throughout the block.
+- **Cross-block ties**. If selected m ties its immediate successor,
+  m+1 starts and ends the next block. The preceding block can have
+  multiple members. The equal aligned profits give ratio one.
 - **Adverse least-price rule**: thresholds are computed by
   `canonical_k.exact_theta_at` (self-tested against brute-force adverse bidding
   including endpoints); the block common-threshold formula
@@ -322,21 +324,21 @@ and the map is now documented and implemented.
   configurations exist at `K ≤ K_+` out-of-regime (T6: `K ≈ 4.4762`,
   `c_1 < d/K`). The map is uniform over shapes (a)/(b) and verifies there, but
   (i) attaining sellers never have shape (b) at `l = 2` (`l = h = 1`), and
-  (ii) out-of-regime configs cannot have `S > 1` for `K ≤ K_+ < K_D^(7)`
-  (B1 §2.1), so the certificate chain is only *needed* in-regime. B1 §2.3's
-  characterization theorem is in-regime and is not contradicted.
-- **O3 (activation inequality `E(s) > M/K`).** Six-cost §1–§2 use
-  `E(s) = q_IN(s−w) > M/K` (for `As > b` in the §2 majorant). This is
-  **automatic in-regime** (`E(s) ≥ E(c_1) = q_ck c_1 > M/K` when `c_1 > d/K`),
-  but is an extra per-configuration condition out-of-regime. `map_r5.py`
-  checks it exactly at every classified point; it held at all tested points
-  (including out-of-regime T2/T3/T5/T6). For the attaining/in-regime line it
-  is automatic; out-of-regime it is unnecessary anyway (O2(ii)).
+  (ii) the argument below uses only the actual inactive-prefix length
+  and requires no shape classification.
+- **O3 (activation)**. If E(s)≤M/K then E(v)≤M/K for all v≤s.
+  On the first cost interval the raw score K−M/E(v) is nonpositive.
+  Induct over successive cost intervals. Every term with c_i<v
+  uses a threshold ≤c_i where the running maximum is already zero.
+  The raw score thus stays nonpositive, including at cost endpoints
+  where the new weight vanishes. Since n(0)=0 this forces n(s)=0,
+  contradicting the first live rank. Hence q_IN(s−w)>M/K regardless
+  of the first cost's position relative to the activation threshold.
 - **O4 (K-dependence split).** The map itself is K-independent (thresholds,
   blocks, `s`, `w`, `h`, ratios do not involve `K`); only the l=2
   *classification* is K-dependent (in-regime: `θ_i ≤ d/K`). The certificate at
   `K_+ = 454362/100000` covers actual `K ≤ K_+` via six-cost §§2–3's fixed-cap
-  domination (C1 §7.1) — inherited, not re-proved here. Envelope checks in
+  domination (C1 §7.1) — proved there. Envelope checks in
   `map_r5.py` are therefore only meaningful for `K ≤ K_+` (the script skips
   them above `K_+`; an early scan hit at `K = 6.875 > K_+` correctly failed the
   envelope bound, confirming the coverage boundary is real).
@@ -359,7 +361,7 @@ and the map is now documented and implemented.
   The map verification is exact pointwise evaluation plus structural identity
   checks, not a replay of the cube proof.
 
-## 9. Reproduction
+### 8.1 Reproduction
 
 ```sh
 cd unified-k/eight-lab
@@ -392,3 +394,33 @@ including at the milestone odds and at any attaining odds no larger
 than the witness upper odds 4.5436146362329342 < 4.54362. It does
 not decide equality at the cap. The default map_r5.py suite now tests
 both strengthened inequalities on its applicable configurations.
+
+## 10. Conditioning and polynomial coverage
+
+Seven-cost SHARP gives γ₇>82224/100000>454362/554362≥K/(1+K).
+Condition on C<c₇, of probability p. For v≤c₇ every positive-profit
+bid is below c₇ and its profit scales by p on restoring the top atom.
+The adverse tie order is unchanged and zero profit permits opt-out.
+The top atom contributes no missed surplus. Thus losses scale by p
+while first-best welfare is at least p times the conditional benchmark.
+The conditional pointwise reserve law remains feasible on this prefix.
+Canonical minimality gives N≤1, hence n≤K+1. Together with O3 and
+C1 §7.1 this supplies the inputs to §9 even without a first-cost
+activation assumption. The argument requires exactly two inactive
+positive ranks and K below the cap for strictness.
+
+Expand first in the final three ratio coordinates. For 119 of the
+120 suffix indices all seven first-ratio controls are nonnegative
+on the base cube (595+238). For suffix (5,4,3) the degree-six
+first-ratio polynomial has seven nonnegative controls on each closed
+half. At the seam both representations give the same value
+Σ binom(6,i) b_i / 64 for original controls b_i, by evaluation at
+1/2. Nonnegative Bernstein weights therefore give the inequality
+throughout the closed cube, including ratio endpoints.
+
+Run python3 -B coverage_r5.py for recorded indices only. Run
+python3 -B replay_r5.py to recompute all three batches sequentially
+in a fresh directory. The first batch deliberately stops after 599
+successful controls (exit 2, PARTIAL). Four redundant controls for
+the special suffix are discarded. The second batch covers 238 and
+the final batch verifies the two halves. Only their union suffices.
