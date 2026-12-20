@@ -46,3 +46,16 @@ All nine bands passed, in order:
 Total 2196187 boxes, 52832233 cells, maximum depth 48.
 This excludes inactivity for this window conditional on the same
 inputs. Run python3 -B verify_121.py to reproduce both stages.
+
+## Window 125–128
+
+Run python3 -B verify_125.py with the corresponding ROOT_REFRESH
+parameters. The 534 records and 144024 cells give a least projection
+margin of 406573 trillionths. The 124-step chord excess is 56735668
+trillionths. All nine guarded C++ bands passed:
+
+    7291 10137 626695 264787 213215 9405 11999 12583 15091
+
+Total 1171203 boxes, 22512592 cells, maximum depth 44.
+Together with UPPER407 and the previous implications this covers
+125–128 under the same hypotheses.
