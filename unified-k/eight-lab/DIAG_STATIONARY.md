@@ -335,3 +335,64 @@ scalar check. Intersecting the radial interval with either
 excluded range, or imposing the excluded hazard floor,
 leaves zero slabs. All calculations are exact rational
 bounds. This narrows the search for a minimizing diagonal.
+
+## 10. Scalar restrictions using the tree flow
+
+The [flow gate](diag_stationary_flow_gate.py) further restricts
+a hypothetical minimizing diagonal below the milestone. Its
+exact replay gives
+
+    A ∈ [177/512,403/512],
+    19/1000 < r ≤ 15/64,
+    a_i < 3/10 for every i.
+
+Write p_j=Σ_{i≤j} a_i and let H₀ be the combined weight of the
+root's children. To bound G, use the prefix estimate for
+n_{i−1}(0) from FAMILY-INTERIOR §1. There are at most six hazards
+in a prefix that enters the root sum, so
+
+    Σ_{j<i} a_j p_{j−1} ≤ (5/12) p_{i−1}²,
+    G ≤ A + (5/12) Σ_i a_i p_{i−1}²/(r+p_{i−1})
+      ≤ A + (5/12) ∫₀ᴬ p²/(r+p) dp.
+
+The last inequality uses left rectangles for an increasing
+function. A four-panel trapezoid sum over [0,A] bounds the
+integral above since p²/(r+p) is convex. Evaluate the bound at the
+upper A and lower r of a mesh box. Take its minimum with the
+finite hazard bound in §9.
+
+The normalized gain of a root edge is a_i and its denominator
+is r+p_{i−1}. Consequently H₀ is a left rectangle sum for
+1/(r+p). The gap between rectangle i and its integral is at least
+a_i²/[2(r+A)²], by integrating
+
+    1/(r+p_{i−1}) − 1/(r+p_{i−1}+t)
+      = t/[(r+p_{i−1})(r+p_{i−1}+t)].
+
+Use a four-panel midpoint lower sum for the integral, using
+convexity, and add the lower bound on Σ a_i² from §9.
+
+By the tree-weight identities in TRUE-RADIAL §2, all nonroot
+edges contribute a total of G in normalized gain. Exactly A
+comes from the edges out of the root. Every denominator is
+at most r+A, hence H≥H₀+(G−A)/(r+A). The strict high-odds
+inequality C+δH<K*G implies
+
+    C + δ[H₀+(G_hi−A)/(r+A)] < K* G_hi,
+
+where G_hi is any valid upper bound on G. To see the direction,
+first put the bound with G−A into the strict inequality and
+move its G term to the right. The resulting coefficient of G
+on the right is K*−δ/(r+A)>0 by strict activation. Now use G_hi
+and rearrange. In the mesh test G_hi≥A_hi, so using
+(G_hi−A_hi)/(r_hi+A_hi) in the bracket gives a lower bound.
+The lower δ is clipped at zero since the true δ is positive.
+
+The script starts from the domain of §9 and uses closed mesh
+boxes of width at most 1/512, intersected with the activation
+and clearance restrictions. The integer count of surviving
+boxes is 13256. Adding a hazard floor of 3/10 for any one
+hazard leaves zero boxes. The test is symmetric in that chosen
+hazard, using the same conditional AM–GM estimate as §9. The
+retained boxes are a necessary domain, and a surviving box does
+not assert existence of a stationary point.

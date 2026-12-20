@@ -232,3 +232,13 @@ the milestone for the full eight-coordinate box of radius 1/550
 around rounded CENTER. It bounds the higher-order remainder
 directly in the polynomial graph and verifies a separate
 quadratic lower bound for each orthant.
+
+The [flow refinement](DIAG_STATIONARY.md#10-scalar-restrictions-using-the-tree-flow)
+now reduces the candidate domain to A∈[177/512,403/512],
+19/1000<r≤15/64 and a_i<3/10. It uses the root weights and the
+additional gain on deeper branches separately.
+
+The [sparse Bernstein pilot](TANGENT_STREAM.md) independently
+reproduces exact coefficient identities for small slices and
+rechecks the local guard inequalities. Its direct products
+remain too costly for the full eight-coordinate coefficient set.

@@ -1,0 +1,245 @@
+{
+  "cases": [
+    {
+      "basis_expansion_contributions": 120,
+      "bernstein_compiler": {
+        "cache_evictions": 0,
+        "cache_hits": 924,
+        "compiled_nodes": 1376,
+        "max_node_nnz": 15,
+        "pair_products": 4606
+      },
+      "bernstein_nonzero": 15,
+      "bernstein_stream": {
+        "entries": 15,
+        "negative": 3,
+        "sha256_exact_stream": "3e164fc39146f3104bbc1e8c7a62f329300db56a3580734206dd05edee9441d4"
+      },
+      "exact_coefficient_match": true,
+      "free_axes": [
+        0
+      ],
+      "label": "verify-0",
+      "lower": [
+        "0",
+        "299/5000",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ],
+      "max_rss_bytes": 22347776,
+      "operations": 12138,
+      "pointwise_checks": 8,
+      "power_compiler": {
+        "compiled_nodes": 1376,
+        "max_cached_coefficients": 4242,
+        "pair_products": 4972
+      },
+      "power_nonzero": 15,
+      "power_sha256": "fc67153eeaec685b8e16937e0b405c8507af5382235c9ceff3b3d725a59b4a2d",
+      "seconds": 0.09889970799999999,
+      "status": "PASS_IDENTITY",
+      "structural_degrees": [
+        14
+      ],
+      "structural_entries": 15,
+      "upper": [
+        "1",
+        "299/5000",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ]
+    },
+    {
+      "basis_expansion_contributions": 14400,
+      "bernstein_compiler": {
+        "cache_evictions": 0,
+        "cache_hits": 924,
+        "compiled_nodes": 1376,
+        "max_node_nnz": 225,
+        "pair_products": 73554
+      },
+      "bernstein_nonzero": 225,
+      "bernstein_stream": {
+        "entries": 225,
+        "negative": 16,
+        "sha256_exact_stream": "bb494f6f25f8f73e33ca4b17243d8994119cda7403ed26f53c439960cebd1207"
+      },
+      "exact_coefficient_match": true,
+      "free_axes": [
+        0,
+        1
+      ],
+      "label": "verify-0-1",
+      "lower": [
+        "0",
+        "0",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ],
+      "max_rss_bytes": 31457280,
+      "operations": 189981,
+      "pointwise_checks": 8,
+      "power_compiler": {
+        "compiled_nodes": 1376,
+        "max_cached_coefficients": 19157,
+        "pair_products": 44600
+      },
+      "power_nonzero": 176,
+      "power_sha256": "f6ce9bffdc957e0cd96ee13938d45c29d6653b7e0fcb6da8b6db0892416dce3f",
+      "seconds": 1.496602,
+      "status": "PASS_IDENTITY",
+      "structural_degrees": [
+        14,
+        14
+      ],
+      "structural_entries": 225,
+      "upper": [
+        "1",
+        "1",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ]
+    },
+    {
+      "basis_expansion_contributions": 1512000,
+      "bernstein_compiler": {
+        "cache_evictions": 0,
+        "cache_hits": 924,
+        "compiled_nodes": 1376,
+        "max_node_nnz": 3150,
+        "pair_products": 1987838
+      },
+      "bernstein_nonzero": 3150,
+      "bernstein_stream": {
+        "entries": 3150,
+        "negative": 90,
+        "sha256_exact_stream": "f3eef3d104bc66141ba183c60eaddfaf349db480e6d743f0ffefddc6cdb32ceb"
+      },
+      "exact_coefficient_match": true,
+      "free_axes": [
+        0,
+        1,
+        2
+      ],
+      "label": "verify-0-1-2",
+      "lower": [
+        "0",
+        "0",
+        "0",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ],
+      "max_rss_bytes": 106610688,
+      "operations": 4926060,
+      "pointwise_checks": 8,
+      "power_compiler": {
+        "compiled_nodes": 1376,
+        "max_cached_coefficients": 116914,
+        "pair_products": 519854
+      },
+      "power_nonzero": 1798,
+      "power_sha256": "991a323ad25c9468a0c5deab006525f8ef87fbf52bbd2c1535bdbee78475741f",
+      "seconds": 46.876858625,
+      "status": "PASS_IDENTITY",
+      "structural_degrees": [
+        14,
+        14,
+        13
+      ],
+      "structural_entries": 3150,
+      "upper": [
+        "1",
+        "1",
+        "1",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ]
+    },
+    {
+      "basis_expansion_contributions": 14400,
+      "bernstein_compiler": {
+        "cache_evictions": 0,
+        "cache_hits": 924,
+        "compiled_nodes": 1376,
+        "max_node_nnz": 225,
+        "pair_products": 109377
+      },
+      "bernstein_nonzero": 225,
+      "bernstein_stream": {
+        "entries": 225,
+        "negative": 6,
+        "sha256_exact_stream": "5282d92258f2d8cd04709f2a03dfd8f1aa96867022e219fc5dcbe6cef8c552fa"
+      },
+      "exact_coefficient_match": true,
+      "free_axes": [
+        0,
+        1
+      ],
+      "label": "verify-0-1-subbox",
+      "lower": [
+        "233/5000",
+        "147/2500",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ],
+      "max_rss_bytes": 106627072,
+      "operations": 256439,
+      "pointwise_checks": 8,
+      "power_compiler": {
+        "compiled_nodes": 1376,
+        "max_cached_coefficients": 21219,
+        "pair_products": 62595
+      },
+      "power_nonzero": 180,
+      "power_sha256": "b6093a0b42167f39372e4c7d0ac928b31226c031abc3aafa095fe232226adae1",
+      "seconds": 2.359931874999994,
+      "status": "PASS_IDENTITY",
+      "structural_degrees": [
+        14,
+        14
+      ],
+      "structural_entries": 225,
+      "upper": [
+        "243/5000",
+        "38/625",
+        "173/2500",
+        "761/10000",
+        "813/10000",
+        "429/5000",
+        "449/5000",
+        "833/10000"
+      ]
+    }
+  ],
+  "elapsed_seconds": 50.869419041,
+  "full_entries_not_attempted": 193536000,
+  "max_rss_bytes": 106627072,
+  "scope": "independent capped coefficient verification only",
+  "status": "PASS_VERIFICATION"
+}
