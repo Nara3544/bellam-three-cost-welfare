@@ -43,3 +43,41 @@ triangle constants and 3150 rational cases of the generated
 Python increment. The C++ insertion is checked for presence
 only by this regression. The argument above, not the sampled
 cases, establishes the estimate.
+
+## Trial for 139–143 costs
+
+Follow SHORTER_FLOOR with e=.026, n=143, κ=4.064 and
+138 cubic chord steps. The local denominator is 4.037·4.063.
+The two omitted shifts are .0715 and .065. The legacy
+linear check uses .078. The errors below 20 and 24 are
+.111 and .0679, the latter reduced to .0667 at r_lo≥.0205.
+Raise the base price on the two bands from 24 to 30 as above.
+For the optional projected prices use total errors .06935,
+.07896, .06542, .05693 and .04842, reduced on [31,32]
+and [33,36] to .05011 and .02934. Later rows are unchanged.
+The chord excess is 35068508 trillionths. The 534 projected
+records and 144024 cells give minimum margin 603915 trillionths.
+
+Run python3 -B verify_139.py for the complete check. The
+projection and chord comparisons alone are insufficient.
+
+For the exact distinction between total and added errors see
+SHORTER_FLOOR, Projected error accounting. In the initial run
+the band [29,30] hit the depth guard at 68. This is inconclusive.
+
+## Finite hazard correction
+
+Set N=143. For live hazards a_i pad to N entries with zeros.
+Their survival product is 1/C. Thus for t≥log C, AM-GM gives
+
+    Σ a_i ≤ N(1−exp(−t/N)) ≤ t−t²/(2N)+t³/(6N²).
+
+The last inequality follows from Taylor's theorem with positive
+fourth-order remainder for exp(−t/N). In finite_hazard.py take
+t=logone(c1−U) in fixed-point units. Round the subtracted square
+down and the cubic up. Use this bound in HARMONIC both before
+the unused-gain debit and for the full first level, and in
+SECOND_LAYER for Σ_live(a_i−z_i/A). These three uses require
+only an upper bound on Σ a_i. The former quadratic debit on the
+log bound is replaced, not accumulated. Both lower atanh sums
+also retain the fifth and seventh powers with downward rounding.
