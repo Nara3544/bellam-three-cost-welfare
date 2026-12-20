@@ -318,3 +318,8 @@ bound in DIAG_STATIONARY §10. The sign question on the restricted
 domain remains open. Run `python3 -B equal_adjacent_replay.py`.
 [The first-pair exchange](SWAP_ORDER.md#9-strict-gain-improvement-for-the-first-pair)
 proves a strict gain improvement for that pair alone.
+
+[First-pair ordering](FIRST_PAIR_WEIGHT.md#10-aggregate-proof-via-the-outgoing-flow)
+now proves that the first hazard is strictly smaller than the second
+at any hypothetical sub-milestone minimizing diagonal. The proof uses
+outgoing flow cancellation and a four-variable polynomial certificate.
