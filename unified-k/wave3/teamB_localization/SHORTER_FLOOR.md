@@ -49,3 +49,31 @@ The two-trial C++ check passed all nine bands with box counts
 
 Consequently this window excludes inactive extremizers under
 the standing hypotheses of ADAPTIVE_BINS.
+
+## Projected error accounting for this window and DENSITY_PRICE
+
+The table gives totals. In continuous/global/verify_projected.py,
+BANDS supplies eps = 3,3,1,0,0 in hundredths. The patch inherited
+from verify_cap4050.py retains eps*(Q//100) and adds the window
+dictionary entry times Q//100000. The generated startup code
+does the same via err*U//100 plus the dictionary in Python and
+the initial Band.error plus u.error+= in C++. Thus in units of
+10⁻⁵ the first five unsplit totals are
+
+    144: (3000,3000,1000,0,0) + (3719,4643,5281,5423,4554)
+       = (6719,7643,6281,5423,4554)
+    139: (3000,3000,1000,0,0) + (3935,4896,5542,5693,4842)
+       = (6935,7896,6542,5693,4842).
+
+The two split rows have zero base error. Their S thresholds
+31 and 33 correspond to p(1+k′) thresholds 30 and 32 because
+S=1+p(1+k′). Rounding the latter product down delays a reduction.
+The projection mesh has both boundaries. At a shared endpoint
+use the certificate on the right. The ordinary lambda is at
+most (4.037/B) times L/(1+L), with L here the running lower
+endpoint. The initial bound L≤20 alone would not separate the
+sentinels. For the sentinel logic see the restriction below.
+
+The generated harmonic block runs only for upper endpoint L≤1.
+Hence the initial lambda is below .4 (4.037 < .8 B). Only a
+successful bin test can set it to .58 or .64.
