@@ -56,3 +56,7 @@ T+x₀<D. The baseline for the later projected rows is
 ABOVE_COST, including the .086 and .074 length floors at
 42 and 48. The tangent uses B=1+κ=5.060. The .065 check
 is the legacy linear assertion, not the local integral error.
+
+The Python replay matched the C++ box counts, cell counts and
+maximum depths in all nine bands. replay_activation.py 166
+reports MATCH with 1883437 boxes and 62030624 cells.
