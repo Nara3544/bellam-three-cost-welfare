@@ -33,3 +33,10 @@ for i in range(1, 10):
             assert actual == bound(T*q*a*(U+xi)/(M+xi)) <= bound(T*q*U/(M+xi))
             count += 1
 print('PASS two-atom identities',count)
+
+# Improved uniform estimate from x + Q/x >= 2 sqrt(Q).
+r = F(173205,100000)
+assert r*r < 3
+assert T-k-k*(F(7,4)-r) == F(413,2500000) > 0
+assert F(37,64) < F(117,200)
+print('PASS Q >= 3/4', F(413,2500000))
