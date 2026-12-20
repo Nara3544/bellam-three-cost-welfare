@@ -53,3 +53,7 @@ excess 22041217 trillionths.
 C++ box counts in band order are
 
     5809 9817 1061389 387393 301981 62959 12603 15215 18247
+
+The Python replay matched all nine C++ box, cell and depth
+triples (1875413 boxes, 59894326 cells). The legacy linear
+assertion uses .059, and B=5.058 is the cap plus one.
