@@ -226,3 +226,9 @@ hazard refinement give A∈[647/2048,959/1024],
 31/2000<r<2/5 and a_i<37/100 for a hypothetical minimizing
 diagonal below the milestone. Neither check covers the
 remaining eight-dimensional candidate domain.
+
+The [centered polynomial certificate](DIAG_TAYLOR_DAG.md) proves
+the milestone for the full eight-coordinate box of radius 1/550
+around rounded CENTER. It bounds the higher-order remainder
+directly in the polynomial graph and verifies a separate
+quadratic lower bound for each orthant.
