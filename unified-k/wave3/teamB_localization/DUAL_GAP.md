@@ -86,3 +86,19 @@ The C++ run covers all nine bands with box counts
 
 The chord excess is 25967453 trillionths, and the minimum
 PROJECTED margin is 107141499 trillionths.
+
+## Verifier details
+
+The first proof alone is the experiment `python3 -B verify_dual_gap.py`
+(expected to report an unresolved box). The successful script
+verify_mean_gap.py uses the sharper integral or the original
+OVERLAP triangle, never the intermediate experiment.
+Its extra test requires the computed floor lam≥.10 and s≥24.
+Here rat is a lower bound on Z/D, frac is f, vlow bounds v
+below and length bounds d above. The frozen score inequality
+uses y=D/S in K(1−y/L_i). In the trial addition the quotient
+λ/(1−λ), f², its product with 1.55, the combined product
+and division by two all round down. This same rounded addition
+is used on success. The Python replay matches C++ in every
+band for box count, cell count and depth (561039 boxes,
+10221003 cells).
