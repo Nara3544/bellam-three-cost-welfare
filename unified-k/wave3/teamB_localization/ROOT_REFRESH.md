@@ -75,3 +75,16 @@ alone does not establish activation.
 Both projection replays covered 534 records and 144024 cells.
 The separate integral runs on [32,36] passed with 14671 and
 19535 boxes, respectively.
+
+## Complete verification for 129–133
+
+The full verify_129.py C++ replay passed all nine bands.
+Counts in order are
+
+    7153 10731 1195829 924897 1653513 11929 12233 13541 16087
+
+with 3845913 boxes, 109715099 cells and maximum depth 54.
+They agree with the earlier eight unchanged bands and the
+separate refreshed [32,36] run. This excludes inactive
+extremizers for 129–133 under the cited dependencies. Use
+replay_activation.py 129 for the paired arithmetic check.
