@@ -66,3 +66,28 @@ because the set of eligible indices shrinks. This does not require raw
 profits to be ordered. For l=2 at eight costs the same five active
 positions remain. The extra low atom changes the shading estimate.
 No claim that the original polynomial still suffices follows.
+
+## What survives the cross-reviews
+
+PAIR_TRANSFER.md supersedes the last paragraph of the branch correction
+for the two-low-cost comparison. Under the stated attaining-seller
+reductions, SEPARATION and FIVE_CONTACT cover Q ≤ 3/4. The direct
+two-atom comparison covers Q ≥ 3/4 with strict slack > 413/2500000.
+See AUDIT_THREE_QUARTERS.md and run
+`python3 -B check_pair_transfer.py`. This uses the seven-cost cone.
+C1's eight slices do not establish the free-ratio case on their own.
+
+## Exact limitation of the forced majorant
+
+Run `python3 -B forced_limit.py`. Round each A2 center coordinate to
+four decimal places. At that rational point, compute
+R(K) = 1 − q Σ W_i h(U_i) by the recurrence in
+../../seven-cost/DIAGONAL-LOWER.md. A and L start constant and every
+update is affine in K with K-independent denominators. Thus R is affine.
+It is positive at 0 and negative at 227/50, and its only zero lies in
+(4.538525597, 4.538525598). All D_i are positive. Consequently no
+subdivision depth can certify nonnegativity of this cleared polynomial
+on the whole cube at 4.54 or at the milestone odds 819612/180388.
+The actual tree ratio at this same point exceeds 819612/1000000.
+This resolves the depth-limit ambiguity in A1 §4 for 4.54. It places
+no upper limit on what a tighter comparison could prove.
