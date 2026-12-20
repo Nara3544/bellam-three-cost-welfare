@@ -42,3 +42,9 @@ convention. The projection margin was 18195 trillionths at
 534 intervals and 144024 cells. Mass checks used 321 and 1187
 boxes. The six moment checks used 2863,1267,1339,1211,407,173.
 These preliminary checks require separate integral verification.
+
+The initial 98–109 run passed eight bands but reached depth 68
+on [30,32] at lower coordinates (20969373267,430612371,0,388389314)
+in billionths. This is a subdivision failure, not a counterexample.
+For the previous 113–116 window, replay_activation.py 113 matched
+both implementations on all nine bands (498431 boxes, 6783221 cells).
