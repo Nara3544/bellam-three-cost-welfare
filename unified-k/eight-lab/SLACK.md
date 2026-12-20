@@ -293,3 +293,31 @@ A2 interval differentiation encloses the first two terms at c and
 the Hessian over the entire cube, rejecting nonpositive denominator
 bounds. The two rational point comparisons with Evaluation are
 regressions only. The uniform result uses the Taylor inequality.
+
+## 8. Centered curvature and response to AUDIT_SLACK
+
+The same command also certifies r=1/5000 with margin ≥381784/10¹².
+At c the symmetric Hessian H has AᵀHA strictly diagonally dominant
+with positive diagonal by A2's margins routine. This implies A is
+injective (a null vector would contradict positive definiteness),
+so H is positive definite. In the segment Taylor remainder discard
+the nonnegative quadratic form of H and bound only the difference
+from H. The checker uses the sum of entrywise interval absolute
+bounds on Hessian(box) − Hessian(c). This result is local.
+
+The audit correctly flags the tensor cost. Two algebraic details
+affect the suggested global strategy.
+
+* At s=0 with all hazards interior, H_K equals t M W₁ times the
+  product of D_i for i>1 (see A1). All Z_i are positive and each
+  summand of S_pol retains D₁ since i≥3. Thus P_K is positive on
+  this relative interior, despite the singular rational expression.
+  No division at s=0 or strict d>0 at zero hazards is needed.
+  The infimum over the open family only needs the interior
+  implication of (7). Any limit of interior welfare ratios inherits
+  their common lower bound. This says nothing about arbitrary
+  sellers assigned directly to boundary coordinates.
+* In (6) the indices are positive, with l<j. Section 7 eliminates
+  the apparent survival denominators from C by cancellation.
+  The additional E=Z_j−B denominators remain, so a direct dense
+  conversion still looks expensive.

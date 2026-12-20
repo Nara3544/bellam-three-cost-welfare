@@ -44,3 +44,13 @@ if __name__=='__main__':
         lb=mid.v.lo-r*sum(map(norm,mid.g))-r*r*sum(norm(v) for row in J.H for v in row)/2
         assert lb*10**12 >= 2673*SCALE
         print("PASS cut2 radius",r,"margin trillionths",lb*10**12//SCALE)
+
+    from a2_hessian import margins
+    assert min(margins(mid.H))>0
+    for n in [5000]:
+        r=Q(1,n)
+        J=evaluate(c,r)
+        err=sum(norm(J.H[i][j]-mid.H[i][j]) for i in range(8) for j in range(8))
+        lb=mid.v.lo-r*sum(map(norm,mid.g))-r*r*err/2
+        assert lb*10**12 >= 381784*SCALE
+        print("PASS centered curvature",r,lb*10**12//SCALE)
