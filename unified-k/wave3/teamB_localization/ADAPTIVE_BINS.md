@@ -84,3 +84,6 @@ are separate checks.
 As in LOCAL_DENOMINATOR the first-cost lower bound uses ten
 iterations. The redundant first bin can only prevent use of
 the stronger correction, never exclude a box by itself.
+
+The Python and C++ startup replays matched all nine bands via
+replay_activation.py 150 (2195167 boxes, 72983532 cells).
