@@ -23,7 +23,7 @@ src=src.replace("replace('A=405*U','A=406*U')","replace('A=405*U//100','A=4065*U
 from adaptive_bins import adapt, normalize
 src=adapt(src)
 assert src.count('=finite(tangent_cut.')==2
-src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\ntangent_cut.cpp=tighten(extend(finite(tangent_cut.cpp,False),False),False,138)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=tighten(extend(finite(tangent_cut.py,True),True),True,138)')
+src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\ntangent_cut.cpp=trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,138),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=trials(tighten(extend(finite(tangent_cut.py,True),True),True,138),True)')
 src=src.replace('134000000+0*box_x','133000000+0*box_x')
 for key,bonus in [
     ('        slope-=md(dd(min(a,box_x),P),max(0,box_w-slope))',"""

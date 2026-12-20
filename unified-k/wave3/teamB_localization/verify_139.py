@@ -23,7 +23,7 @@ src=src.replace("replace('A=405*U','A=406*U')","replace('A=405*U//100','A=4064*U
 from adaptive_bins import adapt, normalize
 src=adapt(src)
 assert src.count('=finite(tangent_cut.')==2
-src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\ntangent_cut.cpp=tighten(extend(finite(tangent_cut.cpp,False),False),False,143)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=tighten(extend(finite(tangent_cut.py,True),True),True,143)')
+src=src.replace('tangent_cut.cpp=finite(tangent_cut.cpp,False)','from narrow_bins import extend\nfrom finite_hazard import tighten\nfrom adaptive_trials import trials\ntangent_cut.cpp=trials(tighten(extend(finite(tangent_cut.cpp,False),False),False,143),False)').replace('tangent_cut.py=finite(tangent_cut.py,True)','tangent_cut.py=trials(tighten(extend(finite(tangent_cut.py,True),True),True,143),True)')
 src=src.replace('134000000+0*box_x','133000000+0*box_x')
 for key,bonus in [
     ('        slope-=md(dd(min(a,box_x),P),max(0,box_w-slope))',"""
@@ -148,7 +148,8 @@ def scale(source):
     if 'get(cap,0)' not in source:
         from density_price import upgrade
         assert source.count('69*U/')==2
-        source=upgrade(source)
+        from local_density import sharpen
+        source=sharpen(upgrade(source))
     return source
 assert src.count('    return src')==1
 src=src.replace('    return src','    return scale(src)')
