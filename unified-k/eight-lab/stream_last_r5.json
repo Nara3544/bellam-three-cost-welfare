@@ -1,0 +1,97 @@
+{
+  "base_degrees": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    7,
+    6
+  ],
+  "build_seconds": 98.436908666,
+  "degrees": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    7,
+    6,
+    5,
+    4,
+    3,
+    6
+  ],
+  "elapsed_seconds": 113.442006791,
+  "full_cube_pass": false,
+  "full_tensor_allocated": false,
+  "full_tensor_control_count_hypothetical": 1422489600,
+  "full_tensor_int64_bytes_hypothetical": 11379916800,
+  "guard_checks": 1950,
+  "k": 454362,
+  "max_depth": 80,
+  "max_rss_bytes": 1914322944,
+  "max_rss_limit_bytes": 2936012800,
+  "max_seconds": 900,
+  "monomials": 3914258,
+  "occupied_ratio_power_tuples": 165,
+  "r": 5,
+  "ratio_controls_attempted": 1,
+  "ratio_controls_total": 840,
+  "ratio_shape": [
+    7,
+    6,
+    5,
+    4
+  ],
+  "runtime_estimate": {
+    "estimated_full_seconds": 12702.148742773996,
+    "estimated_remaining_seconds": 12588.706736398995,
+    "mean_observed_slice_seconds": 15.004418040999994,
+    "method": "mean observed slice seconds times remaining controls; not a bound",
+    "remaining_controls": 839
+  },
+  "scale_bits": 62,
+  "slice_int64_bytes": 13547520,
+  "slice_results": [
+    {
+      "control": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 2.2480143330000004,
+        "max_coeff": 47658542104,
+        "min_coeff": -61602439,
+        "quantum_bits": 62,
+        "scale": "641967658253934671232",
+        "scale_bits": 70,
+        "shape": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          8,
+          7
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "leaves": 118,
+      "max_depth": 25,
+      "max_rss_bytes": 1914322944,
+      "method": "bernstein_recursive",
+      "nodes": 235,
+      "seconds": 15.004418040999994,
+      "slice_monomials": 204027,
+      "source_polynomial_released": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS_SLICE",
+  "t": 100000,
+  "total_positive": 7
+}

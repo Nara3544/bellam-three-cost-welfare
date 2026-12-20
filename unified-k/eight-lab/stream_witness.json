@@ -1,0 +1,31 @@
+{
+  "approx_value_for_display_only": "-80.860825636725977",
+  "base_point": [
+    "1/524288",
+    "29/256",
+    "61/512",
+    "65/512",
+    "35/256",
+    "3/2048",
+    "1/8"
+  ],
+  "control": [
+    4,
+    5,
+    4,
+    3
+  ],
+  "elapsed_seconds": 115.090757458,
+  "exact_value_denominator": "521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256",
+  "exact_value_numerator": "-42167401189918913000043713532562371347849825160083377586242174400999068644919169051765564131755",
+  "full_cube_pass": false,
+  "full_polynomial_counterexample": false,
+  "independent_aggregation_equal": true,
+  "independent_evaluation_equal": true,
+  "interpretation": "The selected root ratio-Bernstein coefficient polynomial is negative at this exact base point. This defeats the sufficient independent-slice nonnegativity strategy; it does not by itself evaluate or refute the full 11-variable polynomial.",
+  "max_rss_bytes": 1914470400,
+  "slice_denominator": "15",
+  "slice_monomials": 177098,
+  "slice_scale": "1324986284324781241344",
+  "status": "NEGATIVE_SLICE_WITNESS"
+}
