@@ -295,3 +295,15 @@ Run `python3 -B test_remaining.py` to check subset accounting.
 Neither this check nor coverage_r5.py verifies the recursive arithmetic.
 Reproduce it using the STREAM root command, the HALVES direct runs
 and the remaining-r5 command above.
+
+## Completed combination
+
+The initial remaining-r5 run finished all 238 controls successfully
+(1732 leaves, maximum depth 18). The subset check above returns
+PASS_SUBSET despite the historical PARTIAL label. The union check
+reports 595 + 238 = 833 distinct required root passes, missing 0.
+Together with both halves for the exceptional suffix this establishes
+nonnegativity of the C1 polynomial on the entire 11-dimensional cube
+at 454362/100000 by the Bernstein argument above. This is a combination
+of the recorded computations. The index check does not recompute them.
+The physical reduction is a separate obligation.
