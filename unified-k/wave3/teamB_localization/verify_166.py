@@ -92,6 +92,11 @@ def refine(data,env):
     return out
 
 def scale(source):
+    targets = (['    data=json'] if 'get(cap,0)' in source else
+               ['36:105','36,165,105','42:87,48:75,54:67',
+                'u.error+=','    low_mass=143'])
+    for target in targets:
+        assert source.count(target)==1,(target,source.count(target))
     source=source.replace('36:105','36:104').replace('36,165,105','36,165,104')
     source=source.replace('42:87,48:75,54:67','42:86,48:74,54:67')
     if 'get(cap,0)' in source:

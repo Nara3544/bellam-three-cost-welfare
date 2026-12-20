@@ -49,3 +49,10 @@ The C++ replay passed all nine bands with box counts
 Hence the inactive case is excluded for this window under
 the dependencies of ABOVE_COST. The original tangent alone
 hit the depth guard on [29,30], which is inconclusive.
+
+For clarity, the positive-part step uses T≥0, so
+T(T+x₀−D)₊ ≥ T²+(x₀−D)T ≥ (8+x₀−D)T−16 even when
+T+x₀<D. The baseline for the later projected rows is
+ABOVE_COST, including the .086 and .074 length floors at
+42 and 48. The tangent uses B=1+κ=5.060. The .065 check
+is the legacy linear assertion, not the local integral error.
