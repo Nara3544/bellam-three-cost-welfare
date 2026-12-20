@@ -59,3 +59,42 @@ trillionths. All nine guarded C++ bands passed:
 Total 1171203 boxes, 22512592 cells, maximum depth 44.
 Together with UPPER407 and the previous implications this covers
 125–128 under the same hypotheses.
+
+The lower constant 4.037 follows from the unrestricted lower
+FAMILY endpoint 8015037351341863/10^16 converted to odds, checked
+in verify_mean_gap.py. It remains fixed when the finite upper cap
+changes. The comparison xp≥massfloor merely selects a trial with
+no smaller rounded coefficient. In the Δ>D case xp can exceed
+barX. The guarantee concerns the combined inequality only.
+
+## Recomputed mesh for 113–120
+
+Apply ROOT_REFRESH's 24 bisections at every positive original
+floor, retaining the 16 midpoint steps. Use UPPER407 at S≥54.
+The following columns correspond to verify_117.py and verify_113.py.
+The projection checks each cover 534 intervals and 144024 cells.
+
+| Parameter | 117–120 | 113–116 |
+|---|---:|---:|
+| κ | 4.069 | 4.070 |
+| δ ceiling | .031 | .032 |
+| N | 120 | 116 |
+| chord steps | 116 | 112 |
+| excess in trillionths | 57295648 | 21579420 |
+| denominator after 4.037 factor | 4.068 | 4.069 |
+| shifts | .08525, .0775 | .088, .080 |
+| below 20 | .132 | .136 |
+| below 24 | .081 | .0836 |
+| reduced below 24 | .0796 | .0821 |
+| r threshold | .0245 | .0253 |
+| projected margin in trillionths | 20636 | 153131 |
+
+Use the ROOT_REFRESH table convention. Initial totals through
+24,29,30,32,36,42 are 7084,8573,7749,6893,4750,1409 and
+7313,8829,8023,7177,5052,1754 respectively. The optional and
+steps lists in each driver give subsequent totals at eighth and
+quarter thresholds. The mass floor remains 1.42 on [24,30].
+For 113–116 use log(12)<2.486 in the uniform shift estimate,
+verified by the same positive exponential polynomial. This change
+is solely in the scalar check. These parameter and projection
+checks alone do not establish activation.
