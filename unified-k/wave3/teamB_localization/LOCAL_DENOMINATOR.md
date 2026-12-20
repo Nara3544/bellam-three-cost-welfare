@@ -51,3 +51,12 @@ The C++ replay passed all nine startup bands with box counts
 Thus the inactive branch is excluded on this window under
 the same assumptions as INTERIOR_TANGENT and UPPER407.
 Independent integral replay and review are separate checks.
+
+Use python3 -B verify_upper407.py for the separate large-S
+input. The two reduced error values are trial parameters
+for the strict PROJECTED inequalities, checked record by
+record with the changed cap. In particular the .02045
+error is larger than .018 in INTERIOR_TANGENT because the
+window here uses the higher odds cap. The 11e/4 allowance
+enters the local coefficient for 24≤S≤30, while 10e/4
+enters the scalar check of 1.11 for 20≤S≤24.
