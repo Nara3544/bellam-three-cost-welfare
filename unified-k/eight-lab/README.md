@@ -248,3 +248,28 @@ The [sparse Bernstein pilot](TANGENT_STREAM.md) independently
 reproduces exact coefficient identities for small slices and
 rechecks the local guard inequalities. Its direct products
 remain too costly for the full eight-coordinate coefficient set.
+
+## Two hazard boxes valid at every scale
+
+For every x in (0,1), diagonal welfare exceeds 204903/250000
+when the seven hazards lie in either of these closed sup-norm boxes.
+
+* Radius 1/2000 about the rounded center of DIAG_TAYLOR_DAG.
+* Radius 1/10000 about the mixed probe of DIAG_CUT2_MOMENTS.
+
+Use the respective existing eight-coordinate certificates with widths
+1/550 and 1/750. The first uses s=1−x, so its x radius is identical.
+For each smaller hazard box, [the endpoint check](diag_scale_extension.py)
+evaluates X=G²K′ from [the radial bracket](DIAG_RADIAL_BRACKET.md)
+at both x endpoints of the original certificate. The larger x gives
+negative X at smaller r=(1−x)/x. The smaller x gives positive X at
+larger r. By [TRUE-RADIAL §4](../../continuous/rate/TRUE-RADIAL.md)
+the global minimum for these fixed hazards lies between the endpoints.
+The original certificate thus bounds that minimum, and hence every
+interior scale. No interpolation between the two hazard boxes is used.
+
+Replay from eight-lab with assertions enabled.
+
+    python3 -B diag_taylor_dag.py --order 5 1/550
+    python3 -B diag_cut2_moments.py
+    python3 -B diag_scale_extension.py
