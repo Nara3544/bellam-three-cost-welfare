@@ -25,3 +25,10 @@ h throughout the cell, so the same weighted chord bound for mean
 h applies. kernel_price.py rounds the numerator up and denominator
 down before upward division. This modifies only the first estimate
 in the cell minimum. The WINDOW estimate is independent.
+
+Run python3 -B verify_kernel_price.py for 4050 rational checks.
+The 110 and 113 drivers apply this to the generated integral engines
+after PROJECTED_MASS and CLIPPED_GAP. The projection check for
+110–112 gives a positive minimum of 592479 trillionths over
+534 records and 144024 cells. The projection and scalar checks
+are separate from the nine integral bands.

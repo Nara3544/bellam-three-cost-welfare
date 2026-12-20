@@ -200,7 +200,7 @@ def scale(source):
         from live_gap import strengthen as charge
         source=charge(source,112)
         assert source.count('with tempfile.')==1
-        source=source.replace('with tempfile.', 'from projected_mass import strengthen as boost\nfrom clipped_gap import strengthen as credit\ns=credit(boost(s,112),112,33000000)\nwith tempfile.')
+        source=source.replace('with tempfile.', 'from projected_mass import strengthen as boost\nfrom clipped_gap import strengthen as credit\nfrom kernel_price import strengthen as kernel\ns=kernel(credit(boost(s,112),112,33000000))\nwith tempfile.')
     return source
 assert src.count('    return src')==1
 src=src.replace('    return src','    return scale(src)')
