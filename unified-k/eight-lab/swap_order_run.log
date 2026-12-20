@@ -1,0 +1,33 @@
+SEARCH: 4522 configs (inv=2045, ord=2267, eq=210), 9044 exact evals in 93.1s (97.2/s)
+  SWAP   ok: 4522/4522
+  SWAP-G ok: 4522/4522
+  SWAP-H ok: 4522/4522
+  violations: 0
+  worst max_dK_inv: -3.429e-17 (m=3, tag=inv_x1)
+  worst min_dK_ord: +3.429e-17 (m=3, tag=ord_x0.999999)
+  worst min_dG_inv: +2.309e-18 (m=3, tag=inv_x1)
+  worst max_dH_inv: -1.875e-17 (m=3, tag=inv_x1)
+  wrote swap_order_results.json
+SEARCH PASS no counterexample
+SWAP ORDER search OK (93.2s)
+DIAGONAL: identity dK=0 exact: 180 ok, 0 bad
+  near-diagonal swaps: 1800/1800 with expected sign
+  inv side eps=1/100000000: n=180 psi=dK/eps in [-1.060135e+01, -1.936775e-03]
+  inv side eps=1/1000000: n=180 psi=dK/eps in [-1.060138e+01, -1.936913e-03]
+  inv side eps=1/10000: n=180 psi=dK/eps in [-1.060467e+01, -1.950741e-03]
+  inv side eps=1/1000: n=180 psi=dK/eps in [-1.063461e+01, -2.076127e-03]
+  inv side eps=1/100: n=180 psi=dK/eps in [-1.093541e+01, -3.299687e-03]
+  triple moves from the diagonal: 600 cases, decrease=326, increase=274, zero=0
+  wrote swap_order_diagonal.json
+DIAGONAL PASS
+SWAP ORDER diagonal OK (55.6s)
+  sort point 0: 11 swaps, all strict decrease: True, sorted: True
+  sort point 1: 13 swaps, all strict decrease: True, sorted: True
+  sort point 2: 15 swaps, all strict decrease: True, sorted: True
+  sort point 3: 7 swaps, all strict decrease: True, sorted: True
+  sort point 4: 20 swaps, all strict decrease: True, sorted: True
+  sort point 5: 13 swaps, all strict decrease: True, sorted: True
+  orbit point 0: |orbit|=5040, argmin==sorted: True (unique: True), adjacent-swap signs 1500/1500, 50.5s
+  wrote swap_order_sort.json
+SORT PASS
+SWAP ORDER sort OK (51.3s)
