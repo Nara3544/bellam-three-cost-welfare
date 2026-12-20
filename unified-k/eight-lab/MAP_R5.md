@@ -14,9 +14,10 @@ maximizer, downward alignment, `a_i = f_{j+i}/F(c_{j+i})`, `s = θ_{j+1}(1)`,
 nonnegativity of the C1 polynomial on the entire closed 11-dimensional cube at
 `454362/100000`. That note also states: *"The physical reduction is a separate
 obligation."* This note discharges the coordinate-map part of that obligation.
-It does not re-verify the Bernstein certificates (`coverage_r5.py` itself checks
-index logs only), the seven-cost conditioning, or the fixed-cap K-domination
-(C1 §7.1); those remain inherited prerequisites, listed in §8.
+C1 §7.1 proves fixed-cap coefficient domination. Section 10 gives the
+conditioning argument, the proof that the three computations cover the cube,
+and the replay command. Section 11 extends the map to all high tests with
+at least two inactive positive ranks.
 
 **Result.** Every physical l=2 five-live configuration maps to a point of
 `[0,1]^11` (in fact of `(0,1)^5 × (0,1) × (0,1]^4 × (0,1)`), and at the mapped
@@ -87,8 +88,8 @@ argument shows the block containing 2 ends exactly at 2. The block starting at
 (smallest) maximizer of `Y^ck` among `i ≥ l`, block `{l..m}`, then `l = m+1`.
 The **selected node of a block is its last index `m`**, and within a block
 `Y^ck_i < Y^ck_m` strictly for `l ≤ i < m` (first-maximizer property). Block
-maxima are weakly decreasing (the eligible set shrinks). By Lemma 1 the first
-block ends at 2; two shapes occur:
+maxima are weakly decreasing (the eligible set shrinks). By Lemma 1 a block
+ends at 2. The first two ranks have two possible groupings:
 - **(a) record-at-2**: `Y^ck_2 > Y^ck_1` and `Y^ck_2 ≥ Y^ck_i (i≥3)`; first block
   `{1,2}`. This is exactly the attaining-seller l=2 family (§6).
 - **(b) `Y^ck_1 ≥ Y^ck_2 ≥ Y^ck_i (i≥3)`**: first blocks `{1},{2}`. Possible only
@@ -383,8 +384,9 @@ coefficients and M' as before. This subtracts the constant Δ from the
 comparison function at every positive argument, preserving monotonicity.
 At a live threshold the running supremum is positive, so its zero
 alternative may be discarded before taking this comparison. Therefore
-n(θ_{2+i})+Δ ≤ bound_i for each live index. Multiplying by q W_i
-and using the original coefficient inequality gives
+n(θ_{2+i})+Δ ≤ bound_i for each live index. First bound the original score above by the sum of q W_i n(θ_{2+i}),
+using nonnegativity of n and the weight comparison. Then add the debit
+with those same aligned weights and apply the coefficient bound to give
 
     S_high + Δ q Σ_i W_i ≤ Bound ≤ 1.
 
@@ -424,3 +426,68 @@ in a fresh directory. The first batch deliberately stops after 599
 successful controls (exit 2, PARTIAL). Four redundant controls for
 the special suffix are discarded. The second batch covers 238 and
 the final batch verifies the two halves. Only their union suffices.
+
+## 11. Every high test with at least two inactive positive ranks
+
+Take any normalized seller with eight distinct costs of positive mass,
+minimum cost zero, and high buyer value 1 above the top cost. Let
+0<K≤K₊. The conditioning argument in §10 gives the prefix bound up
+to c₇. Let j be the number of zero terms in the high test. Threshold
+nesting and monotonicity of n put them at indices 1 through j. If j=7,
+the score is zero. For 2≤j≤6 put r=7−j and s=θ_{j+1}(1).
+
+The coordinate map in §2 works with j in place of 2 and r in place
+of 5. Each block has a common cutoff. Since the scores at ranks j and
+j+1 differ in activity, j ends a block. The previous selected price
+c_j weakly dominates the next block's profit when both bids are
+available. Thus c_j≤s<c_{j+1} by the block cutoff formula. Put
+q=F(c_j) and let w be the mean of the first j+1 atoms conditional
+on C≤c_j. Then 0<w<c_j≤s and 0<h=w/s<1. The aligned profits are
+the selected block profits divided by q, so Y₁=1−s and all r−1
+ratio coordinates belong to (0,1]. Suffix hazards are unchanged and
+are in (0,1). This gives the full (2r+1)-coordinate point. As in §2,
+each aligned price C_i is at most the original price and exceeds s.
+The aligned mean M' is positive since the low atoms are unchanged.
+The aligned gains at the comparison points satisfy D_i≥s−w>0.
+
+Because n(s)>0, the induction in §8-O3 gives E(s)>M/K.
+The argument of C1 §7.1 uses j AM–GM factors, with repetitions
+as needed, for all positive low costs c₁ through c_j. It gives the
+fixed coefficients in six-cost §2 with η_j=(j/(j+1))^(j+1).
+The derivation of the estimate L(U_i) in that section uses only
+the coefficient cap, U_i≥s and the low mean w. Thus it applies for
+each of these j. Apply the running maximum comparison in six-cost
+§3 and the debit of §9. With Δ=K₊−K this gives
+
+    S_high + Δ q Σ_i W_i ≤ Bound.
+
+For j=2, the cube check is the combined five-live proof in §10.
+For j=3,4,5,6, use the all-ratios cube checks in C1 §3.3 with r=4,3,2,1.
+The denominator clearing factor is (j+1)^(j+1) t² M' Π_i D_i
+with t=100000. In the polynomial of six-cost §4, the only
+dependence on j beyond r is the pair of integers
+j^(j+1), (j+1)^(j+1). These are the two integers generated by
+build_k8 at total_positive=7. The certified polynomial at K₊
+therefore gives Bound≤1 for each j. For K<K₊ and r>0, the
+positive debit also rules out S_high=1.
+
+This exclusion is pointwise in the normalized high value. The
+proof uses neither stationarity nor the existence of a seller
+that attains the worst ratio. The reduction for the universal
+milestone follows seven-cost SHARP §3. Fewer than eight costs
+are handled by the seven-cost guarantee. A positive minimum
+cost can be subtracted as in SHARP, preserving raw loss under
+the corresponding reserves and decreasing the benchmark. For
+the resulting seller the seven-cost conditioning rules out a low
+test failure. Divide by the value of any remaining failing high
+test, so the normalized first-best welfare at that value is 1.
+The cases still to check for a strict high-test failure have
+j=0 or j=1.
+
+Replay the smaller four cubes with assertions enabled:
+
+    for r in 1 2 3 4; do
+        python3 -B c1_verify_full_k8.py "$r" || exit
+    done
+
+The five-live arithmetic replay is specified in §10.

@@ -44,38 +44,41 @@ The displayed endpoints differ by 3/2^18 per coordinate. The center
 gradient and Hessian checks constrain only this box. No conclusion
 about sellers outside the box follows from strong convexity there.
 
-## Branch correction following C2
+## High-test coverage at eight costs
 
-Under LIVE_BLOCK's attaining-seller hypotheses with an inactive first
-rank, let h be the least positive index maximizing (1−c_i)F_i.
-At reserve c₁ this bid is available, and posting inside any subsequent
-flat interval cannot improve profit. The adverse rule selects h among
-ties. Thus ranks 1 through h have their common cutoff at or below c₁,
-and all later ranks are missed at c₁. By LIVE_BLOCK the score at c₁
-is positive. Nesting and first-rank inactivity therefore imply l=h.
+The seven-cost guarantee rules out failure on the prefix up to the
+largest seller cost. The canonical test reduces any remaining strict
+failure to a high buyer value, scaled to 1. Count the positive seller
+ranks with zero canonical score at their high cutoffs. By nesting,
+these ranks form an initial segment of the indices.
 
-In particular a strict first bypass implies l≥2. A surviving relaxed
-grid point for that bypass cannot reopen l=1. For k=8, under the
-prerequisites summarized at the end of JOINT_GAIN, l=1 is excluded
-by the weak-record results, and at least five positive ranks are live,
-leaving l=2. This is conditional on the previous reductions.
+| Number of inactive positive ranks | Coverage at odds K≤4.54362 |
+| --- | --- |
+| 7 | The high score is zero |
+| 3–6 | Four full-cube certificates and the map in MAP_R5 §11 |
+| 2 | The three combined five-live computations and the same map |
+| 1 | Excluded at a minimizing pair by the wave3 weak-record results assembled in ONE_INACTIVE |
+| 0 | Remaining branch includes bypasses and the ordered domain |
 
-The Y coordinates of seven-cost/INACTIVE-ONE §1 refer to the active
-suffix after grouping. Each successive block maximum is weakly smaller
-because the set of eligible indices shrinks. This does not require raw
-profits to be ordered. For l=2 at eight costs the same five active
-positions remain. The extra low atom changes the shading estimate.
-No claim that the original polynomial still suffices follows.
+The [map and coverage proof](MAP_R5.md) applies at each high buyer
+value, without an assumption of global attainment. The four smaller
+arithmetic checks replayed with 8, 34, 608 and 7560 leaves. The
+five-live records cover the whole cube, and the combined fresh
+arithmetic replay is specified separately in MAP_R5 §10.
 
-## What survives the cross-reviews
+For the one-inactive row, existence and high equality at a minimizing
+pair follow from [ADJACENT §§1–2](../../continuous/ADJACENT.md).
+[ATTAINMENT.md](ATTAINMENT.md) gives the corresponding
+finite-counterexample proof, including a uniform positive benchmark.
+If the milestone fails, these reductions give a fully active
+minimizing pair at odds below 204903/45097, subject to the
+one-inactive dependencies in [ONE_INACTIVE.md](ONE_INACTIVE.md).
 
-PAIR_TRANSFER.md supersedes the last paragraph of the branch correction
-for the two-low-cost comparison. Under the stated attaining-seller
-reductions, SEPARATION and FIVE_CONTACT cover Q ≤ 3/4. The direct
-two-atom comparison covers Q ≥ 3/4 with strict slack > 413/2500000.
-See AUDIT_THREE_QUARTERS.md and run
-`python3 -B check_pair_transfer.py`. This uses the seven-cost cone.
-C1's eight slices do not establish the free-ratio case on their own.
+The [two-low-cost comparison](PAIR_TRANSFER.md) gives a second route
+for the two-inactive case under its attaining-seller hypotheses. It
+uses the seven-cost cone for Q≥3/4 and the wave3 interval checks for
+the complementary range. The direct five-live cube proof above
+covers all admissible Q through the physical map.
 
 ## Exact limitation of the forced majorant
 
