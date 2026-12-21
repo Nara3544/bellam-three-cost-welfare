@@ -1,0 +1,25 @@
+# Independent audit of adjacent seller-price coalescence
+
+**Result.** The [baseline](BASELINE.md) and [refined comparison](README.md) hold for a fixed finite seller with arbitrary independent, nonnegative, finite-mean buyer values. The proof works in original monetary coordinates, including positive minimum seller cost. Both are about adverse ties. No assumption about attainment, a finite buyer support, an ordered bid-profit vector, or lower-boundary activation enters the general inequalities.
+
+## Checks on the analytic argument
+
+- The original and moved seller use one shared label for each unit of seller mass. A buyer map depending only on the buyer value preserves independence. The map is measurable even at the possible discontinuity at $a$. The finite action comparison yields measurable raw loss, bounded by the buyer value. Expectations exist by the finite-mean hypothesis; the proof does not exchange an infimum with an expectation.
+- No positive-profit outcome occurs at $u\le\max(R,c_0)$. Otherwise the old and new bids are compared at the same reserve. If the old optimizing action is below $a$, its acceptance is at most $F_{j-2}$ in the refined proof, not merely $F_{j-1}$ as used by the baseline. The proof explicitly uses the least-acceptance convention if the modified line merely ties it. A reserve crossing a seller location does not disturb feasibility of comparisons. If the old action lies in $[a,b)$, the cap for the newly traded label bounds its **mass-weighted** old gain by $p d$.
+- The two affected original labels are distinct and on adjacent ranks. Identical new seller costs are permitted after the merge, not in the original premise. Label order within the merged mass has no effect, since any bid accepting the merged cost trades with both labels.
+- If the merged benchmark vanishes, both merged types must vanish almost surely, hence so do the merged raw losses. No $\rho'$ need be defined. Otherwise the shorter welfare guarantee gives an upper bound on its infimum of raw loss; neither the original nor the merged reserve need attain a supremum. A strict failure at $g$ forces $\Pr(V>a)>0$. The seller denominator is positive since $F/(f_{j-1}+f_j)\ge1>f_j$.
+- The optional signed-debit bound follows from $\max(b,v)-\max(a,u)\ge d$ on the moved label, independently of the buyer law. The positive-part identity used for the missed-gain cap and the simultaneous first-best change are different comparisons; the debit is subtracted only once.
+
+## Independent tests
+
+The supplied rational scripts pass 86,062 baseline probes and 111,290 refined probes. The independent script keeps the original cost labels through the merge. It calculates profits directly from all admissible fixed bid prices and the reserve bid, including opt-out, and tests a single common reserve throughout each aggregate. For these finite test buyers, the listed cuts include all reserve-action changes and the right tail. Tests include shifts that floor buyer values to zero, positive minimum costs, values much larger than the highest cost, and an exact zero merged benchmark. The independent enumeration passes 69,530 baseline comparisons and 77,654 refined comparisons.
+
+One explicit tie seam uses costs $(0,1/2,3/5)$, masses $(1/2,1/4,1/4)$, and reserve zero. Merge the third cost into the second, and lower the buyer from $6/5$ to $1$. The low and full bids tie both before and after. The adverse tie chooses the low bid. If the new game instead selects the full bid while the old one remains adverse, the raw loss decrement is $13/40$, which exceeds the refined cap $7/40$. This shows why the direct comparison is written for adverse ties, not a blanket extension to all rules. The same infima under other conventions, where available, do not automatically transfer a fixed-instance bound.
+
+## Numerical application and limitations
+
+The monetary proof is self-contained once the adverse ratio and the meaning of $\gamma_{k-1}$ are fixed. The eight-cost specialization uses the finite-witness reduction, the prefix-redistribution mass filter, and the positive benchmark estimate at the target $\tau=204903/250000$. Its rational floor is conditional on the published **unrestricted** seven-cost lower bound $231/281$; those public dependencies are pinned in the [main note](README.md#milestone-specialization). The exact arithmetic replays give the old floor
+$60346079835981097041/1233765625000000000000000000$ and the improved floor
+$60346079835981097041/616875394381487750000000000$. Both are statements in canonical high-value units, and both deliberately leave room for all other seller and buyer parameters.
+
+The result extends the top-spacing argument to every neighbor pair and improves the coalescing bound. It does not solve the remaining eight-cost problem, determine a minimizing family, or assert novelty beyond the comparison with the pinned earlier proof. No private draft content is used. The independent finite replays support the analytic reasoning but do not replace its quantification over buyers and reserves.
