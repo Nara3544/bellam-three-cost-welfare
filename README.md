@@ -11,13 +11,14 @@ Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https
 | 5 | 83.06523464% | **Proved.** [Proof and replays](five-cost/README.md) |
 | 6 | 82.57552397% | **Proved.** [Proof and replays](six-cost/README.md) |
 | 7 | 82.22452768680555% | **Proved.** [Sharp result and replays](seven-cost/README.md) |
+| 8 | 81.9612280863820374% | **Proved (computer-assisted).** [Sharp unrestricted result and independent handoff](unified-k/eight-lab/order-split-witness-cap/README.md) |
 | General distributions | 80.1503735134186% | **Proved.** [Sharp theorem](continuous/global/README.md) · [Extremizer classification](continuous/global/CLASSIFICATION.md) |
 
 Decimals summarize the theorems; the linked proofs define the exact constants. The finite rows mean **at most** the indicated number of seller costs. For two costs, see [Bellam’s original result](https://arxiv.org/html/2612.03036v2#S3.SS2).
 
 **What this resolves about Conjecture 8.** The proposed value $\rho_3$ is the welfare guarantee for three costs. For every finite $k \ge 4$, the proposed value $\rho_k$ is [strictly above the welfare guarantee](ALL-K.md). For general distributions the welfare guarantee equals $\rho^*$, the value of the example in [Theorem 5 and Section 5](https://arxiv.org/html/2612.03036v2#S5). Refuting the proposed finite benchmark does not, by itself, determine its replacement.
 
-**What remains open here.** This repository does not establish the individual sharp finite values for $k \ge 8$. The asymptotic expansion and eventual staircase structure below do not give an explicit starting support size or replace a proof for any of those individual cases.
+**What remains open here.** The individual sharp finite values for $k\ge9$ remain open. The [nine-cost work](unified-k/nine-lab/README.md) has a rigorous feasible upper bound and necessary conditions, but no matching sharp global lower bound. The [strict diagonal ordering theorem](continuous/general-adjacent/full-finite-order/README.md) covers every $k\ge8$ within that family; it does not settle unrestricted reduction or the minimizing value for larger sizes.
 
 ## What is being measured?
 
@@ -26,13 +27,15 @@ Seller costs and buyer values are independent and nonnegative, with finite means
 ## Finite-support structure
 
 - **Convergence rate:** The finite-support guarantee satisfies `γₖ = Γ + C/k + o(1/k)`, where `0.14064679549108666 < C < 0.14064679549108667`. [Proof and numerical replays](continuous/rate/README.md). This is not an explicit finite-`k` error bound.
-- **Strict ordering and eventual form:** [Each additional seller cost strictly lowers the sharp guarantee](continuous/ADJACENT.md); [no finite seller attains the unrestricted minimum](continuous/FINITE-STRICT.md). For [all sufficiently large support sizes](continuous/rate/THEOREM.md), attaining sellers have equal high-buyer profits at positive costs. No effective starting integer is proved.
+- **Sharper asymptotics:** [Second-order coefficient and cubic remainder](continuous/rate/CUBIC-REMAINDER.md) refine the leading expansion; no explicit all-$k$ error constant is asserted.
+- **Strict ordering and eventual form:** [Each additional seller cost strictly lowers the sharp guarantee](continuous/ADJACENT.md); [no finite seller attains the unrestricted minimum](continuous/FINITE-STRICT.md). For [all sufficiently large support sizes](continuous/rate/THEOREM.md), attaining sellers have equal high-buyer profits at positive costs. No effective starting integer for the full unrestricted staircase theorem is proved. Separately, for minimizing diagonal tuples, [strict positive-rank hazard and mass order](continuous/general-adjacent/full-finite-order/README.md) is effective for every $k\ge8$.
 - **How many buyer values are needed?** At the joint worst case the minima are **2, 3, 5, 9, 17, 33** for two through seven seller costs, and the formula `1 + 2^(k−2)` holds for all sufficiently large `k`. [Statement and audit through six costs](continuous/rate/BUYER-AUDIT.md) · [Seven-cost result](seven-cost/SHARP.md). This is not the separate [support bound for a fixed seller](finite-support/THEOREM.md).
 
 ## Review and reproduce
 
 - [Reviewer guide](REVIEW.md): pick a result, find the proof, and run its checkers.
-- [Research map](RESEARCH-MAP.md): older bounds, structural lemmas and supporting notes.
+- [Research map](RESEARCH-MAP.md): current proofs, reusable components, open problems and historical work.
+- [Unified finite-support research](unified-k/README.md): exact vs conditional results and remaining reduction steps.
 - [Lean scope](lean/README.md): Lean checks the analytic premises of the three-cost proof and the sharpness of its analytic test, **not** the end-to-end economic reduction.
 
 The proofs and code have AI assistance and independent computational replays. They have not been externally peer-reviewed.
