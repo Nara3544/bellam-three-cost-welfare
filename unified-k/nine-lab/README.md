@@ -10,6 +10,7 @@ The unrestricted exact guarantee $\gamma_9$ and the global minimum within the tr
 | [Candidate chamber and strict ordering](ordered-candidate/README.md) | Every global minimizing diagonal belongs to a bounded chamber with strictly increasing hazards. |
 | [First-tilted stationary moment](first-stationary-moment/NINE_FIRST_STATIONARY_MOMENT.md) | Additional necessary constraint on the ordered diagonal chamber. |
 | [Wider stationary capture](local-capture-wide/NINE_CAPTURE.md) | A stationary candidate inside the specified radius $1/32$ maps into the isolated root's box; no conclusion about all exterior candidates. |
+| [Verified exterior bands and top-gap bounds](k9-exterior/README.md) | Ordered minimizing diagonals outside the isolated local neighborhood must have $0.090<a_8<0.248$; no global identification. |
 | [Inactive transfer](general-inactive-transfer/README.md) | For an attaining normalized unrestricted adverse pair, four to seven inactive positive ranks are excluded; eight inactive ranks give zero score. |
 | [Inactive mass floors](../../continuous/general-inactive-collapse/README.md) | Additional rigorous necessary constraints on the remaining inactive cases. |
 | [Compatible first/top projection](../../continuous/compatible-projection/JOINT_FIRST_TOP.md) | Strong convexity on specified two-coordinate sections; not global minimization. |
@@ -18,7 +19,7 @@ The unrestricted exact guarantee $\gamma_9$ and the global minimum within the tr
 
 - Exclude all remaining inactive configurations (one, two and three inactive positive ranks).
 - Establish the remaining unrestricted active-to-diagonal reduction at the relevant cap.
-- Close the full diagonal exterior domain and show that all eligible stationary minimizers map to the isolated point.
+- Close the remaining diagonal exterior domain $0.090<a_8<0.248$ outside the local capture neighborhood.
 
 A local root, an upper bound, or a partial candidate exclusion must not be described as the sharp unrestricted guarantee. Refer to each proof and associated audit for its precise conditions and replay commands.
 
