@@ -1,0 +1,22 @@
+# Wider conditional capture of sharp diagonal stationary candidates
+
+This check strengthens [the radius-1/200 contraction](SHARP_OUTER_CONTRACTION.md). At any stationary equal-profit eight-cost diagonal in the **near-sharp** odds interval
+\[
+ 204903/45097\le\kappa\le 45436146362329342/10^{16},
+\]
+assume its seven hazards are sorted and \(A\in[7/20,39/50]\). Let \(z=(a_1,\ldots,a_7,r)\) and \(c\) be the exact dyadic transformed A2 reference vector from the smaller contraction. If \(\|z-c\|_\infty\le1/28\), then the candidate lies in the original A2 local box (indeed within the smaller proved radius \(1599594/2^{42}\) before conversion \(r\mapsto x\)). This expands the starting **coordinate** radius from .005 to about .0357. It still needs an outside result to put the global minimizing diagonal there, and makes no comparison to other seller families.
+
+## Exact box contraction
+
+Let \(T(z,\kappa)=z-Y\nabla_z D_\kappa(z)\), where \(D_\kappa=C+dH-\kappa G\) and \(Y\) is the same fixed dyadic-enclosed rational scaling matrix. At a stationary point of the own-odds ratio, \(T(z,\kappa)=z\): use the identity in the smaller certificate, with the actual \(\kappa\) frozen in the derivative. (The coefficients \(Y_{ij}\) are exact rationals with denominator \(10^6\); the implementation encloses them outward on the \(2^{42}\) grid.) Therefore, for any rectangle \(B\) and each coordinate interval enclosure \(I_i\supseteq\{T_i(z,\kappa):z\in B,\ \kappa\in[K_-,K_{\rm w}]\}\), replacing \(B_i\) by \(B_i\cap I_i\) preserves all its eligible stationary points. A disjoint enclosure excludes the box. This also justifies coordinate-by-coordinate contractions with the **updated** rectangle; the same candidate remains in every new rectangle. It does not require \(T(B)\subset B\), a Lipschitz constant, or convexity of the stationarity set.
+
+Compute each \(I_i\) from a degree-two Taylor first jet, centered at the **current** rectangle's exact dyadic midpoint rather than the A2 reference. For each coordinate choose its radius to cover both endpoints even when a dyadic midpoint is rounded; the Taylor model encloses an enlarged cube, so this is safe. Seed the gradient direction with row \(i\) of \(Y\) and subtract the full derivative polynomial from the coordinate polynomial; then use its constant interval plus/minus the sum of its nonconstant coefficient norms and absolute remainder. The preconditioner cancels much of the linear dependency before scalar interval rounding. The alternative cheap exclusion uses any strict sign in a direct interval enclosure of the frozen-odds gradient; it is a stationary-only filter. In both cases the smooth normalized threshold tree is the same as the prior exact checker; the root predecessor's literal zero edge is omitted without losing derivatives.
+
+At each visited box, intersect the hazard intervals with necessary nondecreasing rank endpoints, and exclude an interval whose total hazard sum misses \([7/20,39/50]\). These masks need no order of \(r\) relative to hazards. The sharp-candidate-domain theorem supplies both masks for every potential global minimizer; for an arbitrary stationary point they remain hypotheses of this conditional statement. Make up to three contraction passes, keeping every coordinate intersection that succeeded. If a reciprocal or outward operation fails in an optional jet, no deduction is made from the failed inequality and the already proved earlier intersections remain valid. Accept a surviving box only when every coordinate lies inside the exact smaller radius \(1/200\) around \(c\); otherwise split its longest remaining closed interval and visit both children. Any exhaustion/failure of this partition fails closed. The earlier contraction then maps accepted boxes to the A2 box without assuming positivity of \(D_\kappa\).
+
+## Replay
+
+    g++ -std=c++17 -O3 verify_sharp_wide_contraction.cpp -o verify_sharp_wide_contraction
+    ./verify_sharp_wide_contraction
+
+Expected 20 boxes inside radius \(1/200\), 773 eliminated boxes, 818 improving contraction passes, 792 binary splits, maximum depth among split nodes 15. The contraction counter is diagnostic, not a leaf category. Replay the independent preceding small contraction for endpoint inclusion and the rational witness odds comparison. Exact whole-cube radius \(1/28\) tests the slightly enlarged dyadic rectangle. All arithmetic decisions are exact directed integers.
