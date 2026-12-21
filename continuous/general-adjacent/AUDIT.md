@@ -1,0 +1,10 @@
+# Independent structural audit
+
+Reviewed independently by the other worker after the original derivation; the exact Fraction proof-regression output was separately checked for rule/function orientation.
+
+- The adjacent interface algebra agrees with the earlier checked middle-pair pointwise formulas. The weight signs in the secant comparison, its two extrema, and the crossing inequality remain valid for a **virtual argument** on the whole range \(0\le w<1\); no \(w\ge v\) assumption is used there. The actual presence of a higher hazard \(\ge v\) is used upstream to dominate the mean increase from fusing \(u,v\) and to force \(r>uv\), as explicitly shown.
+- In the higher-prefix propagation, the lower children see exactly the one interface argument chosen after multiplying intervening survival. The common denominators are \(Q_j,Q_*\), the upper child gains are invariant, and telescoping proves their sum \(Q_j-Q_*\). It is a positive normalization, not a bound based on a branch count.
+- In the fine-mesh third jet the rescaling \(\lambda_j=Qh_j/V_j\), the signed term \(Qm_j=a_j[P(1+r+L)-1]\), the bound on the D-weighted sum, the sharper negative-suffix debit, and the \(1/750\) constants were independently checked. In particular, negative \(m_j\) cannot be discarded in the zeroth child term; that proof explicitly debits them. The improvement in the final bracket comes from retaining the denominator \(1+L\) in that debit. The \(L=0=D\) boundary case is a constant raw function.
+- The derived order at ties is only for an interior fixed-own-odds comparison with the stated neighborhood/slack. The bridge makes the maximum-hazard cap strict, not merely non-strict. The compact staircase parameters and shrinking mesh are inherited from existing qualitative eventual results, not inferred from the new share of a finite computation.
+
+The analytic result does not determine the unrestricted value at any new support or assert positive \(n_i'''\) for arbitrary large individual hazards. The separate \(k=9\) specialization is not reviewed or included in this package.
