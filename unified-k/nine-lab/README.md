@@ -12,12 +12,13 @@ The unrestricted exact guarantee $\gamma_9$ and the global minimum within the tr
 | [Wider stationary capture](local-capture-wide/NINE_CAPTURE.md) | A stationary candidate inside the specified radius $1/32$ maps into the isolated root's box; no conclusion about all exterior candidates. |
 | [Verified exterior bands and top-gap bounds](k9-exterior/README.md) | Ordered minimizing diagonals outside the isolated local neighborhood must have $0.090<a_8<0.248$; no global identification. |
 | [Inactive transfer](general-inactive-transfer/README.md) | For an attaining normalized unrestricted adverse pair, four to seven inactive positive ranks are excluded; eight inactive ranks give zero score. |
+| [Five-live transfer](five-live-transfer/README.md) | Excludes exactly three inactive positive ranks; combined with the earlier transfer, every minimizing nine-cost seller has at least six live positive ranks. |
 | [Inactive mass floors](../../continuous/general-inactive-collapse/README.md) | Additional rigorous necessary constraints on the remaining inactive cases. |
 | [Compatible first/top projection](../../continuous/compatible-projection/JOINT_FIRST_TOP.md) | Strong convexity on specified two-coordinate sections; not global minimization. |
 
 ## What remains to prove
 
-- Exclude all remaining inactive configurations (one, two and three inactive positive ranks).
+- Exclude all remaining inactive configurations (one or two inactive positive ranks).
 - Establish the remaining unrestricted active-to-diagonal reduction at the relevant cap.
 - Close the remaining diagonal exterior domain $0.090<a_8<0.248$ outside the local capture neighborhood.
 
