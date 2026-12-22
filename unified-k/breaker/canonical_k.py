@@ -499,10 +499,10 @@ class ExactCanonicalEnv:
     ) -> bool:
         """Exact sufficient condition proving psi'(u) >= 0 a.e. on (uL, uR).
 
-        Uses universal bound 0 <= n_K'(t) <= K F(t) / E(t) a.e. (and n_K'(t) = 0 for t <= d/K).
+        Uses universal bound 0 <= n_K'(t) <= K F(t) / E(t) a.e. (and n_K(t) = 0 iff e(t) <= d/K).
         Since F(theta_i(u)) = F_{r_i} on (uL, uR):
           E(u)^2 psi'(u) / q^2 >= Fbar_{j-1} * d
-              - e(u) * sum_{i: r_i >= 0, theta_i(uL) > v_act}
+              - e(u) * sum_{i: r_i >= 0, e(theta_i(uL)) > d/K}
                   w_i * (u - c_i) * (Fbar_{m_i} - Fbar_{r_i}) * K / e(theta_i(u)).
         """
         key = (j, uL, uR, mr)
@@ -517,7 +517,9 @@ class ExactCanonicalEnv:
                 continue
             ratio = Fbar[m_i] / Fbar[r_i]
             t_hi = uL - (uL - c[m_i]) * ratio
-            if t_hi <= self.v_act:
+            # n_K(t) = 0 iff E(t) <= M/K, i.e. e(t) <= d/K.  For t > c_1 this is
+            # stronger than t <= d/K, which was used here before 2026-12-22.
+            if t_hi <= 0 or s.e(t_hi) <= self.v_act:
                 continue
             t_lo = uR - (uR - c[m_i]) * ratio
             if t_lo <= 0:
@@ -846,7 +848,7 @@ class FloatCanonicalEnv:
                         continue
                     ratio = Fbar[m_i] / Fbar[r_i]
                     t_hi = uL - (uL - c[m_i]) * ratio
-                    if t_hi <= self.v_act:
+                    if t_hi <= 0 or self.e(t_hi) <= self.v_act:
                         continue
                     t_lo = uR - (uR - c[m_i]) * ratio
                     if t_lo <= 1e-15:

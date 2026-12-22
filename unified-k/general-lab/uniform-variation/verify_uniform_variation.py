@@ -410,7 +410,7 @@ def raw_branch_margins(seller, K):
                     continue
                 ratio = seller._Fbar[m_i] / seller._Fbar[r_i]
                 t_hi = u_lo - (u_lo - seller.c[m_i]) * ratio
-                if t_hi <= env.v_act:
+                if t_hi <= 0 or seller.e(t_hi) <= env.v_act:
                     continue
                 t_lo = u_hi - (u_hi - seller.c[m_i]) * ratio
                 assert t_lo > 0
