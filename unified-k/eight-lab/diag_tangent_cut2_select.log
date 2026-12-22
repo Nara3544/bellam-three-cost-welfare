@@ -1,0 +1,12 @@
+RESOURCE thread_env=1 pid=59823
+E0 exact-center: maxden=156250000000000000000000000 root=4.543610211082804 star=+1.224743183341e-06 high=+6.146146806041e-08 pass*= True passHigh=True (0.06s)
+E0 cap-10: maxden=10 root=4.543609855180454 star=+1.121114278292e-06 high=-4.216744236859e-08 pass*= True passHigh=False (0.06s)
+E0 cap-20: maxden=17 root=4.543610131330378 star=+1.201521485597e-06 high=+3.823976976667e-08 pass*= True passHigh=True (0.06s)
+E0 cap-50: maxden=47 root=4.543610204997869 star=+1.222971418934e-06 high=+5.968970364759e-08 pass*= True passHigh=True (0.06s)
+E0 cap-100: maxden=97 root=4.543610210905192 star=+1.224691467811e-06 high=+6.140975252774e-08 pass*= True passHigh=True (0.06s)
+E0 cap-200: maxden=199 root=4.543610211018509 star=+1.224724462557e-06 high=+6.144274727492e-08 pass*= True passHigh=True (0.06s)
+E0 cap-500: maxden=487 root=4.543610211042923 star=+1.224731571035e-06 high=+6.144985575367e-08 pass*= True passHigh=True (0.06s)
+E0 cap-1000: maxden=997 root=4.543610211081060 star=+1.224742675596e-06 high=+6.146096031591e-08 pass*= True passHigh=True (0.06s)
+E0 cap-2000: maxden=1853 root=4.543610211082802 star=+1.224743182938e-06 high=+6.146146765783e-08 pass*= True passHigh=True (0.06s)
+SELECTED cap-20
+DONE mode=select elapsed=0.51s maxrss=18890752KiB

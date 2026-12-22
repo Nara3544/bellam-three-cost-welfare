@@ -1,0 +1,13 @@
+RESOURCE thread_env=1 pid=59882
+DEGREE DAG nodes=1376 upper=(14, 14, 13, 11, 9, 7, 3, 15)
+DEGREE var=0 specializations=14,14 upper=14
+DEGREE var=1 specializations=14,14 upper=14
+DEGREE var=2 specializations=13,13 upper=13
+DEGREE var=3 specializations=11,11 upper=11
+DEGREE var=4 specializations=9,9 upper=9
+DEGREE var=5 specializations=7,7 upper=7
+DEGREE var=6 specializations=3,3 upper=3
+DEGREE var=7 specializations=15,15 upper=15
+DEGREE upper metrics: tensor=193,536,000 int64=1.442GiB guard=794991001396181990400 pass=False
+DEGREE measured metrics: {'degrees': (14, 14, 13, 11, 9, 7, 3, 15), 'tensor_entries': 193536000, 'int64_GiB': 1.44195556640625, 'bernstein_guard': 794991001396181990400, 'guard_pass': False}
+DONE mode=degrees elapsed=0.33s maxrss=17940480KiB

@@ -1,0 +1,4251 @@
+{
+  "base_degrees": [
+    8,
+    7,
+    6,
+    5,
+    6,
+    5
+  ],
+  "build_seconds": 2.954233541,
+  "degrees": [
+    8,
+    7,
+    6,
+    5,
+    6,
+    5,
+    4,
+    3,
+    5
+  ],
+  "elapsed_seconds": 30.828217375,
+  "full_cube_pass": true,
+  "full_tensor_allocated": false,
+  "full_tensor_control_count_hypothetical": 15240960,
+  "full_tensor_int64_bytes_hypothetical": 121927680,
+  "guard_checks": 9751,
+  "k": 454362,
+  "max_depth": 80,
+  "max_rss_bytes": 162250752,
+  "max_rss_limit_bytes": 2936012800,
+  "max_seconds": 120,
+  "monomials": 238372,
+  "occupied_ratio_power_tuples": 48,
+  "r": 4,
+  "ratio_controls_attempted": 120,
+  "ratio_controls_total": 120,
+  "ratio_shape": [
+    6,
+    5,
+    4
+  ],
+  "scale_bits": 62,
+  "slice_int64_bytes": 1016064,
+  "slice_results": [
+    {
+      "control": [
+        0,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12941325000000026,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "1600098374240218416",
+        "scale_bits": 61,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04327999999999976,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153550848,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01099500000000031,
+      "seconds": 0.18961000000000006,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1288805420000001,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "4800295122720655248",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.040135875000000265,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153567232,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010432416999999639,
+      "seconds": 0.18128904099999987,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12613333299999985,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "4800295122720655248",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04139416699999998,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153567232,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010775165999999725,
+      "seconds": 0.18011591700000018,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.126449708,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "1600098374240218416",
+        "scale_bits": 61,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.040437999999999974,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153583616,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010615832999999686,
+      "seconds": 0.17940987500000016,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12753266600000002,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "6400393496960873664",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04014112500000033,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153583616,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010433457999999618,
+      "seconds": 0.17999491700000014,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1361587090000005,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "19201180490882620992",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04736333299999984,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153583616,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010816042000000081,
+      "seconds": 0.1962345000000001,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13102999999999998,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "19201180490882620992",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04192787499999984,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153583616,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010805125000000082,
+      "seconds": 0.18555875000000022,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12604550000000003,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "6400393496960873664",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.041209667000000394,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153600000,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010316792000000241,
+      "seconds": 0.17947987500000018,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12520083300000007,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "9600590245441310496",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "6",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.03970008299999961,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153616384,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010441292000000324,
+      "seconds": 0.17719066699999964,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12489725000000007,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "28801770736323931488",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "18",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.039944082999999964,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153616384,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01036600000000032,
+      "seconds": 0.17702175000000064,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1296332920000003,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "28801770736323931488",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "18",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04030504199999996,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153616384,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010780459000000242,
+      "seconds": 0.18250741700000006,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1276495829999993,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "9600590245441310496",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "6",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04104129200000006,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153616384,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010706832999999527,
+      "seconds": 0.18114366600000054,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12816633300000024,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "6400393496960873664",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04128129199999986,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153632768,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010619541999999704,
+      "seconds": 0.18184558299999942,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1294985000000004,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "19201180490882620992",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.041542665999999784,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153649152,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010675542000000426,
+      "seconds": 0.18349420799999994,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12941733299999925,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "19201180490882620992",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04086000000000034,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010843500000000006,
+      "seconds": 0.18302512500000034,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1286570420000004,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "6400393496960873664",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04075691700000039,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010786666999999639,
+      "seconds": 0.18197966600000015,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12716512500000032,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "1600098374240218416",
+        "scale_bits": 61,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04038870800000005,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010704207999999937,
+      "seconds": 0.18019112499999945,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12926495900000035,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "4800295122720655248",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04035945799999929,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010678709000000453,
+      "seconds": 0.182101791,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12906391599999978,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "4800295122720655248",
+        "scale_bits": 63,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04133191699999994,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010613999999999457,
+      "seconds": 0.18297137500000016,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        0,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.12783687499999985,
+        "max_coeff": 59025951890139,
+        "min_coeff": -186017412630,
+        "quantum_bits": 62,
+        "scale": "1600098374240218416",
+        "scale_bits": 61,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.042332000000000036,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 153665536,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010891541000000338,
+      "seconds": 0.183015084,
+      "slice_monomials": 3959,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13066233300000007,
+        "max_coeff": 47309862563802,
+        "min_coeff": -113497005686,
+        "quantum_bits": 62,
+        "scale": "10979958194025983176",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.044356834000000234,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154435584,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010934250000000034,
+      "seconds": 0.1879342080000006,
+      "slice_monomials": 6115,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1323642920000001,
+        "max_coeff": 47309862563802,
+        "min_coeff": -113497005686,
+        "quantum_bits": 62,
+        "scale": "32939874582077949528",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.044331209000000094,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154435584,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010569499999999898,
+      "seconds": 0.18917070899999988,
+      "slice_monomials": 6115,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13181387499999975,
+        "max_coeff": 47309862563802,
+        "min_coeff": -113497005686,
+        "quantum_bits": 62,
+        "scale": "32939874582077949528",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.043763540999999684,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154435584,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01094216600000042,
+      "seconds": 0.1885166250000001,
+      "slice_monomials": 6115,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1316572909999998,
+        "max_coeff": 47309862563802,
+        "min_coeff": -113497005686,
+        "quantum_bits": 62,
+        "scale": "10979958194025983176",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04398845900000037,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154435584,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010591542000000231,
+      "seconds": 0.18810724999999984,
+      "slice_monomials": 6115,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13430429200000038,
+        "max_coeff": 44443760254094,
+        "min_coeff": -101444132594,
+        "quantum_bits": 62,
+        "scale": "46752147896198893408",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04634104100000069,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154566656,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010427375000000794,
+      "seconds": 0.19313616700000047,
+      "slice_monomials": 7638,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13557045800000012,
+        "max_coeff": 43383160247768,
+        "min_coeff": -98081824039,
+        "quantum_bits": 62,
+        "scale": "142596806162304908776",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04756408299999926,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154615808,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010600000000000165,
+      "seconds": 0.19588554200000008,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13498666699999973,
+        "max_coeff": 42332043690323,
+        "min_coeff": -94772649285,
+        "quantum_bits": 62,
+        "scale": "145021971361470098504",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04699695799999937,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154632192,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010598416999999749,
+      "seconds": 0.19472708399999927,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13693191700000007,
+        "max_coeff": 41299005234222,
+        "min_coeff": -91535762949,
+        "quantum_bits": 62,
+        "scale": "49168680362094165136",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.046854584000000976,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154632192,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010775374999999698,
+      "seconds": 0.19674454200000024,
+      "slice_monomials": 9069,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1338714999999997,
+        "max_coeff": 41618821971867,
+        "min_coeff": -90148141378,
+        "quantum_bits": 62,
+        "scale": "74888277251113182264",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04600574999999907,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154632192,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010865499999999528,
+      "seconds": 0.19282454100000024,
+      "slice_monomials": 7638,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13618637499999942,
+        "max_coeff": 39644876450990,
+        "min_coeff": -84067539167,
+        "quantum_bits": 62,
+        "scale": "232277546708456153904",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "90",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.047677832999999836,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154632192,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010983083999999366,
+      "seconds": 0.19712945799999915,
+      "slice_monomials": 9071,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1374947080000002,
+        "max_coeff": 37734098233364,
+        "min_coeff": -78244061670,
+        "quantum_bits": 62,
+        "scale": "240285155114499231888",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "90",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04835904100000121,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154664960,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010419415999999515,
+      "seconds": 0.19840733300000046,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13689779199999919,
+        "max_coeff": 35889143459226,
+        "min_coeff": -72679915011,
+        "quantum_bits": 62,
+        "scale": "82896681209118947712",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.048083833999999825,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154664960,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010906834000000032,
+      "seconds": 0.19811479200000015,
+      "slice_monomials": 9070,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13604133299999965,
+        "max_coeff": 38946566968597,
+        "min_coeff": -79823212072,
+        "quantum_bits": 62,
+        "scale": "53351075953318274904",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04647124999999974,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154664960,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010870833000000246,
+      "seconds": 0.19542974999999885,
+      "slice_monomials": 7636,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13781158299999952,
+        "max_coeff": 36207200541713,
+        "min_coeff": -71618809835,
+        "quantum_bits": 62,
+        "scale": "168249758936309379792",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04765012500000054,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154664960,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010688999999999282,
+      "seconds": 0.19827904200000113,
+      "slice_monomials": 9071,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13701974999999855,
+        "max_coeff": 33635024366002,
+        "min_coeff": -64010483089,
+        "quantum_bits": 62,
+        "scale": "176904339466753544544",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0475348750000002,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154664960,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010488124999998405,
+      "seconds": 0.19728975000000126,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1371512079999988,
+        "max_coeff": 31243250405275,
+        "min_coeff": -57003251533,
+        "quantum_bits": 62,
+        "scale": "61970833151521862896",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04754520799999895,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01088825000000071,
+      "seconds": 0.19780458299999992,
+      "slice_monomials": 9069,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1351225419999995,
+        "max_coeff": 36452353981802,
+        "min_coeff": -70465008754,
+        "quantum_bits": 62,
+        "scale": "14250391439054490520",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04679087500000101,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01084491700000001,
+      "seconds": 0.1949430000000003,
+      "slice_monomials": 7638,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13714062500000068,
+        "max_coeff": 33135324672691,
+        "min_coeff": -60747403414,
+        "quantum_bits": 62,
+        "scale": "45605627512190497488",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04759008399999942,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010824667000001398,
+      "seconds": 0.19774245800000045,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13474200000000103,
+        "max_coeff": 30100680299402,
+        "min_coeff": -51987405050,
+        "quantum_bits": 62,
+        "scale": "48634568891076962472",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.048194958999999926,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01061683300000027,
+      "seconds": 0.1956601659999997,
+      "slice_monomials": 9072,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1354786249999993,
+        "max_coeff": 27357826791658,
+        "min_coeff": -44151221520,
+        "quantum_bits": 62,
+        "scale": "17261482495786434232",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0470852500000003,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010668207999998458,
+      "seconds": 0.19537554099999888,
+      "slice_monomials": 9062,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1332753750000002,
+        "max_coeff": 33795831711525,
+        "min_coeff": -61159776355,
+        "quantum_bits": 62,
+        "scale": "32837070942565170872",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04797083299999905,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010648749999999652,
+      "seconds": 0.19405404100000112,
+      "slice_monomials": 7766,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13317341700000007,
+        "max_coeff": 33795831711525,
+        "min_coeff": -61159776355,
+        "quantum_bits": 62,
+        "scale": "98511212827695512616",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.048250540999999814,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010561166000000455,
+      "seconds": 0.19408779100000118,
+      "slice_monomials": 7766,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1332260000000005,
+        "max_coeff": 33795831711525,
+        "min_coeff": -61159776355,
+        "quantum_bits": 62,
+        "scale": "98511212827695512616",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.04821699999999929,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010528875000000326,
+      "seconds": 0.19403524999999888,
+      "slice_monomials": 7766,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1335244590000002,
+        "max_coeff": 33795831711525,
+        "min_coeff": -61159776355,
+        "quantum_bits": 62,
+        "scale": "32837070942565170872",
+        "scale_bits": 65,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0503157500000011,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010669208999999569,
+      "seconds": 0.19657483299999967,
+      "slice_monomials": 7766,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13488087499999857,
+        "max_coeff": 29837678610041,
+        "min_coeff": -48749739416,
+        "quantum_bits": 62,
+        "scale": "148772448148951759656",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05289008299999942,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01061608400000047,
+      "seconds": 0.2005592079999996,
+      "slice_monomials": 9899,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13893379100000125,
+        "max_coeff": 28479757575728,
+        "min_coeff": -45507205275,
+        "quantum_bits": 62,
+        "scale": "460965258832330065392",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05537537500000056,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010678333999999623,
+      "seconds": 0.2073328330000006,
+      "slice_monomials": 11843,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13858187500000163,
+        "max_coeff": 27175908743995,
+        "min_coeff": -42418242577,
+        "quantum_bits": 62,
+        "scale": "476130689315829896552",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05599420899999963,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.0108093329999992,
+      "seconds": 0.20769795800000068,
+      "slice_monomials": 11843,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13843179200000044,
+        "max_coeff": 25925213122459,
+        "min_coeff": -39478345957,
+        "quantum_bits": 62,
+        "scale": "163938086622737522008",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05556191700000035,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010586249999999353,
+      "seconds": 0.20684354199999966,
+      "slice_monomials": 11840,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1368014999999989,
+        "max_coeff": 26018031874218,
+        "min_coeff": -38068739663,
+        "quantum_bits": 62,
+        "scale": "255012559770381743472",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.055628458000001046,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010628875000000093,
+      "seconds": 0.20549458300000012,
+      "slice_monomials": 11314,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14041375000000045,
+        "max_coeff": 23728869146050,
+        "min_coeff": -33052927281,
+        "quantum_bits": 62,
+        "scale": "815955554417484971744",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "180",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.059981249999999875,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01076916700000119,
+      "seconds": 0.2135691659999992,
+      "slice_monomials": 13640,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1423515000000002,
+        "max_coeff": 21632174529520,
+        "min_coeff": -28525533562,
+        "quantum_bits": 62,
+        "scale": "869937065668289144176",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "180",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0620788749999992,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154697728,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010967124999998745,
+      "seconds": 0.2180553750000005,
+      "slice_monomials": 15291,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14482883400000013,
+        "max_coeff": 19725723668645,
+        "min_coeff": -24459277850,
+        "quantum_bits": 62,
+        "scale": "308827846584151794688",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06264116699999889,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154714112,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01125050000000094,
+      "seconds": 0.22133654099999944,
+      "slice_monomials": 15283,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1400749999999995,
+        "max_coeff": 22541619844744,
+        "min_coeff": -29211973737,
+        "quantum_bits": 62,
+        "scale": "194830755700667461768",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05650916699999975,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154714112,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010578082999998628,
+      "seconds": 0.20938804199999872,
+      "slice_monomials": 11316,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14226933399999986,
+        "max_coeff": 19724299742121,
+        "min_coeff": -23544918486,
+        "quantum_bits": 62,
+        "scale": "641642154071687672488",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.060122249999999156,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154714112,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010776250000001042,
+      "seconds": 0.2155530419999998,
+      "slice_monomials": 13635,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1423662090000004,
+        "max_coeff": 17235564755551,
+        "min_coeff": -18661631553,
+        "quantum_bits": 62,
+        "scale": "704153419577737486768",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06179995799999993,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 154714112,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010870875000000169,
+      "seconds": 0.21765300000000032,
+      "slice_monomials": 15293,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1425268329999998,
+        "max_coeff": 15058156588781,
+        "min_coeff": -14483764334,
+        "quantum_bits": 62,
+        "scale": "257159001709284570528",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06265804199999891,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 155107328,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.015899208000000442,
+      "seconds": 0.22362408299999892,
+      "slice_monomials": 15279,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13604400000000005,
+        "max_coeff": 19523939644855,
+        "min_coeff": -22068366319,
+        "quantum_bits": 62,
+        "scale": "55631409992922761440",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05624508300000031,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 155107328,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010635916000000023,
+      "seconds": 0.20523624999999868,
+      "slice_monomials": 11307,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14010179200000117,
+        "max_coeff": 16405075971345,
+        "min_coeff": -16388419644,
+        "quantum_bits": 62,
+        "scale": "188548352453985994744",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.060130209000000434,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 155107328,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01078387500000133,
+      "seconds": 0.21335887500000084,
+      "slice_monomials": 13624,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14129862499999923,
+        "max_coeff": 13770884580665,
+        "min_coeff": -11744049669,
+        "quantum_bits": 62,
+        "scale": "212612864644141221480",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06281725000000016,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 157253632,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.027668165999999772,
+      "seconds": 0.2343309170000012,
+      "slice_monomials": 15287,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14707666599999847,
+        "max_coeff": 11561980910743,
+        "min_coeff": -8399370416,
+        "quantum_bits": 62,
+        "scale": "79645648204097569104",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.061705832999999544,
+      "leaves": 7,
+      "max_depth": 6,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.033125749999999954,
+      "seconds": 0.2445367919999999,
+      "slice_monomials": 15244,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1368609160000016,
+        "max_coeff": 22118861030152,
+        "min_coeff": -29440293866,
+        "quantum_bits": 62,
+        "scale": "51773636559983032224",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.055097500000000466,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.01075550000000014,
+      "seconds": 0.20489708399999884,
+      "slice_monomials": 8852,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13663900000000062,
+        "max_coeff": 22118861030152,
+        "min_coeff": -29440293866,
+        "quantum_bits": 62,
+        "scale": "155320909679949096672",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.054431625000001205,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010792207999999803,
+      "seconds": 0.2040315839999991,
+      "slice_monomials": 8852,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13708687500000138,
+        "max_coeff": 22118861030152,
+        "min_coeff": -29440293866,
+        "quantum_bits": 62,
+        "scale": "155320909679949096672",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.054022208000001015,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.011078166999999084,
+      "seconds": 0.2044120420000013,
+      "slice_monomials": 8852,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14030991599999965,
+        "max_coeff": 22118861030152,
+        "min_coeff": -29440293866,
+        "quantum_bits": 62,
+        "scale": "51773636559983032224",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05622741700000056,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010821458000000561,
+      "seconds": 0.20960633299999998,
+      "slice_monomials": 8852,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13968254100000088,
+        "max_coeff": 18290165064217,
+        "min_coeff": -20792177581,
+        "quantum_bits": 62,
+        "scale": "250445825518829015480",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06179083299999988,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.011095333000000096,
+      "seconds": 0.21494120899999913,
+      "slice_monomials": 11445,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1464434170000004,
+        "max_coeff": 17111824093348,
+        "min_coeff": -18714682517,
+        "quantum_bits": 62,
+        "scale": "787207156811610701528",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0667614590000003,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010809082999998054,
+      "seconds": 0.22644462499999918,
+      "slice_monomials": 13712,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14120004200000125,
+        "max_coeff": 15998394978601,
+        "min_coeff": -16778626455,
+        "quantum_bits": 62,
+        "scale": "825021156014399281936",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06453783300000282,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010838165999999205,
+      "seconds": 0.21897212499999696,
+      "slice_monomials": 13715,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14195799999999892,
+        "max_coeff": 14962021091567,
+        "min_coeff": -14991688623,
+        "quantum_bits": 62,
+        "scale": "288006505888916371504",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06419933300000125,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010633792000000142,
+      "seconds": 0.2191817080000007,
+      "slice_monomials": 13708,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13815837499999972,
+        "max_coeff": 14781144667635,
+        "min_coeff": -14053246650,
+        "quantum_bits": 62,
+        "scale": "460858330306099675880",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06636100000000056,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010744166999998583,
+      "seconds": 0.21763695799999994,
+      "slice_monomials": 13374,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14325604099999723,
+        "max_coeff": 12965953964911,
+        "min_coeff": -11321943278,
+        "quantum_bits": 62,
+        "scale": "1517856871204277777024",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "180",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07266670799999986,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.011006290999997503,
+      "seconds": 0.22984041699999835,
+      "slice_monomials": 16180,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14741320899999977,
+        "max_coeff": 11374377944198,
+        "min_coeff": -8979660148,
+        "quantum_bits": 62,
+        "scale": "1663817025682050323152",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "180",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07998362500000056,
+      "leaves": 3,
+      "max_depth": 2,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 5,
+      "proof_seconds": 0.010905124999997184,
+      "seconds": 0.24124158300000076,
+      "slice_monomials": 18353,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14532041700000065,
+        "max_coeff": 9986413226039,
+        "min_coeff": -6978078562,
+        "quantum_bits": 62,
+        "scale": "606467495105068215224",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07762787500000101,
+      "leaves": 6,
+      "max_depth": 4,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.028089000000001363,
+      "seconds": 0.25387054099999773,
+      "slice_monomials": 18341,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14251741700000053,
+        "max_coeff": 11813319761712,
+        "min_coeff": -9074718024,
+        "quantum_bits": 62,
+        "scale": "377763102694943004728",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07012404099999969,
+      "leaves": 5,
+      "max_depth": 4,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 9,
+      "proof_seconds": 0.021688375000000093,
+      "seconds": 0.23690800000000323,
+      "slice_monomials": 14423,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1440127089999983,
+        "max_coeff": 9754981686728,
+        "min_coeff": -6505664711,
+        "quantum_bits": 62,
+        "scale": "1301013198208061786888",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07778520800000166,
+      "leaves": 7,
+      "max_depth": 5,
+      "max_rss_bytes": 158285824,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.03311249999999788,
+      "seconds": 0.25766787500000277,
+      "slice_monomials": 17541,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14652566599999872,
+        "max_coeff": 8069141866467,
+        "min_coeff": -4958759044,
+        "quantum_bits": 62,
+        "scale": "1486503901528312687824",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "120",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08363412499999967,
+      "leaves": 9,
+      "max_depth": 7,
+      "max_rss_bytes": 159055872,
+      "method": "bernstein_recursive",
+      "nodes": 17,
+      "proof_seconds": 0.04370687500000159,
+      "seconds": 0.2768286250000003,
+      "slice_monomials": 20143,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.15003687499999785,
+        "max_coeff": 6701040743584,
+        "min_coeff": -4557296970,
+        "quantum_bits": 62,
+        "scale": "562015277058895435968",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "40",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08516920900000002,
+      "leaves": 9,
+      "max_depth": 8,
+      "max_rss_bytes": 160169984,
+      "method": "bernstein_recursive",
+      "nodes": 17,
+      "proof_seconds": 0.04209737500000088,
+      "seconds": 0.2802310830000003,
+      "slice_monomials": 21059,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1395524590000008,
+        "max_coeff": 9381209162743,
+        "min_coeff": -5957162602,
+        "quantum_bits": 62,
+        "scale": "115778709569075675192",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06926029099999909,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 160169984,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026464707999998893,
+      "seconds": 0.23785774999999987,
+      "slice_monomials": 14397,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1444731250000011,
+        "max_coeff": 7334452795193,
+        "min_coeff": -4694569129,
+        "quantum_bits": 62,
+        "scale": "415290201805775715320",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07712624999999917,
+      "leaves": 7,
+      "max_depth": 6,
+      "max_rss_bytes": 160169984,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.031257333999999304,
+      "seconds": 0.25547541699999954,
+      "slice_monomials": 17521,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14686141700000022,
+        "max_coeff": 5746455004185,
+        "min_coeff": -3837765400,
+        "quantum_bits": 62,
+        "scale": "493072666132100603080",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08269491699999776,
+      "leaves": 12,
+      "max_depth": 10,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 23,
+      "proof_seconds": 0.05808479199999894,
+      "seconds": 0.2905477499999982,
+      "slice_monomials": 20111,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14723195800000255,
+        "max_coeff": 4550641581215,
+        "min_coeff": -4919416580,
+        "quantum_bits": 62,
+        "scale": "191981236873747895712",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "10",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08379112499999763,
+      "leaves": 13,
+      "max_depth": 10,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 25,
+      "proof_seconds": 0.0637731670000008,
+      "seconds": 0.297783416999998,
+      "slice_monomials": 20987,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13583558299999865,
+        "max_coeff": 13421751445992,
+        "min_coeff": -16861420434,
+        "quantum_bits": 62,
+        "scale": "42221313680605459696",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.058342333000002355,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.01580704200000227,
+      "seconds": 0.2122882920000002,
+      "slice_monomials": 9679,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13758387499999714,
+        "max_coeff": 13421751445992,
+        "min_coeff": -16861420434,
+        "quantum_bits": 62,
+        "scale": "126663941041816379088",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0593187499999992,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.015826834000002066,
+      "seconds": 0.21518433299999984,
+      "slice_monomials": 9679,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13816291699999894,
+        "max_coeff": 13421751445992,
+        "min_coeff": -16861420434,
+        "quantum_bits": 62,
+        "scale": "126663941041816379088",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.05955987499999793,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.015986208000001056,
+      "seconds": 0.21598337500000042,
+      "slice_monomials": 9679,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13550729199999978,
+        "max_coeff": 13421751445992,
+        "min_coeff": -16861420434,
+        "quantum_bits": 62,
+        "scale": "42221313680605459696",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.059052292000000506,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.015899042000000918,
+      "seconds": 0.21266433299999932,
+      "slice_monomials": 9679,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13769974999999945,
+        "max_coeff": 10328665168978,
+        "min_coeff": -11047448096,
+        "quantum_bits": 62,
+        "scale": "219460682933690190784",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06682383400000091,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.015773166999998978,
+      "seconds": 0.2227167080000001,
+      "slice_monomials": 12525,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14383329200000006,
+        "max_coeff": 9468946580499,
+        "min_coeff": -9898452723,
+        "quantum_bits": 62,
+        "scale": "700703594853506664304",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.073276749999998,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.016104542000000777,
+      "seconds": 0.23580387499999844,
+      "slice_monomials": 15062,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14175204100000016,
+        "max_coeff": 8687580040303,
+        "min_coeff": -8860373374,
+        "quantum_bits": 62,
+        "scale": "744700141065447639592",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07246429200000293,
+      "leaves": 4,
+      "max_depth": 3,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 7,
+      "proof_seconds": 0.01590154199999816,
+      "seconds": 0.2327002500000006,
+      "slice_monomials": 15063,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1420589579999998,
+        "max_coeff": 7982396289994,
+        "min_coeff": -7927193697,
+        "quantum_bits": 62,
+        "scale": "263260931746901371072",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0719802910000027,
+      "leaves": 6,
+      "max_depth": 4,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.02707395799999901,
+      "seconds": 0.24366362499999994,
+      "slice_monomials": 15053,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13959470800000062,
+        "max_coeff": 7688484011235,
+        "min_coeff": -7178270538,
+        "quantum_bits": 62,
+        "scale": "436091197944607713248",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0750162500000009,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.02681749999999994,
+      "seconds": 0.24391895899999838,
+      "slice_monomials": 14723,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14252937499999874,
+        "max_coeff": 6494117182940,
+        "min_coeff": -5743626804,
+        "quantum_bits": 62,
+        "scale": "1479803262233060236952",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "90",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08318070900000052,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026741665999999498,
+      "seconds": 0.25517950000000056,
+      "slice_monomials": 17886,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14658224999999803,
+        "max_coeff": 5499458224840,
+        "min_coeff": -5026984699,
+        "quantum_bits": 62,
+        "scale": "1665871546289108717848",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "90",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0891214170000012,
+      "leaves": 7,
+      "max_depth": 6,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.0319059579999994,
+      "seconds": 0.2705581249999973,
+      "slice_monomials": 20344,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14712966599999788,
+        "max_coeff": 4671952009272,
+        "min_coeff": -4681618661,
+        "quantum_bits": 62,
+        "scale": "621636391213079202056",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "30",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08891070900000031,
+      "leaves": 10,
+      "max_depth": 8,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 19,
+      "proof_seconds": 0.04776741599999923,
+      "seconds": 0.2866840840000009,
+      "slice_monomials": 20320,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13934333399999943,
+        "max_coeff": 5648813401578,
+        "min_coeff": -5100830162,
+        "quantum_bits": 62,
+        "scale": "384556618831331645824",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08140762500000065,
+      "leaves": 7,
+      "max_depth": 6,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.031244166000000462,
+      "seconds": 0.2546306250000008,
+      "slice_monomials": 16114,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14712633400000286,
+        "max_coeff": 4413100835375,
+        "min_coeff": -4200266595,
+        "quantum_bits": 62,
+        "scale": "1385752291516910048560",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09219741700000128,
+      "leaves": 11,
+      "max_depth": 9,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 21,
+      "proof_seconds": 0.054559124999997266,
+      "seconds": 0.2966932910000004,
+      "slice_monomials": 19698,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14912650000000127,
+        "max_coeff": 3474287134203,
+        "min_coeff": -3500019114,
+        "quantum_bits": 62,
+        "scale": "1644672194194406389112",
+        "scale_bits": 71,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "60",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.10150608400000039,
+      "leaves": 12,
+      "max_depth": 9,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 23,
+      "proof_seconds": 0.05813475000000068,
+      "seconds": 0.31217354099999994,
+      "slice_monomials": 22691,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1494989579999988,
+        "max_coeff": 2773428084603,
+        "min_coeff": -2971582818,
+        "quantum_bits": 62,
+        "scale": "638519325922730104272",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "20",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.10304899999999861,
+      "leaves": 12,
+      "max_depth": 10,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 23,
+      "proof_seconds": 0.058354666999999694,
+      "seconds": 0.31396158399999763,
+      "slice_monomials": 23850,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1388553330000022,
+        "max_coeff": 4131083544524,
+        "min_coeff": -5587257254,
+        "quantum_bits": 62,
+        "scale": "125744325312452519000",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.08218416699999764,
+      "leaves": 8,
+      "max_depth": 7,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 15,
+      "proof_seconds": 0.03768654099999935,
+      "seconds": 0.26143704200000073,
+      "slice_monomials": 16640,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.16440870799999985,
+        "max_coeff": 3002002445705,
+        "min_coeff": -3744877157,
+        "quantum_bits": 62,
+        "scale": "479787009945907336824",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09872883400000276,
+      "leaves": 10,
+      "max_depth": 8,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 19,
+      "proof_seconds": 0.050456457999999316,
+      "seconds": 0.3176806670000012,
+      "slice_monomials": 20381,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.15177170800000184,
+        "max_coeff": 2218650939398,
+        "min_coeff": -2702942128,
+        "quantum_bits": 62,
+        "scale": "595975956254825095728",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "15",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.11307391599999761,
+      "leaves": 14,
+      "max_depth": 10,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 27,
+      "proof_seconds": 0.07059012499999895,
+      "seconds": 0.3386041249999998,
+      "slice_monomials": 23536,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        4,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1508594169999995,
+        "max_coeff": 1706396565911,
+        "min_coeff": -3205315232,
+        "quantum_bits": 62,
+        "scale": "236386319454230106952",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "5",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.10956229199999967,
+      "leaves": 18,
+      "max_depth": 13,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 35,
+      "proof_seconds": 0.0919416670000004,
+      "seconds": 0.3556510000000017,
+      "slice_monomials": 24616,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        0,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1362719580000018,
+        "max_coeff": 7564870328487,
+        "min_coeff": -18635582530,
+        "quantum_bits": 62,
+        "scale": "14045613639198363824",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06500674999999845,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026824666999999636,
+      "seconds": 0.23053600000000074,
+      "slice_monomials": 9756,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        0,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13524699999999967,
+        "max_coeff": 7564870328487,
+        "min_coeff": -18635582530,
+        "quantum_bits": 62,
+        "scale": "42136840917595091472",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.061116291000001155,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026422666999998512,
+      "seconds": 0.22514066700000157,
+      "slice_monomials": 9756,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        0,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13573675000000307,
+        "max_coeff": 7564870328487,
+        "min_coeff": -18635582530,
+        "quantum_bits": 62,
+        "scale": "42136840917595091472",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06262479200000115,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026264874999998966,
+      "seconds": 0.22719391700000102,
+      "slice_monomials": 9756,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        0,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13453945800000255,
+        "max_coeff": 7564870328487,
+        "min_coeff": -18635582530,
+        "quantum_bits": 62,
+        "scale": "14045613639198363824",
+        "scale_bits": 64,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.06195483299999793,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026530874999998844,
+      "seconds": 0.22525291699999883,
+      "slice_monomials": 9756,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        1,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13682474999999883,
+        "max_coeff": 5356329060201,
+        "min_coeff": -11478888199,
+        "quantum_bits": 62,
+        "scale": "79347810539907900040",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07023608300000106,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.02601374999999706,
+      "seconds": 0.23543766599999927,
+      "slice_monomials": 12785,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        1,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14079633300000083,
+        "max_coeff": 4823679116889,
+        "min_coeff": -10102881530,
+        "quantum_bits": 62,
+        "scale": "256986663439700129736",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07631449999999873,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026795082999999664,
+      "seconds": 0.24648187500000063,
+      "slice_monomials": 15398,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        1,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1418298749999991,
+        "max_coeff": 4353854821028,
+        "min_coeff": -8894744760,
+        "quantum_bits": 62,
+        "scale": "276583281398252821632",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07595345900000083,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.02631791700000008,
+      "seconds": 0.2467087499999998,
+      "slice_monomials": 15400,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        1,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14189729199999945,
+        "max_coeff": 3940367391397,
+        "min_coeff": -7834878437,
+        "quantum_bits": 62,
+        "scale": "98872819749581463504",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07565670800000035,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.02653041700000003,
+      "seconds": 0.24666358300000013,
+      "slice_monomials": 15377,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        2,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1398511659999997,
+        "max_coeff": 3669530168458,
+        "min_coeff": -6814521059,
+        "quantum_bits": 62,
+        "scale": "170515987130598049360",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "6",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.07953574999999802,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026411124999999203,
+      "seconds": 0.24840062500000215,
+      "slice_monomials": 15032,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        2,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.144889292000002,
+        "max_coeff": 2986548139136,
+        "min_coeff": -5242689880,
+        "quantum_bits": 62,
+        "scale": "596907621853584917808",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "18",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09031824999999927,
+      "leaves": 6,
+      "max_depth": 5,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 11,
+      "proof_seconds": 0.026730416000003032,
+      "seconds": 0.26478224999999966,
+      "slice_monomials": 18352,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        2,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14684741700000004,
+        "max_coeff": 2460385508614,
+        "min_coeff": -4026963955,
+        "quantum_bits": 62,
+        "scale": "688570538965360578880",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "18",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09632449999999793,
+      "leaves": 13,
+      "max_depth": 8,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 25,
+      "proof_seconds": 0.06511112499999783,
+      "seconds": 0.3112280839999997,
+      "slice_monomials": 20824,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        2,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.14586258299999955,
+        "max_coeff": 2066042415786,
+        "min_coeff": -3082093680,
+        "quantum_bits": 62,
+        "scale": "261903864458076267616",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "6",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09453541599999937,
+      "leaves": 12,
+      "max_depth": 8,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 23,
+      "proof_seconds": 0.058610542000000265,
+      "seconds": 0.3019828750000002,
+      "slice_monomials": 20779,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        3,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.13976529199999987,
+        "max_coeff": 2499067460384,
+        "min_coeff": -3955748614,
+        "quantum_bits": 62,
+        "scale": "161407729138683611072",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0866188749999992,
+      "leaves": 9,
+      "max_depth": 7,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 17,
+      "proof_seconds": 0.04322391700000239,
+      "seconds": 0.2726621250000001,
+      "slice_monomials": 16563,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        3,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.15411870800000216,
+        "max_coeff": 1874184456207,
+        "min_coeff": -2707007571,
+        "quantum_bits": 62,
+        "scale": "611025167935365536752",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.10500975000000068,
+      "leaves": 11,
+      "max_depth": 8,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 21,
+      "proof_seconds": 0.057857792000000074,
+      "seconds": 0.3202155839999996,
+      "slice_monomials": 20310,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        3,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1603336249999998,
+        "max_coeff": 1440502685006,
+        "min_coeff": -2291652693,
+        "quantum_bits": 62,
+        "scale": "749905810103668606056",
+        "scale_bits": 70,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "12",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.11881279199999994,
+      "leaves": 15,
+      "max_depth": 11,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 29,
+      "proof_seconds": 0.08037141599999842,
+      "seconds": 0.3629137500000006,
+      "slice_monomials": 23356,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        3,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.16227358300000105,
+        "max_coeff": 1144170792560,
+        "min_coeff": -2053948356,
+        "quantum_bits": 62,
+        "scale": "295791735644815427408",
+        "scale_bits": 69,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "4",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.12285616599999827,
+      "leaves": 16,
+      "max_depth": 12,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 31,
+      "proof_seconds": 0.08816775000000021,
+      "seconds": 0.37679587500000267,
+      "slice_monomials": 24392,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        4,
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.15141633400000032,
+        "max_coeff": 1770794170187,
+        "min_coeff": -4720958003,
+        "quantum_bits": 62,
+        "scale": "55558481452051053272",
+        "scale_bits": 66,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.09667808299999692,
+      "leaves": 13,
+      "max_depth": 9,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 25,
+      "proof_seconds": 0.06930216599999994,
+      "seconds": 0.32040533300000007,
+      "slice_monomials": 16985,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        4,
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.15588079099999774,
+        "max_coeff": 1213650788331,
+        "min_coeff": -2884590239,
+        "quantum_bits": 62,
+        "scale": "226977464041431405784",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.11234266700000006,
+      "leaves": 14,
+      "max_depth": 10,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 27,
+      "proof_seconds": 0.07428300000000121,
+      "seconds": 0.34568120799999846,
+      "slice_monomials": 20894,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        4,
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1623677920000013,
+        "max_coeff": 875407522142,
+        "min_coeff": -1817475949,
+        "quantum_bits": 62,
+        "scale": "292200883229139169800",
+        "scale_bits": 68,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.1262437090000006,
+      "leaves": 17,
+      "max_depth": 12,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 33,
+      "proof_seconds": 0.09656358400000187,
+      "seconds": 0.38882829199999946,
+      "slice_monomials": 24090,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        5,
+        4,
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.1633595829999983,
+        "max_coeff": 685328328595,
+        "min_coeff": -4882007619,
+        "quantum_bits": 62,
+        "scale": "114844381537771096648",
+        "scale_bits": 67,
+        "shape": [
+          9,
+          8,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.13870112500000076,
+      "leaves": 32,
+      "max_depth": 16,
+      "max_rss_bytes": 162250752,
+      "method": "bernstein_recursive",
+      "nodes": 63,
+      "proof_seconds": 0.1896635840000016,
+      "seconds": 0.5026489169999984,
+      "slice_monomials": 25022,
+      "source_polynomial_released": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "t": 100000,
+  "total_positive": 7
+}

@@ -1,0 +1,15 @@
+=== C4 structure: r=5 cone polynomials at k=7 vs k=8 band ===
+  k=7 (462573/100000) poly X: 107654 monomials, multidegree (7, 6, 5, 4, 3, 6, 5, 4, 3, 2), controls 16,934,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): False
+  k=7 (462573/100000) poly Y: 432084 monomials, multidegree (8, 7, 6, 5, 4, 6, 5, 4, 3, 2), controls 38,102,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): True
+  k=7 (462573/100000) poly T: 377836 monomials, multidegree (7, 6, 5, 4, 3, 6, 5, 4, 3, 2), controls 16,934,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): False
+  k=8 band (454361/100000) poly X: 107654 monomials, multidegree (7, 6, 5, 4, 3, 6, 5, 4, 3, 2), controls 16,934,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): False
+  k=8 band (454361/100000) poly Y: 432084 monomials, multidegree (8, 7, 6, 5, 4, 6, 5, 4, 3, 2), controls 38,102,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): True
+  k=8 band (454361/100000) poly T: 377836 monomials, multidegree (7, 6, 5, 4, 3, 6, 5, 4, 3, 2), controls 16,934,400, matches known (8, 7, 6, 5, 4, 6, 5, 4, 3, 2): False
+
+  monomial supports identical across K_*: True
+  multidegrees identical across K_*:      True
+  controls per polynomial (X, Y, T): [16934400, 38102400, 16934400]
+
+  => the l=2 branch (j,r)=(2,5) at k=8 keeps the ten-axis structure;
+     only coefficients (K_*) and the low-atom elimination change.
+PASS c4_structure

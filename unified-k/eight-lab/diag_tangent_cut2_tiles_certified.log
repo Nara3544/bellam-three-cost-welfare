@@ -1,0 +1,6 @@
+RESOURCE thread_env=1 pid=60165
+TILE r=1/100000000 visited=7 certified=4 negative=0 undecided=0
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+  CERT depth=2 N=[+6.936e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.192e-08 width=1.896e-09
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+DONE mode=tiles elapsed=0.11s maxrss=18104320 bytes

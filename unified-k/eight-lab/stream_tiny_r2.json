@@ -1,0 +1,167 @@
+{
+  "base_degrees": [
+    6,
+    5,
+    4,
+    3
+  ],
+  "build_seconds": 0.004772083000000003,
+  "degrees": [
+    6,
+    5,
+    4,
+    3,
+    3
+  ],
+  "elapsed_seconds": 0.019530708,
+  "full_cube_pass": true,
+  "full_tensor_allocated": false,
+  "full_tensor_control_count_hypothetical": 3360,
+  "full_tensor_int64_bytes_hypothetical": 26880,
+  "guard_checks": 355,
+  "k": 454362,
+  "max_depth": 80,
+  "max_rss_bytes": 26755072,
+  "max_rss_limit_bytes": 2936012800,
+  "max_seconds": 120,
+  "monomials": 802,
+  "occupied_ratio_power_tuples": 4,
+  "r": 2,
+  "ratio_controls_attempted": 4,
+  "ratio_controls_total": 4,
+  "ratio_shape": [
+    4
+  ],
+  "scale_bits": 62,
+  "slice_int64_bytes": 6720,
+  "slice_results": [
+    {
+      "control": [
+        0
+      ],
+      "conversion": {
+        "conversion_seconds": 0.0008204160000000044,
+        "max_coeff": 2249750863933524,
+        "min_coeff": -93303221008980,
+        "quantum_bits": 62,
+        "scale": "1912770221139525000",
+        "scale_bits": 61,
+        "shape": [
+          7,
+          6,
+          5,
+          4
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0001754590000000028,
+      "leaves": 5,
+      "max_depth": 4,
+      "max_rss_bytes": 26673152,
+      "method": "bernstein_recursive",
+      "nodes": 9,
+      "proof_seconds": 0.0006320830000000055,
+      "seconds": 0.002937708000000004,
+      "slice_monomials": 189,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        1
+      ],
+      "conversion": {
+        "conversion_seconds": 0.0008501669999999989,
+        "max_coeff": 1183314598101021,
+        "min_coeff": -43167247377267,
+        "quantum_bits": 62,
+        "scale": "9091530824560125000",
+        "scale_bits": 63,
+        "shape": [
+          7,
+          6,
+          5,
+          4
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.00022887499999999644,
+      "leaves": 7,
+      "max_depth": 5,
+      "max_rss_bytes": 26705920,
+      "method": "bernstein_recursive",
+      "nodes": 13,
+      "proof_seconds": 0.0008650829999999957,
+      "seconds": 0.0029469579999999995,
+      "slice_monomials": 287,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        2
+      ],
+      "conversion": {
+        "conversion_seconds": 0.000793791000000002,
+        "max_coeff": 587087781038266,
+        "min_coeff": -18219346423571,
+        "quantum_bits": 62,
+        "scale": "15575898984045225000",
+        "scale_bits": 64,
+        "shape": [
+          7,
+          6,
+          5,
+          4
+        ]
+      },
+      "denominator": "3",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.00031566699999999864,
+      "leaves": 8,
+      "max_depth": 6,
+      "max_rss_bytes": 26722304,
+      "method": "bernstein_recursive",
+      "nodes": 15,
+      "proof_seconds": 0.0009836669999999936,
+      "seconds": 0.003002249999999998,
+      "slice_monomials": 345,
+      "status": "PASS"
+    },
+    {
+      "control": [
+        3
+      ],
+      "conversion": {
+        "conversion_seconds": 0.0008014590000000044,
+        "max_coeff": 320967921575551,
+        "min_coeff": -30255138486358,
+        "quantum_bits": 62,
+        "scale": "8938082111947200000",
+        "scale_bits": 63,
+        "shape": [
+          7,
+          6,
+          5,
+          4
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 0.0003045419999999979,
+      "leaves": 14,
+      "max_depth": 7,
+      "max_rss_bytes": 26755072,
+      "method": "bernstein_recursive",
+      "nodes": 27,
+      "proof_seconds": 0.0019355830000000046,
+      "seconds": 0.005098124999999995,
+      "slice_monomials": 349,
+      "source_polynomial_released": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "t": 100000,
+  "total_positive": 7
+}

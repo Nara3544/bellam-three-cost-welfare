@@ -1,0 +1,17 @@
+model built in 0.00s
+--- t=0.0853 center=[0.047487782661890424, 0.05962498034949439, 0.0689746869936144, 0.07583929028790683, 0.08102003694955934, 0.0854864830317058, 0.09161818181818182, 0.08328014717999523]
+               iso 1/550 order=2 remainder   floor=-5.037e-07 quad=+7.782e-10 err=5.044e-07 pd_fail=0 cheap=0/256 Qlo>0=True (0.5+22.0s)
+               iso 1/550 order=3 quad_nonpos floor=-7.714e-08 quad=-5.113e-08 err=2.601e-08 pd_fail=0 cheap=0/256 Qlo>0=True (2.2+25.7s)
+               iso 1/550 order=4 pd_fail     floor=-1.296e-07 quad=-1.281e-07 err=1.490e-09 pd_fail=3 cheap=0/256 Qlo>0=True (7.8+32.4s)
+               iso 1/550 order=5 pd_fail     floor=-3.993e-07 quad=-3.992e-07 err=7.090e-11 pd_fail=3 cheap=0/256 Qlo>0=True (24.6+47.1s)
+           prop rho=1/10 order=2 remainder   floor=-7.923e-10 quad=+7.782e-10 err=1.570e-09 pd_fail=0 cheap=0/256 Qlo>0=True (0.6+22.4s)
+           prop rho=1/10 order=3 quad_nonpos floor=-6.250e-11 quad=-4.877e-11 err=1.374e-11 pd_fail=0 cheap=0/256 Qlo>0=True (2.3+25.3s)
+           prop rho=1/10 order=4 quad_nonpos floor=-5.735e-11 quad=-5.726e-11 err=8.539e-14 pd_fail=0 cheap=0/256 Qlo>0=True (8.4+33.7s)
+           prop rho=1/10 order=5 quad_nonpos floor=-5.737e-11 quad=-5.737e-11 err=3.523e-16 pd_fail=0 cheap=0/256 Qlo>0=True (27.6+50.5s)
+            prop rho=1/5 order=2 remainder   floor=-1.196e-08 quad=+7.782e-10 err=1.274e-08 pd_fail=0 cheap=0/256 Qlo>0=True (0.5+22.6s)
+            prop rho=1/5 order=3 quad_nonpos floor=-1.612e-09 quad=-1.391e-09 err=2.215e-10 pd_fail=0 cheap=0/256 Qlo>0=True (2.3+25.2s)
+            prop rho=1/5 order=4 quad_nonpos floor=-1.457e-09 quad=-1.454e-09 err=2.746e-12 pd_fail=0 cheap=0/256 Qlo>0=True (8.4+33.1s)
+            prop rho=1/5 order=5 quad_nonpos floor=-1.456e-09 quad=-1.456e-09 err=2.262e-14 pd_fail=0 cheap=0/256 Qlo>0=True (27.3+50.5s)
+--- t=0.5000 center=[0.046942025, 0.05877379, 0.0678789, 0.074571355, 0.079658465, 0.083961725, 0.100460725, 0.083183595]
+               iso 1/550 order=2 quad_nonpos floor=-5.557e-07 quad=-8.753e-08 err=4.681e-07 pd_fail=0 cheap=0/256 Qlo>0=True (0.4+14.9s)
+               iso 1/550 order=3 pd_fail     floor=-1.134e-04 quad=-1.134e-04 err=2.427e-08 pd_fail=46 cheap=0/256 Qlo>0=True (1.7+17.0s)

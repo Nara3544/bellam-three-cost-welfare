@@ -1,0 +1,8 @@
+RESOURCE thread_env=1 pid=59836
+IDENTITY cap-20 rounded CENTER: PASS; residual=+1.201521485597e-06 error=2.322e-08 minT=+1.017e+00
+IDENTITY cap-20 full CENTER: PASS; residual=+1.172625071543e-06 error=2.344e-08 minT=+1.017e+00
+IDENTITY cap-20 increasing: PASS; residual=+1.954259954892e-01 error=1.389e-07 minT=+1.001e+00
+IDENTITY cap-20 decreasing: PASS; residual=+1.173368814991e-01 error=1.888e-06 minT=+1.003e+00
+IDENTITY cap-20 mixed: PASS; residual=+6.458274526202e-02 error=2.766e-07 minT=+1.003e+00
+EXACT-E0 center replay: PASS (zero tangent error)
+DONE mode=identity elapsed=0.41s maxrss=19464192KiB

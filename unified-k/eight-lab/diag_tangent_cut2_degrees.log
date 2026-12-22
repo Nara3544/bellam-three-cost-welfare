@@ -1,0 +1,4 @@
+RESOURCE thread_env=1 pid=59850
+DEGREE DAG nodes=1376 upper=(14, 14, 13, 11, 9, 7, 3, 15)
+DEGREE upper metrics: tensor=193,536,000 int64=1.442GiB guard=794991001396181990400 pass=False
+DONE mode=degrees elapsed=0.00s maxrss=17711104KiB

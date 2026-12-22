@@ -1,0 +1,66 @@
+{
+  "base_degrees": [
+    5,
+    3,
+    2
+  ],
+  "build_seconds": 0.0004691250000000008,
+  "degrees": [
+    5,
+    3,
+    2
+  ],
+  "elapsed_seconds": 0.0033020000000000063,
+  "full_cube_pass": true,
+  "full_tensor_allocated": false,
+  "full_tensor_control_count_hypothetical": 72,
+  "full_tensor_int64_bytes_hypothetical": 576,
+  "guard_checks": 71,
+  "k": 454362,
+  "max_depth": 80,
+  "max_rss_bytes": 25722880,
+  "max_rss_limit_bytes": 2936012800,
+  "max_seconds": 120,
+  "monomials": 33,
+  "occupied_ratio_power_tuples": 1,
+  "r": 1,
+  "ratio_controls_attempted": 1,
+  "ratio_controls_total": 1,
+  "ratio_shape": [],
+  "scale_bits": 62,
+  "slice_int64_bytes": 576,
+  "slice_results": [
+    {
+      "control": [],
+      "conversion": {
+        "conversion_seconds": 0.00016237499999999933,
+        "max_coeff": 11981134214401677,
+        "min_coeff": -2620283622062811,
+        "quantum_bits": 62,
+        "scale": "3169918365582226944",
+        "scale_bits": 62,
+        "shape": [
+          6,
+          4,
+          3
+        ]
+      },
+      "denominator": "1",
+      "full_cube_pass_contribution": true,
+      "generation_seconds": 1.1875000000001468e-05,
+      "leaves": 8,
+      "max_depth": 5,
+      "max_rss_bytes": 25722880,
+      "method": "bernstein_recursive",
+      "nodes": 15,
+      "proof_seconds": 0.0005355000000000013,
+      "seconds": 0.0026864170000000034,
+      "slice_monomials": 33,
+      "source_polynomial_released": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "t": 100000,
+  "total_positive": 7
+}

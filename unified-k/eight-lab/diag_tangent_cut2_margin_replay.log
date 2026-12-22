@@ -1,0 +1,4 @@
+RESOURCE thread_env=1 pid=60479
+MARGIN-REPLAY points=115 nonpositive=0 min_residual=+1.172583008839e-06 max_tangent_error=2.971e-08
+MARGIN-REPLAY best_index=72 cut2_residual=+1.196025882049e-06 true_residual=+2.513283620137e-06
+DONE mode=margin elapsed=2.98s maxrss=30244864 bytes

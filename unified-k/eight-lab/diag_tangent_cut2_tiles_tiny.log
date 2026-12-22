@@ -1,0 +1,17 @@
+RESOURCE thread_env=1 pid=60068
+TILE r=1/10000000 visited=16 certified=0 negative=0 undecided=12
+DONE mode=tiles elapsed=0.17s maxrss=18006016KiB
+RESOURCE thread_env=1 pid=60079
+TILE r=1/100000000 visited=7 certified=4 negative=0 undecided=0
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+  CERT depth=2 N=[+6.936e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.192e-08 width=1.896e-09
+  CERT depth=2 N=[+6.937e-11,+1.965e-09] Qlo=+8.467e-04 residual_lb=+8.193e-08 width=1.896e-09
+DONE mode=tiles elapsed=0.09s maxrss=18038784KiB
+RESOURCE thread_env=1 pid=60080
+TILE r=1/1000000000 visited=1 certified=1 negative=0 undecided=0
+  CERT depth=0 N=[+9.040e-10,+1.131e-09] Qlo=+8.467e-04 residual_lb=+1.068e-06 width=2.267e-10
+DONE mode=tiles elapsed=0.02s maxrss=18055168KiB
+RESOURCE thread_env=1 pid=60066
+TILE r=1/10000000000 visited=1 certified=1 negative=0 undecided=0
+  CERT depth=0 N=[+1.006e-09,+1.029e-09] Qlo=+8.467e-04 residual_lb=+1.188e-06 width=2.267e-11
+DONE mode=tiles elapsed=0.02s maxrss=18120704KiB

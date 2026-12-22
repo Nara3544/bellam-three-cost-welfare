@@ -1,0 +1,25 @@
+c=['119/2500', '299/5000', '173/2500', '761/10000', '813/10000', '429/5000', '449/5000', '833/10000']
+t_exit=400000/4690719 (0.085275)  max|Delta|=426429/20000000
+SAFETY t=0.085 tanFix=+1.148e-05 err=2.27e-08 cut2=+1.151e-05 true=+1.282e-05
+SAFETY t=0.250 tanFix=+9.027e-05 err=2.21e-08 cut2=+9.029e-05 true=+9.160e-05
+SAFETY t=0.500 tanFix=+3.594e-04 err=2.25e-08 cut2=+3.594e-04 true=+3.607e-04
+SAFETY t=0.750 tanFix=+8.107e-04 err=2.45e-08 cut2=+8.108e-04 true=+8.121e-04
+SAFETY t=1.000 tanFix=+1.447e-03 err=2.80e-08 cut2=+1.447e-03 true=+1.448e-03
+--- march eps=1/1048576 (9.54e-07)
+BOX 1: t_c=0.1253 rho=0.0500 order=2 floor=+2.135e-09 claim=[0.0753,0.1753] thickness=9.54e-07 Qlo=8.10e-04 Nlo=-1.85e-05
+BOX 2: t_c=0.2753 rho=0.1000 order=2 floor=+1.083e-08 claim=[0.1753,0.3753] thickness=9.54e-07 Qlo=7.69e-04 Nlo=-3.58e-05
+BOX 3: t_c=0.5753 rho=0.2000 order=2 floor=+3.881e-08 claim=[0.3753,0.7753] thickness=9.54e-07 Qlo=6.94e-04 Nlo=-6.77e-05
+BOX 4: t_c=0.9753 rho=0.2000 order=2 floor=+4.036e-07 claim=[0.7753,1.0000] thickness=9.54e-07 Qlo=6.26e-04 Nlo=-6.09e-05
+--- march eps=1/10000 (1.00e-04)
+BOX 1: t_c=0.1086 rho=0.0333 order=2 floor=+1.996e-09 claim=[0.0753,0.1419] thickness=1.00e-04 Qlo=8.02e-04 Nlo=-2.37e-05
+BOX 2: t_c=0.2086 rho=0.0667 order=2 floor=+6.785e-09 claim=[0.1419,0.2753] thickness=1.00e-04 Qlo=7.75e-04 Nlo=-3.55e-05
+BOX 3: t_c=0.4253 rho=0.1500 order=2 floor=+9.607e-09 claim=[0.2753,0.5753] thickness=1.00e-04 Qlo=7.18e-04 Nlo=-6.36e-05
+BOX 4: t_c=0.7753 rho=0.2000 order=2 floor=+1.708e-07 claim=[0.5753,0.9753] thickness=1.00e-04 Qlo=6.47e-04 Nlo=-7.50e-05
+BOX 5: t_c=1.0000 rho=0.2000 order=2 floor=+3.776e-07 claim=[0.9753,1.0000] thickness=1.41e-04 Qlo=6.10e-04 Nlo=-7.06e-05
+PD-LOSS bisect: PD holds at t<=0.910330, fails at t>=0.910330
+DIAG t=0.085 rho=0.1: certified=False orders=[2, 3, 4, 5] last=quad_nonpos floor=-5.997170446589906e-11
+DIAG t=0.250 rho=0.1: certified=True orders=[2] last=pass floor=2.9781437647318267e-09
+DIAG t=0.500 rho=0.1: certified=True orders=[2] last=pass floor=1.3585885194104388e-07
+DIAG t=0.750 rho=0.1: certified=True orders=[2] last=pass floor=3.756887796279422e-07
+DIAG t=1.000 rho=0.1: certified=True orders=[2] last=pass floor=6.984099238653942e-07
+DONE cover elapsed=243.97s

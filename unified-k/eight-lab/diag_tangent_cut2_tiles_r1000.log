@@ -1,0 +1,3 @@
+RESOURCE thread_env=1 pid=59944
+TILE r=1/1000 visited=64 certified=0 negative=0 undecided=35
+DONE mode=tiles elapsed=0.61s maxrss=18186240KiB

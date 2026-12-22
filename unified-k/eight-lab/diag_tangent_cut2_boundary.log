@@ -1,0 +1,28 @@
+RESOURCE thread_env=1 pid=59895
+FACE moderate-s=0: N + (+8.829329e-04), Q 0
+FACE moderate-s=1/2: N + (+3.833428e+02), Q +
+FACE moderate-s=1: N + (+4.509700e+04), Q +
+FACE a1=0,s=1/2: N + (+2.436071e+02), Q +
+FACE a1=1,s=1/2: N + (+3.129704e+05), Q +
+FACE a2=0,s=1/2: N + (+1.850631e+02), Q +
+FACE a2=1,s=1/2: N + (+7.610764e+04), Q +
+FACE a3=0,s=1/2: N + (+1.655378e+02), Q +
+FACE a3=1,s=1/2: N + (+2.084907e+04), Q +
+FACE a4=0,s=1/2: N + (+1.697404e+02), Q +
+FACE a4=1,s=1/2: N + (+6.812991e+03), Q +
+FACE a5=0,s=1/2: N + (+1.934989e+02), Q +
+FACE a5=1,s=1/2: N + (+2.690728e+03), Q +
+FACE a6=0,s=1/2: N + (+2.383117e+02), Q +
+FACE a6=1,s=1/2: N + (+1.273229e+03), Q +
+FACE a7=0,s=1/2: N + (+2.567199e+02), Q +
+FACE a7=1,s=1/2: N + (+9.340139e+02), Q +
+FACE all-a=0,s=0: N 0 (+0.000000e+00), Q 0
+FACE all-a=1,s=0: N + (+3.896381e+09), Q 0
+FACE alternating,s=0: N 0 (+0.000000e+00), Q 0
+FACE all-a=0,s=1/2: N + (+1.101001e+01), Q +
+FACE all-a=1,s=1/2: N + (+9.708816e+07), Q +
+FACE alternating,s=1/2: N + (+1.617150e+05), Q +
+FACE all-a=0,s=1: N + (+4.509700e+04), Q +
+FACE all-a=1,s=1: N + (+4.509700e+04), Q +
+FACE alternating,s=1: N + (+4.509700e+04), Q +
+DONE mode=boundary elapsed=0.04s maxrss=17711104KiB
