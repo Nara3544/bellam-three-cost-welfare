@@ -1,0 +1,36 @@
+{
+ "k0": "33/200",
+ "LB_fixed_floor": 7739292,
+ "rhs": 7543903,
+ "shortfall": 195389,
+ "checks": {
+  "V1_brute_force_gap_grid": {
+   "passed": true,
+   "cells_checked": 40,
+   "k0": "33/200",
+   "max_brute_minus_lower_fixed": 8.631104719825089e-10,
+   "max_upper_minus_brute_fixed": 8.640199666842818e-10
+  },
+  "V2_weak_duality_chain": {
+   "passed": true,
+   "random_weight_vectors": 200,
+   "lb_float": 7739292.804172039,
+   "LB_exact_floor": 7739292,
+   "min_margin_blend_minus_lb": 364662.6183440378,
+   "lp_weights_max": 7735217.956358406,
+   "nsub16_lb_float": 7735117.14927829,
+   "lp_weights_max_minus_nsub16_lb": 100.80708011612296
+  },
+  "V3_cell_groups": {
+   "passed": true,
+   "opt_sum": 1114876,
+   "slope_sum": 6779381,
+   "disjoint": true
+  },
+  "V4_float_mirror_vs_exact": {
+   "passed": true,
+   "sample": 30,
+   "worst_rel_err": 2.1973256190528733e-12
+  }
+ }
+}

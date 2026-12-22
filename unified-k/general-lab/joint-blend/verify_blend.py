@@ -77,6 +77,9 @@ def main():
         for n in range(2001):
             g = C * n / 2000
             brute = max(brute, min(T * g, H) - B * g / (P - g))
+        # The maximum can sit at the kink T*g = H, which a uniform grid misses.
+        g = min(H / T, C) if T > 0 else 0.0
+        brute = max(brute, min(T * g, H) - B * g / (P - g))
         brute_fixed = brute * W * diag.UF
         lo_fixed = lo * U / jc.SCALE
         hi_fixed = hi * U / jc.SCALE
@@ -123,13 +126,18 @@ def main():
     env16 = diag.envelopes(bf, 16)
     C16 = diag.C_matrix(bf, env16, kgrid)
     vals = (wlp[:, None] * S[:, None] + (1 - wlp)[:, None] * C16).sum(axis=0)
-    assert vals.max() >= lb_float - 1e-6
+    # Refinement lowers C, so the 16-subcell blend must be compared with the
+    # 16-subcell lower bound, not with the 1-subcell one.
+    lb16 = float(np.minimum(S, diag.C_matrix(bf, env16, kappas)[:, 0]).sum())
+    assert vals.max() >= lb16 - 1e-6
+    assert lb16 > RHS
     checks["V2_weak_duality_chain"] = {
         "passed": True, "random_weight_vectors": 200,
         "lb_float": lb_float, "LB_exact_floor": LB,
         "min_margin_blend_minus_lb": worst_margin,
         "lp_weights_max": float(vals.max()),
-        "lp_weights_max_minus_lb": float(vals.max() - lb_float),
+        "nsub16_lb_float": lb16,
+        "lp_weights_max_minus_nsub16_lb": float(vals.max() - lb16),
     }
 
     # V3: inherited bounds and disjoint groups
