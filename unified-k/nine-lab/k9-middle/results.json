@@ -1,0 +1,252 @@
+{
+ "statement": "D_Kw > 0 or capture on every candidate box, a8 in [0.045, 0.300]",
+ "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896",
+ "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+ "machine": "arm64",
+ "pieces": [
+  {
+   "slab_1e-4": [
+    450,
+    700
+   ],
+   "exit": 0,
+   "output": "PASS 450 700 geometry 0 value 1427 capture 144 contractions 22 splits 1570 depth 17",
+   "seconds": 3.5,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    700,
+    800
+   ],
+   "exit": 0,
+   "output": "PASS 700 800 geometry 0 value 5614 capture 703 contractions 0 splits 6316 depth 22",
+   "seconds": 13.8,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    800,
+    850
+   ],
+   "exit": 0,
+   "output": "PASS 800 850 geometry 0 value 7334 capture 914 contractions 0 splits 8247 depth 24",
+   "seconds": 17.9,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    850,
+    900
+   ],
+   "exit": 0,
+   "output": "PASS 850 900 geometry 0 value 10807 capture 1512 contractions 0 splits 12318 depth 25",
+   "seconds": 26.1,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    900,
+    950
+   ],
+   "exit": 0,
+   "output": "PASS 900 950 geometry 0 value 13570 capture 1478 contractions 0 splits 15047 depth 25",
+   "seconds": 33.0,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    950,
+    1000
+   ],
+   "exit": 0,
+   "output": "PASS 950 1000 geometry 0 value 17090 capture 2056 contractions 0 splits 19145 depth 26",
+   "seconds": 42.4,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    1000,
+    1100
+   ],
+   "exit": 0,
+   "output": "PASS 1000 1100 geometry 0 value 35720 capture 4455 contractions 0 splits 40174 depth 28",
+   "seconds": 93.1,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    1100,
+    1250
+   ],
+   "exit": 0,
+   "output": "PASS 1100 1250 geometry 0 value 85286 capture 0 contractions 122 splits 85285 depth 33",
+   "seconds": 229.8,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    1250,
+    1500
+   ],
+   "exit": 0,
+   "output": "PASS 1250 1500 geometry 48 value 50921 capture 0 contractions 7253 splits 50968 depth 31",
+   "seconds": 140.8,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    1500,
+    2000
+   ],
+   "exit": 0,
+   "output": "PASS 1500 2000 geometry 227 value 54510 capture 0 contractions 12032 splits 54736 depth 37",
+   "seconds": 174.9,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    2000,
+    2480
+   ],
+   "exit": 0,
+   "output": "PASS 2000 2480 geometry 367 value 31627 capture 0 contractions 7496 splits 31993 depth 42",
+   "seconds": 107.4,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  },
+  {
+   "slab_1e-4": [
+    2480,
+    3000
+   ],
+   "exit": 0,
+   "output": "PASS 2480 3000 geometry 524 value 21658 capture 0 contractions 4572 splits 22181 depth 43",
+   "seconds": 58.2,
+   "source_sha256": "1b90cb5923b845c347b2bf385d711b0e8d9460a25e626f844f45aca9c1059896"
+  }
+ ],
+ "tests": [
+  {
+   "command": "test_exact.py --leaves",
+   "exit": 0,
+   "output": [
+    "PASS model: 720 exact points inside Taylor enclosures (0 boxes refused by the reciprocal guard); min slack 4.06e-10",
+    "PASS quadratic lemmas: 150 models, 42 proved positive, 120 emptied by the ellipsoid, 4544 sublevel points all inside the contracted box",
+    "PASS leaves a8 in [900,950]/10^4: 135 excluded leaves, 810 exact points all D>0 (min 0.00763)",
+    "PASS leaves a8 in [450,700]/10^4: 71 excluded leaves, 426 exact points all D>0 (min 0.00884)"
+   ],
+   "seconds": 67.2
+  }
+ ],
+ "controls": [
+  {
+   "args": [
+    "900",
+    "1000",
+    "--cap",
+    "46000"
+   ],
+   "meaning": "comparison odds far above the minimum",
+   "exit": 1,
+   "head": "UNRESOLVED split 1046 depth 300",
+   "seconds": 2.2
+  },
+  {
+   "args": [
+    "700",
+    "850",
+    "--no-capture",
+    "--max-split",
+    "40000"
+   ],
+   "meaning": "root slab without the capture theorem",
+   "exit": 1,
+   "head": "UNRESOLVED split 40000 depth 29",
+   "seconds": 90.8
+  }
+ ],
+ "inherited": [
+  {
+   "file": "local-capture-wide/verify_nine_capture.cpp",
+   "sha256": "fd4347aea07bc10540bb0231437eee2df6e6508972465aed18e204b9d0fdbdd9",
+   "exit": 0,
+   "tail": [
+    "PASS radius 1/32 24,0,1889,1912,282,18"
+   ],
+   "seconds": 172.6
+  },
+  {
+   "file": "ordered-candidate/verify_k9_shape.cpp",
+   "sha256": "dafec657559c646bb86e8986b75db98a32893a368eb8239ad9f5fadc92bb2e36",
+   "exit": 0,
+   "tail": [
+    "PASS 1 2051 reject 860 by 8,94,758 keep 166 split 1025 depth 29",
+    "PASS 2 5537 reject 1936 by 12,459,1465 keep 833 split 2768 depth 28",
+    "PASS 3 5443 reject 2452 by 12,281,2159 keep 270 split 2721 depth 20"
+   ],
+   "seconds": 0.5
+  },
+  {
+   "file": "ordered-candidate/verify_k9_first_floor.cpp",
+   "sha256": "2df943ae38187842e070a5ff37c4c92c98033680cb5f34e05092715845ee5b43",
+   "exit": 0,
+   "tail": [
+    "PASS activation 2 scalar 363 face 1081 splits 1445 depth 19"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "file": "ordered-candidate/verify_nine_middle_curvature.cpp",
+   "sha256": "c81001c85499921c7d144390b8d1a4492a41189fda83a2df8e6c4399f502e65d",
+   "exit": 0,
+   "tail": [
+    "splits 50000",
+    "PASS domain 65 activation 5033 tiny 512 positive 64299 splits 69908 max depth 58"
+   ],
+   "seconds": 0.8
+  },
+  {
+   "file": "local-sharp/verify_nine_local.py",
+   "sha256": "874cc0da8e4eb34fe5236c3528eceee7647eb4e38064e7313a16eaa806eb80af",
+   "exit": 0,
+   "tail": [
+    "PASS local welfare interval 8175668239069014854613409629559547932914478684938624341724290736013254 8175668239069014854613409629559547932914478684938624341724290736013255 over 10000000000000000000000000000000000000000000000000000000000000000000000",
+    "PASS explicit rational center beats prior verified rational upper witness",
+    "PASS nine-cost local and feasible upper; NOT global optimum"
+   ],
+   "seconds": 3.8
+  },
+  {
+   "file": "local-sharp/verify_nine_witness_fraction.py",
+   "sha256": "4b03a36f1bfc1dc2be43d65e2a84c513b96b04c95a87e58f9dd9080604cbfede",
+   "exit": 0,
+   "tail": [
+    "PASS independent exact price-coordinate global feasibility and strict upper witness improvement",
+    "PASS exact feasible witness improvement > 1/10^15"
+   ],
+   "seconds": 0.7
+  },
+  {
+   "file": "ordered-candidate/verify_k9_diagonal_scalar.py",
+   "sha256": "dbad56b9634fa8bedfd208e6a7e33b3168bc689440ec576af249cc784fee8667",
+   "exit": 0,
+   "tail": [
+    "PASS a_i < 37/100, 31/2000 < r < 2/5",
+    "PASS diagonal flow gate 12577 A 181/512 203/256",
+    "PASS a_i < 3/10, 19/1000 < r <= 117/512"
+   ],
+   "seconds": 4.1
+  },
+  {
+   "file": "ordered-candidate/verify_general_adjacent.py",
+   "sha256": "1e7e2277888f7969b7fd981db7bf00efc2ee4a3f6ced44f473e4f9e82bee891d",
+   "exit": 0,
+   "tail": [
+    "PASS exact arbitrary upper-interface points 480 and root-score swaps 120"
+   ],
+   "seconds": 21.8
+  }
+ ],
+ "total_splits": 347980,
+ "status": "PASS"
+}

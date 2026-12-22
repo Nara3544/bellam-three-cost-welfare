@@ -18,7 +18,7 @@ Decimals summarize the theorems; the linked proofs define the exact constants. T
 
 **What this resolves about Conjecture 8.** The proposed value $\rho_3$ is the welfare guarantee for three costs. For every finite $k \ge 4$, the proposed value $\rho_k$ is [strictly above the welfare guarantee](ALL-K.md). For general distributions the welfare guarantee equals $\rho^*$, the value of the example in [Theorem 5 and Section 5](https://arxiv.org/html/2612.03036v2#S5). Refuting the proposed finite benchmark does not, by itself, determine its replacement.
 
-**What remains open here.** The individual sharp finite values for $k\ge9$ remain open. The [nine-cost work](unified-k/nine-lab/README.md) has a rigorous feasible upper bound and necessary conditions, but no matching sharp global lower bound. The [strict diagonal ordering theorem](continuous/general-adjacent/full-finite-order/README.md) covers every $k\ge8$ within that family; it does not settle unrestricted reduction or the minimizing value for larger sizes.
+**What remains open here.** The individual sharp finite values for $k\ge9$ remain open. The [nine-cost work](unified-k/nine-lab/README.md) has a rigorous feasible upper bound, necessary conditions, and a computer-assisted identification of the global minimum within the diagonal family, but no matching unrestricted lower bound. The [strict diagonal ordering theorem](continuous/general-adjacent/full-finite-order/README.md) covers every $k\ge8$ within that family; it does not settle unrestricted reduction or the minimizing value for larger sizes.
 
 ## What is being measured?
 
