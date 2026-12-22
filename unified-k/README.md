@@ -9,13 +9,14 @@ The question is whether the unrestricted sharp welfare guarantee $\gamma_k$ equa
 | $\gamma_k=\tau_D^{(k)}$ through eight costs | Proved under the stated audited computer-assisted chain | [Exact eight-cost result](eight-lab/order-split-witness-cap/README.md); [earlier results](../README.md) |
 | Individual values at nine and more costs | Open, apart from upper bounds and eventual structure | [Nine-cost status](nine-lab/README.md) |
 | Strictly increasing positive-rank hazards and masses of minimizing diagonals for every $k\ge8$ | Proved, within the diagonal family only | [Count-independent theorem](../continuous/general-adjacent/full-finite-order/README.md) |
+| Exclusion of a first strict high-profit drop for fully active finite candidates | All 30 arithmetic slices passed; conditional on the listed analytic inputs | [Replay, source and scope](all-finite-active-replay/ORDER_SPLIT_ALL_FINITE.md) |
 | Unrestricted extremizers are eventually staircases | Proved for sufficiently large $k$; no effective starting integer for the full result | [Eventual theorem](../continuous/rate/THEOREM.md) |
 | $\gamma_k=\tau_D^{(k)}$ for every finite $k$ | Open | Remaining gaps below |
 
 ## Proof architecture
 
 1. **Finite reduction:** [prefix reduction and conditioning](prover/PREFIX_REDUCTION.md), [canonical threshold tree and telescoping](prover/DIAGONAL_TELESCOPING.md).
-2. **Unrestricted structure:** rule out inactive positive ranks, bypasses and strict profit drops. At eight costs this is complete through the verified witness cap. At nine costs the [inactive transfer](nine-lab/general-inactive-transfer/README.md) and [five-live transfer](nine-lab/five-live-transfer/README.md) rule out three or more inactive positive ranks; one and two inactive cases remain open.
+2. **Unrestricted structure:** rule out inactive positive ranks, bypasses and strict profit drops. At eight costs this is complete through the verified witness cap. At nine costs the [inactive transfer](nine-lab/general-inactive-transfer/README.md) and [five-live transfer](nine-lab/five-live-transfer/README.md) rule out three or more inactive positive ranks; the [one-inactive proof](nine-lab/one-inactive/K9_ONE_INACTIVE.md) excludes the singleton case, leaving exactly two inactive ranks open.
 3. **Diagonal structure:** [strict order for every $k\ge8$](../continuous/general-adjacent/full-finite-order/README.md), [first-hazard projection](../continuous/first-projection/FIRST_PROJECTION.md), and [compatible endpoint projection](../continuous/compatible-projection/JOINT_FIRST_TOP.md). The last projection is conditional on its stated chambers.
 4. **Exact minimization:** the full diagonal minimization has been certified at eight costs; at nine costs the [diagonal value cover](nine-lab/k9-middle/README.md) identifies the global diagonal minimizer with the [isolated local root](nine-lab/local-sharp/NINE_LOCAL.md), relative to its listed inputs. This is not the unrestricted value.
 

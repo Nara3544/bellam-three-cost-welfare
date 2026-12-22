@@ -14,12 +14,13 @@ The global minimum within the true diagonal threshold-tree family is now identif
 | [Diagonal exterior closed](k9-middle/README.md) | Covers all $a_8\in[0.045,0.300]$: every global minimizing nine-cost diagonal is the isolated stationary root. Supersedes the remaining range in the previous row. Relative to its listed inputs; AI review only. |
 | [Inactive transfer](general-inactive-transfer/README.md) | For an attaining normalized unrestricted adverse pair, four to seven inactive positive ranks are excluded; eight inactive ranks give zero score. |
 | [Five-live transfer](five-live-transfer/README.md) | Excludes exactly three inactive positive ranks; combined with the earlier transfer, every minimizing nine-cost seller has at least six live positive ranks. |
+| [One-inactive exclusion](one-inactive/K9_ONE_INACTIVE.md) | Rules out exactly one inactive positive rank. Two inactive ranks remain open. |
 | [Inactive mass floors](../../continuous/general-inactive-collapse/README.md) | Additional rigorous necessary constraints on the remaining inactive cases. |
 | [Compatible first/top projection](../../continuous/compatible-projection/JOINT_FIRST_TOP.md) | Strong convexity on specified two-coordinate sections; not global minimization. |
 
 ## What remains to prove
 
-- Exclude all remaining inactive configurations (one or two inactive positive ranks).
+- Exclude all remaining inactive configurations (exactly two inactive positive ranks).
 - Establish the remaining unrestricted active-to-diagonal reduction at the relevant cap.
 
 A local root, an upper bound, or a partial candidate exclusion must not be described as the sharp unrestricted guarantee. Refer to each proof and associated audit for its precise conditions and replay commands.
