@@ -1,0 +1,961 @@
+{
+  "build": [
+    {
+      "command": "clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -DDIRECTED_REPLAY verify.cpp -o '<tmp>/verify'",
+      "elapsed_seconds": 1.0364180420001503,
+      "exit_code": 0,
+      "json": [],
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "command": "clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -DDIRECTED_REPLAY direct_point.cpp -o '<tmp>/direct_point'",
+      "elapsed_seconds": 0.2685174159996677,
+      "exit_code": 0,
+      "json": [],
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "command": "clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -DDIRECTED_REPLAY random_check.cpp -o '<tmp>/random_check'",
+      "elapsed_seconds": 0.8322220830013976,
+      "exit_code": 0,
+      "json": [],
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "command": "clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -DDIRECTED_REPLAY cover.cpp -o '<tmp>/cover'",
+      "elapsed_seconds": 0.746035167001537,
+      "exit_code": 0,
+      "json": [],
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "command": "clang++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -DDIRECTED_REPLAY loss_path.cpp -o '<tmp>/loss_path'",
+      "elapsed_seconds": 0.5913130410044687,
+      "exit_code": 0,
+      "json": [],
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "case": {
+    "N": 6,
+    "T": "448146/100000",
+    "j": 2,
+    "k": 9
+  },
+  "commands": {
+    "boundary_dp": [
+      {
+        "boundary": {
+          "m": 0.32,
+          "t": 1.05
+        },
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.05 1.05 --q 0.5943165401508038 0.5943165401508038 --m 0.32 0.32 --np 16 --nx 16 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 0.4206177919986658,
+        "exit_code": 0,
+        "json": [
+          {
+            "bound": 0.9868600370555721,
+            "bound_below_1": true,
+            "cap_nodes": 9,
+            "exit_code": 0,
+            "float_nodes": 357926,
+            "floating_root": 0.8811764551123155,
+            "mode": "point-state-majorant-pl",
+            "np": 16,
+            "nx": 16,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.3199999999999999,
+            "rigorous_nodes": 20939,
+            "safe": true,
+            "states": 12241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.88117645511231546,\"bound\":0.98686003705557213,\"bound_below_1\":true,\"float_nodes\":357926,\"rigorous_nodes\":20939,\"states\":12241,\"np\":16,\"nx\":16,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.3199999999999999,\"exit_code\":0}\n"
+      },
+      {
+        "boundary": {
+          "m": 0.3,
+          "t": 1.0
+        },
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.0 1.0 --q 0.5943165401508038 0.5943165401508038 --m 0.3 0.3 --np 16 --nx 16 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 0.41938324999500765,
+        "exit_code": 0,
+        "json": [
+          {
+            "bound": 0.9991349004067682,
+            "bound_below_1": true,
+            "cap_nodes": 9,
+            "exit_code": 0,
+            "float_nodes": 357926,
+            "floating_root": 0.896332027549996,
+            "mode": "point-state-majorant-pl",
+            "np": 16,
+            "nx": 16,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.2999999999999999,
+            "rigorous_nodes": 20939,
+            "safe": true,
+            "states": 12241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.89633202754999597,\"bound\":0.99913490040676822,\"bound_below_1\":true,\"float_nodes\":357926,\"rigorous_nodes\":20939,\"states\":12241,\"np\":16,\"nx\":16,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.29999999999999988,\"exit_code\":0}\n"
+      }
+    ],
+    "cover_shards": [
+      {
+        "command": "'<tmp>/cover' --max-nodes 50 --np 6 --nx 6 --shards 4 --shard 0",
+        "elapsed_seconds": 1.9233402910031145,
+        "exit_code": 2,
+        "json": [
+          {
+            "below_1_experimental": 0,
+            "budget_exhausted": true,
+            "cap_refine": 1,
+            "dp_nodes": 104750,
+            "elapsed_seconds": 1.633416333,
+            "fatal_unresolved": false,
+            "np": 6,
+            "nx": 6,
+            "proof_status": "incomplete_experimental_cover",
+            "pruned": 12,
+            "reach_nodes": 1205853,
+            "shard": 0,
+            "shards": 4,
+            "unresolved": 0,
+            "visited": 51,
+            "y_sub": 1
+          }
+        ],
+        "proof_status": "incomplete_experimental_cover",
+        "stderr": "",
+        "stdout": "{\"shard\":0,\"shards\":4,\"proof_status\":\"incomplete_experimental_cover\",\"visited\":51,\"pruned\":12,\"below_1_experimental\":0,\"unresolved\":0,\"dp_nodes\":104750,\"reach_nodes\":1205853,\"budget_exhausted\":true,\"fatal_unresolved\":false,\"elapsed_seconds\":1.633416333,\"np\":6,\"nx\":6,\"cap_refine\":1,\"y_sub\":1}\n"
+      },
+      {
+        "command": "'<tmp>/cover' --max-nodes 50 --np 6 --nx 6 --shards 4 --shard 1",
+        "elapsed_seconds": 2.3195260830034385,
+        "exit_code": 2,
+        "json": [
+          {
+            "below_1_experimental": 0,
+            "budget_exhausted": true,
+            "cap_refine": 1,
+            "dp_nodes": 144493,
+            "elapsed_seconds": 2.315962,
+            "fatal_unresolved": false,
+            "np": 6,
+            "nx": 6,
+            "proof_status": "incomplete_experimental_cover",
+            "pruned": 12,
+            "reach_nodes": 1658630,
+            "shard": 1,
+            "shards": 4,
+            "unresolved": 0,
+            "visited": 51,
+            "y_sub": 1
+          }
+        ],
+        "proof_status": "incomplete_experimental_cover",
+        "stderr": "",
+        "stdout": "{\"shard\":1,\"shards\":4,\"proof_status\":\"incomplete_experimental_cover\",\"visited\":51,\"pruned\":12,\"below_1_experimental\":0,\"unresolved\":0,\"dp_nodes\":144493,\"reach_nodes\":1658630,\"budget_exhausted\":true,\"fatal_unresolved\":false,\"elapsed_seconds\":2.3159619999999999,\"np\":6,\"nx\":6,\"cap_refine\":1,\"y_sub\":1}\n"
+      },
+      {
+        "command": "'<tmp>/cover' --max-nodes 50 --np 6 --nx 6 --shards 4 --shard 2",
+        "elapsed_seconds": 2.88775779199932,
+        "exit_code": 2,
+        "json": [
+          {
+            "below_1_experimental": 10,
+            "budget_exhausted": true,
+            "cap_refine": 1,
+            "dp_nodes": 180128,
+            "elapsed_seconds": 2.882760917,
+            "fatal_unresolved": false,
+            "np": 6,
+            "nx": 6,
+            "proof_status": "incomplete_experimental_cover",
+            "pruned": 6,
+            "reach_nodes": 2093400,
+            "shard": 2,
+            "shards": 4,
+            "unresolved": 0,
+            "visited": 51,
+            "y_sub": 1
+          }
+        ],
+        "proof_status": "incomplete_experimental_cover",
+        "stderr": "",
+        "stdout": "{\"shard\":2,\"shards\":4,\"proof_status\":\"incomplete_experimental_cover\",\"visited\":51,\"pruned\":6,\"below_1_experimental\":10,\"unresolved\":0,\"dp_nodes\":180128,\"reach_nodes\":2093400,\"budget_exhausted\":true,\"fatal_unresolved\":false,\"elapsed_seconds\":2.8827609170000001,\"np\":6,\"nx\":6,\"cap_refine\":1,\"y_sub\":1}\n"
+      },
+      {
+        "command": "'<tmp>/cover' --max-nodes 50 --np 6 --nx 6 --shards 4 --shard 3",
+        "elapsed_seconds": 2.217369124999095,
+        "exit_code": 2,
+        "json": [
+          {
+            "below_1_experimental": 1,
+            "budget_exhausted": true,
+            "cap_refine": 1,
+            "dp_nodes": 139680,
+            "elapsed_seconds": 2.213860667,
+            "fatal_unresolved": false,
+            "np": 6,
+            "nx": 6,
+            "proof_status": "incomplete_experimental_cover",
+            "pruned": 19,
+            "reach_nodes": 1517760,
+            "shard": 3,
+            "shards": 4,
+            "unresolved": 0,
+            "visited": 51,
+            "y_sub": 1
+          }
+        ],
+        "proof_status": "incomplete_experimental_cover",
+        "stderr": "",
+        "stdout": "{\"shard\":3,\"shards\":4,\"proof_status\":\"incomplete_experimental_cover\",\"visited\":51,\"pruned\":19,\"below_1_experimental\":1,\"unresolved\":0,\"dp_nodes\":139680,\"reach_nodes\":1517760,\"budget_exhausted\":true,\"fatal_unresolved\":false,\"elapsed_seconds\":2.2138606670000001,\"np\":6,\"nx\":6,\"cap_refine\":1,\"y_sub\":1}\n"
+      }
+    ],
+    "direct_point": {
+      "command": "'<tmp>/direct_point' 0.0001 0.00001 0.000001",
+      "elapsed_seconds": 0.1525797499998589,
+      "exit_code": 0,
+      "json": [
+        {
+          "F_hi": 0.9730261816252431,
+          "F_lo": 0.9698256749352182,
+          "certified": true,
+          "eps": 0.0001,
+          "guaranteed_admissible": true
+        },
+        {
+          "F_hi": 0.9715848172387808,
+          "F_lo": 0.9712647667304461,
+          "certified": true,
+          "eps": 1e-05,
+          "guaranteed_admissible": true
+        },
+        {
+          "F_hi": 0.9714407831470119,
+          "F_lo": 0.9714087780963151,
+          "certified": true,
+          "eps": 1e-06,
+          "guaranteed_admissible": true
+        }
+      ],
+      "stderr": "",
+      "stdout": "{\"eps\":0.0001,\"guaranteed_admissible\":true,\"F_lo\":0.96982567493521821,\"F_hi\":0.97302618162524313,\"certified\":true}\n{\"eps\":1.0000000000000001e-05,\"guaranteed_admissible\":true,\"F_lo\":0.97126476673044615,\"F_hi\":0.97158481723878076,\"certified\":true}\n{\"eps\":9.9999999999999995e-07,\"guaranteed_admissible\":true,\"F_lo\":0.9714087780963151,\"F_hi\":0.97144078314701188,\"certified\":true}\n"
+    },
+    "dp_grid_table": [
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 8 --nx 8 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 0.08544887499738252,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 8,
+          "nx": 8,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.1259504911416225,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 48463,
+            "floating_root": 1.034800796793778,
+            "mode": "point-state-majorant-pl",
+            "np": 8,
+            "nx": 8,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 5363,
+            "safe": true,
+            "states": 3241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":1.034800796793778,\"bound\":1.1259504911416225,\"bound_below_1\":false,\"float_nodes\":48463,\"rigorous_nodes\":5363,\"states\":3241,\"np\":8,\"nx\":8,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 16 --nx 16 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 0.38737554099498084,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 16,
+          "nx": 16,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.0603963335456241,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 357926,
+            "floating_root": 0.9720483374544282,
+            "mode": "point-state-majorant-pl",
+            "np": 16,
+            "nx": 16,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 20939,
+            "safe": true,
+            "states": 12241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.9720483374544282,\"bound\":1.0603963335456241,\"bound_below_1\":false,\"float_nodes\":357926,\"rigorous_nodes\":20939,\"states\":12241,\"np\":16,\"nx\":16,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 32 --nx 32 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 2.090442292006628,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 32,
+          "nx": 32,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.0471018208297185,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 2736047,
+            "floating_root": 0.9735372714452275,
+            "mode": "point-state-majorant-pl",
+            "np": 32,
+            "nx": 32,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 96236,
+            "safe": true,
+            "states": 47521,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.9735372714452275,\"bound\":1.0471018208297185,\"bound_below_1\":false,\"float_nodes\":2736047,\"rigorous_nodes\":96236,\"states\":47521,\"np\":32,\"nx\":32,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 32 --nx 32 --cap-refine 2 --y-sub 2",
+        "elapsed_seconds": 16.133723749997444,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 2,
+          "np": 32,
+          "nx": 32,
+          "y_sub": 2
+        },
+        "json": [
+          {
+            "bound": 1.0309254016170841,
+            "bound_below_1": false,
+            "cap_nodes": 17,
+            "exit_code": 1,
+            "float_nodes": 20623062,
+            "floating_root": 0.9758513219183023,
+            "mode": "point-state-majorant-pl",
+            "np": 32,
+            "nx": 32,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 763662,
+            "safe": true,
+            "states": 89761,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.97585132191830226,\"bound\":1.0309254016170841,\"bound_below_1\":false,\"float_nodes\":20623062,\"rigorous_nodes\":763662,\"states\":89761,\"np\":32,\"nx\":32,\"cap_nodes\":17,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 64 --nx 64 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 13.739169791995664,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 64,
+          "nx": 64,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.0418208230232444,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 21360764,
+            "floating_root": 0.9896550913336825,
+            "mode": "point-state-majorant-pl",
+            "np": 64,
+            "nx": 64,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 525800,
+            "safe": true,
+            "states": 187201,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.98965509133368246,\"bound\":1.0418208230232444,\"bound_below_1\":false,\"float_nodes\":21360764,\"rigorous_nodes\":525800,\"states\":187201,\"np\":64,\"nx\":64,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point-state-majorant-pl --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 64 --nx 64 --cap-refine 2 --y-sub 2",
+        "elapsed_seconds": 105.61822170800588,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 2,
+          "np": 64,
+          "nx": 64,
+          "y_sub": 2
+        },
+        "json": [
+          {
+            "bound": 1.0265274989622268,
+            "bound_below_1": false,
+            "cap_nodes": 17,
+            "exit_code": 1,
+            "float_nodes": 160999899,
+            "floating_root": 0.9928660490753348,
+            "mode": "point-state-majorant-pl",
+            "np": 64,
+            "nx": 64,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 4288074,
+            "safe": true,
+            "states": 353601,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_endpoint_hessian_majorant",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point-state-majorant-pl\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.99286604907533482,\"bound\":1.0265274989622268,\"bound_below_1\":false,\"float_nodes\":160999899,\"rigorous_nodes\":4288074,\"states\":353601,\"np\":64,\"nx\":64,\"cap_nodes\":17,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      }
+    ],
+    "floating_dp": {
+      "command": "'<tmp>/verify' float 0.08639069675382538 0.002665042530769867 1.626195939224667 0.5943165401508038 0.23073060282004454 --np 16 --nx 16 --cap-refine 1 --y-sub 1",
+      "elapsed_seconds": 0.01276687499921536,
+      "exit_code": 0,
+      "json": [
+        {
+          "bound": 0.9720483374544273,
+          "bound_below_1": true,
+          "cap_nodes": 9,
+          "exit_code": 0,
+          "float_nodes": 357926,
+          "floating_root": 0.9720483374544273,
+          "mode": "float",
+          "np": 16,
+          "nx": 16,
+          "proof_status": "numerical_or_experimental_not_a_certificate",
+          "reward_m": 0.2307306028200445,
+          "rigorous_nodes": 0,
+          "safe": true,
+          "states": 12241,
+          "xmin": -0.4753903935913758
+        }
+      ],
+      "stderr": "",
+      "stdout": "{\"mode\":\"float\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.97204833745442731,\"bound\":0.97204833745442731,\"bound_below_1\":true,\"float_nodes\":357926,\"rigorous_nodes\":0,\"states\":12241,\"np\":16,\"nx\":16,\"cap_nodes\":9,\"xmin\":-0.4753903935913758,\"reward_m\":0.23073060282004451,\"exit_code\":0}\n"
+    },
+    "floating_search": {
+      "command": "uv run --python 3.12 --with numpy --with scipy python -B float_search.py --seconds 1 --output '<tmp>/floating.json'",
+      "elapsed_seconds": 1.657526457995118,
+      "exit_code": 0,
+      "json": [
+        {
+          "AMGM_R_upper": 0.4553597520977983,
+          "AMGM_m_lower": 0.229910320651812,
+          "C": 1.6826050302188404,
+          "C_lower": 1.2231415654719666,
+          "F": 0.9740438546731555,
+          "P": [
+            1.0,
+            0.9460739264452077,
+            0.8795398555917976,
+            0.807036516612234,
+            0.7336393908760815,
+            0.6622534509182267,
+            0.5943165401508038
+          ],
+          "R": 0.4545394699295658,
+          "R_lower": 0.306962931448709,
+          "S": [
+            0.0,
+            0.0492673624871957,
+            0.11351830991887724,
+            0.18883010458856964,
+            0.2719196495146977,
+            0.3608173554960892,
+            0.4545394699295658
+          ],
+          "Y": [
+            0.9136093032461746,
+            0.9136093032461746,
+            0.9136093032461746,
+            0.9136093032461746,
+            0.9136093032461746,
+            0.9136093032461746
+          ],
+          "Y1": 0.9136093032461746,
+          "a": [
+            0.05392607355479224,
+            0.07032650302858064,
+            0.08243326157264341,
+            0.09094647419952921,
+            0.09730385369930686,
+            0.10258445716398634
+          ],
+          "all_z_ge_t": true,
+          "b": 0.08639069675382537,
+          "elapsed_seconds": 1.061392068862915,
+          "feasible_float": true,
+          "identity_max_abs_error": 8.881784197001252e-16,
+          "m": 0.23073060282004454,
+          "m_upper_relaxed": 0.3752131703744544,
+          "minimum_constraint_margin": 1.3877787807814457e-17,
+          "q": 0.5943165401508038,
+          "q_times_one_minus_w_over_s": 0.5759826348142694,
+          "s": 0.08639069675382538,
+          "starts": 11,
+          "status": "floating evidence, not a proof",
+          "t": 1.626195939224667,
+          "t_upper_original": 1.6261959436178353,
+          "t_upper_relaxed": 1.6261959436178357,
+          "w": 0.002665042530769867,
+          "x": [
+            2.3585230283605703,
+            -3.447325416097288,
+            -0.46809195490059474,
+            -2.8647066119748485,
+            -2.5816847192250174,
+            -2.409736301384824,
+            -2.302132838860433,
+            -2.227547408441551,
+            -2.1688325816136262,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "stderr": "",
+      "stdout": "{\n  \"AMGM_R_upper\": 0.4553597520977983,\n  \"AMGM_m_lower\": 0.229910320651812,\n  \"C\": 1.6826050302188404,\n  \"C_lower\": 1.2231415654719666,\n  \"F\": 0.9740438546731555,\n  \"P\": [\n    1.0,\n    0.9460739264452077,\n    0.8795398555917976,\n    0.807036516612234,\n    0.7336393908760815,\n    0.6622534509182267,\n    0.5943165401508038\n  ],\n  \"R\": 0.4545394699295658,\n  \"R_lower\": 0.306962931448709,\n  \"S\": [\n    0.0,\n    0.0492673624871957,\n    0.11351830991887724,\n    0.18883010458856964,\n    0.2719196495146977,\n    0.3608173554960892,\n    0.4545394699295658\n  ],\n  \"Y\": [\n    0.9136093032461746,\n    0.9136093032461746,\n    0.9136093032461746,\n    0.9136093032461746,\n    0.9136093032461746,\n    0.9136093032461746\n  ],\n  \"Y1\": 0.9136093032461746,\n  \"a\": [\n    0.05392607355479224,\n    0.07032650302858064,\n    0.08243326157264341,\n    0.09094647419952921,\n    0.09730385369930686,\n    0.10258445716398634\n  ],\n  \"all_z_ge_t\": true,\n  \"b\": 0.08639069675382537,\n  \"elapsed_seconds\": 1.061392068862915,\n  \"feasible_float\": true,\n  \"identity_max_abs_error\": 8.881784197001252e-16,\n  \"m\": 0.23073060282004454,\n  \"m_upper_relaxed\": 0.3752131703744544,\n  \"minimum_constraint_margin\": 1.3877787807814457e-17,\n  \"q\": 0.5943165401508038,\n  \"q_times_one_minus_w_over_s\": 0.5759826348142694,\n  \"s\": 0.08639069675382538,\n  \"starts\": 11,\n  \"status\": \"floating evidence, not a proof\",\n  \"t\": 1.626195939224667,\n  \"t_upper_original\": 1.6261959436178353,\n  \"t_upper_relaxed\": 1.6261959436178357,\n  \"w\": 0.002665042530769867,\n  \"x\": [\n    2.3585230283605703,\n    -3.447325416097288,\n    -0.46809195490059474,\n    -2.8647066119748485,\n    -2.5816847192250174,\n    -2.409736301384824,\n    -2.302132838860433,\n    -2.227547408441551,\n    -2.1688325816136262,\n    0.0,\n    0.0,\n    0.0,\n    0.0,\n    0.0,\n    0.0\n  ]\n}\n"
+    },
+    "identity": {
+      "command": "uv run --python 3.12 python -B verify_identity.py",
+      "elapsed_seconds": 0.043482541004777886,
+      "exit_code": 0,
+      "json": [
+        {
+          "T": "448146/100000",
+          "admissible_t_eq_1_cases": 81,
+          "all_identities_exact": true,
+          "identity_cases": 405,
+          "method": "exact Fraction arithmetic; rational-square t makes kappa rational",
+          "minimum_z_minus_t_on_admissible_cases": "1",
+          "zero_kappa_extension_has_z_minus_t": "-1/2",
+          "zero_kappa_positive_part_extension_cases": 1
+        }
+      ],
+      "stderr": "",
+      "stdout": "{\n  \"T\": \"448146/100000\",\n  \"admissible_t_eq_1_cases\": 81,\n  \"all_identities_exact\": true,\n  \"identity_cases\": 405,\n  \"method\": \"exact Fraction arithmetic; rational-square t makes kappa rational\",\n  \"minimum_z_minus_t_on_admissible_cases\": \"1\",\n  \"zero_kappa_extension_has_z_minus_t\": \"-1/2\",\n  \"zero_kappa_positive_part_extension_cases\": 1\n}\n"
+    },
+    "loss_path": {
+      "command": "'<tmp>/loss_path'",
+      "elapsed_seconds": 0.4655162089984515,
+      "exit_code": 0,
+      "json": [
+        {
+          "L0": 1.0348007967937773,
+          "bound": 2.1859270861581965,
+          "root_residual": 1.1511262893644187,
+          "stages": [
+            {
+              "P_mid": 0.9892123056895175,
+              "Y_mid": 0.9136093032461746,
+              "a_mid": 0.1940231779456859,
+              "modified_reward_upper": 0.032805521273943414,
+              "next_residual_upper": 1.1183207680904752,
+              "source_P_hi": 1,
+              "source_P_lo": 0.978424611379035,
+              "source_cap_node": 8,
+              "source_p_cell": 7,
+              "source_x_node": 8,
+              "stage": 1,
+              "sum_upper": 1.1511262893644187,
+              "target_P_hi": 0.8278956920723332,
+              "target_P_lo": 0.765801899309956,
+              "target_cap_node": 8,
+              "target_p_cell": 2,
+              "target_x_node": 8
+            },
+            {
+              "P_mid": 0.7968487956911445,
+              "Y_mid": 0.909041256729944,
+              "a_mid": 0.19115436609398095,
+              "modified_reward_upper": 0.23253653175788527,
+              "next_residual_upper": 0.8857842363325897,
+              "source_P_hi": 0.8278956920723332,
+              "source_P_lo": 0.765801899309956,
+              "source_cap_node": 8,
+              "source_p_cell": 2,
+              "source_x_node": 8,
+              "stage": 2,
+              "sum_upper": 1.1183207680904752,
+              "target_P_hi": 0.6890894057136838,
+              "target_P_lo": 0.5943165401508038,
+              "target_cap_node": 8,
+              "target_p_cell": 0,
+              "target_x_node": 8
+            },
+            {
+              "P_mid": 0.6417029729322439,
+              "Y_mid": 0.909041256729944,
+              "a_mid": 0.06876674113479132,
+              "modified_reward_upper": 0.20154714976930563,
+              "next_residual_upper": 0.684237086563284,
+              "source_P_hi": 0.6890894057136838,
+              "source_P_lo": 0.5943165401508038,
+              "source_cap_node": 8,
+              "source_p_cell": 0,
+              "source_x_node": 8,
+              "stage": 3,
+              "sum_upper": 0.8857842363325897,
+              "target_P_hi": 0.6890894057136838,
+              "target_P_lo": 0.5943165401508038,
+              "target_cap_node": 8,
+              "target_p_cell": 0,
+              "target_x_node": 8
+            },
+            {
+              "P_mid": 0.6417029729322439,
+              "Y_mid": 0.909041256729944,
+              "a_mid": 0.06876674113479132,
+              "modified_reward_upper": 0.20154714976930568,
+              "next_residual_upper": 0.4826899367939782,
+              "source_P_hi": 0.6890894057136838,
+              "source_P_lo": 0.5943165401508038,
+              "source_cap_node": 8,
+              "source_p_cell": 0,
+              "source_x_node": 8,
+              "stage": 4,
+              "sum_upper": 0.684237086563284,
+              "target_P_hi": 0.6890894057136838,
+              "target_P_lo": 0.5943165401508038,
+              "target_cap_node": 8,
+              "target_p_cell": 0,
+              "target_x_node": 8
+            },
+            {
+              "P_mid": 0.6417029729322439,
+              "Y_mid": 0.909041256729944,
+              "a_mid": 0.06876674113479132,
+              "modified_reward_upper": 0.20154714976930554,
+              "next_residual_upper": 0.2811427870246726,
+              "source_P_hi": 0.6890894057136838,
+              "source_P_lo": 0.5943165401508038,
+              "source_cap_node": 8,
+              "source_p_cell": 0,
+              "source_x_node": 8,
+              "stage": 5,
+              "sum_upper": 0.4826899367939782,
+              "target_P_hi": 0.6890894057136838,
+              "target_P_lo": 0.5943165401508038,
+              "target_cap_node": 8,
+              "target_p_cell": 0,
+              "target_x_node": 8
+            },
+            {
+              "P_mid": 0.6417029729322439,
+              "Y_mid": 0.909041256729944,
+              "a_mid": 0.06876674113479132,
+              "modified_reward_upper": 0.28114278702467255,
+              "next_residual_upper": 0,
+              "source_P_hi": 0.6890894057136838,
+              "source_P_lo": 0.5943165401508038,
+              "source_cap_node": 8,
+              "source_p_cell": 0,
+              "source_x_node": 8,
+              "stage": 6,
+              "sum_upper": 0.2811427870246726,
+              "target_P_hi": 0.6890894057136838,
+              "target_P_lo": 0.5943165401508038,
+              "target_cap_node": 8,
+              "target_p_cell": 0,
+              "target_x_node": 8
+            }
+          ]
+        }
+      ],
+      "proof_status": "experimental_residual_backtrace",
+      "stderr": "",
+      "stdout": "{\"root_residual\":1.1511262893644187,\"L0\":1.0348007967937773,\"bound\":2.1859270861581965,\"stages\":[{\"stage\":1,\"source_p_cell\":7,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":2,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.032805521273943414,\"next_residual_upper\":1.1183207680904752,\"sum_upper\":1.1511262893644187,\"P_mid\":0.98921230568951746,\"a_mid\":0.19402317794568591,\"Y_mid\":0.91360930324617462,\"source_P_lo\":0.97842461137903503,\"source_P_hi\":1,\"target_P_lo\":0.76580189930995601,\"target_P_hi\":0.82789569207233316},{\"stage\":2,\"source_p_cell\":2,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":0,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.23253653175788527,\"next_residual_upper\":0.88578423633258974,\"sum_upper\":1.1183207680904752,\"P_mid\":0.79684879569114453,\"a_mid\":0.19115436609398095,\"Y_mid\":0.90904125672994396,\"source_P_lo\":0.76580189930995601,\"source_P_hi\":0.82789569207233316,\"target_P_lo\":0.59431654015080382,\"target_P_hi\":0.68908940571368382},{\"stage\":3,\"source_p_cell\":0,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":0,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.20154714976930563,\"next_residual_upper\":0.68423708656328397,\"sum_upper\":0.88578423633258974,\"P_mid\":0.64170297293224388,\"a_mid\":0.068766741134791323,\"Y_mid\":0.90904125672994396,\"source_P_lo\":0.59431654015080382,\"source_P_hi\":0.68908940571368382,\"target_P_lo\":0.59431654015080382,\"target_P_hi\":0.68908940571368382},{\"stage\":4,\"source_p_cell\":0,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":0,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.20154714976930568,\"next_residual_upper\":0.4826899367939782,\"sum_upper\":0.68423708656328397,\"P_mid\":0.64170297293224388,\"a_mid\":0.068766741134791323,\"Y_mid\":0.90904125672994396,\"source_P_lo\":0.59431654015080382,\"source_P_hi\":0.68908940571368382,\"target_P_lo\":0.59431654015080382,\"target_P_hi\":0.68908940571368382},{\"stage\":5,\"source_p_cell\":0,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":0,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.20154714976930554,\"next_residual_upper\":0.2811427870246726,\"sum_upper\":0.4826899367939782,\"P_mid\":0.64170297293224388,\"a_mid\":0.068766741134791323,\"Y_mid\":0.90904125672994396,\"source_P_lo\":0.59431654015080382,\"source_P_hi\":0.68908940571368382,\"target_P_lo\":0.59431654015080382,\"target_P_hi\":0.68908940571368382},{\"stage\":6,\"source_p_cell\":0,\"source_x_node\":8,\"source_cap_node\":8,\"target_p_cell\":0,\"target_x_node\":8,\"target_cap_node\":8,\"modified_reward_upper\":0.28114278702467255,\"next_residual_upper\":0,\"sum_upper\":0.2811427870246726,\"P_mid\":0.64170297293224388,\"a_mid\":0.068766741134791323,\"Y_mid\":0.90904125672994396,\"source_P_lo\":0.59431654015080382,\"source_P_hi\":0.68908940571368382,\"target_P_lo\":0.59431654015080382,\"target_P_hi\":0.68908940571368382}]}\n"
+    },
+    "random_broad": {
+      "command": "'<tmp>/random_check' 1000 50 20261222",
+      "elapsed_seconds": 1.3083786249990226,
+      "exit_code": 0,
+      "json": [
+        {
+          "boxes": 20,
+          "dp_nodes": 827876,
+          "elapsed_seconds": 1.039006584,
+          "failures": 0,
+          "max_bound": 1.2093444359966132,
+          "max_direct_F": 0.8717738927932881,
+          "min_slack": 0.11736421481329651,
+          "paths": 1000,
+          "proof_status": "experimental_majorant_diagnostic",
+          "seed": 20261222,
+          "status": "PASS"
+        }
+      ],
+      "proof_status": "diagnostic_against_experimental_majorant",
+      "stderr": "",
+      "stdout": "{\"seed\":20261222,\"paths\":1000,\"boxes\":20,\"failures\":0,\"min_slack\":0.11736421481329651,\"max_direct_F\":0.8717738927932881,\"max_bound\":1.2093444359966132,\"dp_nodes\":827876,\"elapsed_seconds\":1.039006584,\"proof_status\":\"experimental_majorant_diagnostic\",\"status\":\"PASS\"}\n"
+    },
+    "random_near": {
+      "command": "'<tmp>/random_check' 1000 50 20261223 near",
+      "elapsed_seconds": 1.743729000001622,
+      "exit_code": 0,
+      "json": [
+        {
+          "boxes": 34,
+          "dp_nodes": 1380038,
+          "elapsed_seconds": 1.740460042,
+          "failures": 0,
+          "max_bound": 1.2994123219087987,
+          "max_direct_F": 0.9740438546731671,
+          "min_slack": 0.22460163815207745,
+          "paths": 1000,
+          "proof_status": "experimental_majorant_diagnostic",
+          "seed": 20261223,
+          "status": "PASS"
+        }
+      ],
+      "proof_status": "diagnostic_against_experimental_majorant",
+      "stderr": "",
+      "stdout": "{\"seed\":20261223,\"paths\":1000,\"boxes\":34,\"failures\":0,\"min_slack\":0.22460163815207745,\"max_direct_F\":0.97404385467316712,\"max_bound\":1.2994123219087987,\"dp_nodes\":1380038,\"elapsed_seconds\":1.740460042,\"proof_status\":\"experimental_majorant_diagnostic\",\"status\":\"PASS\"}\n"
+    },
+    "residual_diagnostic": [
+      {
+        "command": "'<tmp>/verify' point --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 8 --nx 8 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 0.33314329200220527,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 8,
+          "nx": 8,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 2.1859270861581974,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 48463,
+            "floating_root": 1.034800796793778,
+            "mode": "point",
+            "np": 8,
+            "nx": 8,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 55389,
+            "safe": true,
+            "states": 3241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_residual_diagnostic",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":1.034800796793778,\"bound\":2.1859270861581974,\"bound_below_1\":false,\"float_nodes\":48463,\"rigorous_nodes\":55389,\"states\":3241,\"np\":8,\"nx\":8,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 16 --nx 16 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 1.7417620410051313,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 16,
+          "nx": 16,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.493650627442557,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 357926,
+            "floating_root": 0.9720483374544282,
+            "mode": "point",
+            "np": 16,
+            "nx": 16,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 345752,
+            "safe": true,
+            "states": 12241,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_residual_diagnostic",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.9720483374544282,\"bound\":1.4936506274425569,\"bound_below_1\":false,\"float_nodes\":357926,\"rigorous_nodes\":345752,\"states\":12241,\"np\":16,\"nx\":16,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 32 --nx 32 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 9.831433416002255,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 32,
+          "nx": 32,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.1830398571110916,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 2736047,
+            "floating_root": 0.9735372714452275,
+            "mode": "point",
+            "np": 32,
+            "nx": 32,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 2345893,
+            "safe": true,
+            "states": 47521,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_residual_diagnostic",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.9735372714452275,\"bound\":1.1830398571110916,\"bound_below_1\":false,\"float_nodes\":2736047,\"rigorous_nodes\":2345893,\"states\":47521,\"np\":32,\"nx\":32,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      },
+      {
+        "command": "'<tmp>/verify' point --s 0.08639069675382538 0.08639069675382538 --w 0.002665042530769867 0.002665042530769867 --t 1.626195939224667 1.626195939224667 --q 0.5943165401508038 0.5943165401508038 --m 0.23073060282004454 0.23073060282004454 --np 64 --nx 64 --cap-refine 1 --y-sub 1",
+        "elapsed_seconds": 62.74135554199893,
+        "exit_code": 1,
+        "grid": {
+          "cap_refine": 1,
+          "np": 64,
+          "nx": 64,
+          "y_sub": 1
+        },
+        "json": [
+          {
+            "bound": 1.074995994212617,
+            "bound_below_1": false,
+            "cap_nodes": 9,
+            "exit_code": 1,
+            "float_nodes": 21360764,
+            "floating_root": 0.9896550913336825,
+            "mode": "point",
+            "np": 64,
+            "nx": 64,
+            "proof_status": "numerical_or_experimental_not_a_certificate",
+            "reward_m": 0.23073060282004448,
+            "rigorous_nodes": 16798745,
+            "safe": true,
+            "states": 187201,
+            "xmin": -0.475390393591376
+          }
+        ],
+        "proof_status": "experimental_residual_diagnostic",
+        "stderr": "",
+        "stdout": "{\"mode\":\"point\",\"safe\":true,\"proof_status\":\"numerical_or_experimental_not_a_certificate\",\"floating_root\":0.98965509133368246,\"bound\":1.074995994212617,\"bound_below_1\":false,\"float_nodes\":21360764,\"rigorous_nodes\":16798745,\"states\":187201,\"np\":64,\"nx\":64,\"cap_nodes\":9,\"xmin\":-0.47539039359137603,\"reward_m\":0.23073060282004448,\"exit_code\":1}\n"
+      }
+    ],
+    "root_bounds": {
+      "command": "'<tmp>/verify' root",
+      "elapsed_seconds": 0.33825579199765343,
+      "exit_code": 0,
+      "json": [
+        {
+          "global_fmin": 0.025062367293295355,
+          "m": [
+            0.025062367293295355,
+            4.481460000000002
+          ],
+          "mode": "root",
+          "q": [
+            0.3449999999999999,
+            0.8175668526268559
+          ],
+          "s": [
+            0.005592455872259339,
+            1
+          ],
+          "t": [
+            1,
+            178.81231838777165
+          ],
+          "w": [
+            0,
+            1
+          ]
+        }
+      ],
+      "stderr": "",
+      "stdout": "{\"mode\":\"root\",\"global_fmin\":0.025062367293295355,\"s\":[0.0055924558722593391,1],\"w\":[0,1],\"t\":[1,178.81231838777165],\"q\":[0.34499999999999992,0.81756685262685591],\"m\":[0.025062367293295355,4.481460000000002]}\n"
+    }
+  },
+  "proof_status": {
+    "cover": "incomplete; its below_1 counter is experimental and is not a proof",
+    "direct_point": "rigorous only for the explicit guaranteed-admissible boxes",
+    "dp_majorant_residual_and_boundary_modes": "experimental; not certified upper bounds",
+    "floating_search_and_dp": "numerical evidence only",
+    "full_case": "not proved",
+    "identity": "algebraic proof plus exact rational tests",
+    "random_checks": "diagnostics against the experimental majorant, not proof"
+  },
+  "status": "partial: no full-case certificate",
+  "summary": {
+    "best_experimental_majorant_bound_at_maximiser": 1.0265274989622268,
+    "cover_complete": false,
+    "cover_counters_are_experimental": true,
+    "cover_driver_finished": false,
+    "direct_supplemental_boxes_certified": true,
+    "experimental_majorant_below_1": false,
+    "experimental_random_dominance_diagnostics_pass": true,
+    "floating_dp_F": 0.9720483374544273,
+    "floating_relative_error_from_0_97404": 0.0020447441024728998,
+    "floating_search_F": 0.9740438546731555,
+    "full_admissible_set_proved": false,
+    "reason_not_proved": "No rigorous DP certificate was obtained. The endpoint-specific Hessian majorant has an uncovered interior-transition proof gap; its reported maximiser bounds remain above 1, and the outer cover is incomplete. Only the identity and explicit direct interval boxes are proved; random and cover counters are diagnostics.",
+    "rigorous_dp_stage_b_completed": false
+  }
+}

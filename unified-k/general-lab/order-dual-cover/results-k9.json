@@ -1,0 +1,61 @@
+{
+ "k": 9,
+ "status": "PASS",
+ "slabs": [
+  {
+   "slab": 0,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 0/9 geometry 4 value 1 levels 0 0 1 splits 4 depth 4 largest_bound 0.968615",
+   "seconds": 8
+  },
+  {
+   "slab": 1,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 1/9 geometry 62 value 747 levels 0 726 21 splits 808 depth 22 largest_bound 0.989635",
+   "seconds": 582
+  },
+  {
+   "slab": 2,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 2/9 geometry 111 value 1990 levels 593 1378 19 splits 2100 depth 21 largest_bound 0.999740",
+   "seconds": 1408
+  },
+  {
+   "slab": 3,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 3/9 geometry 146 value 2959 levels 928 1965 66 splits 3104 depth 20 largest_bound 0.999985",
+   "seconds": 2212
+  },
+  {
+   "slab": 4,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 4/9 geometry 207 value 2705 levels 954 1563 188 splits 2911 depth 21 largest_bound 0.999988",
+   "seconds": 2759
+  },
+  {
+   "slab": 5,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 5/9 geometry 128 value 2085 levels 901 1137 47 splits 2212 depth 18 largest_bound 0.999998",
+   "seconds": 1871
+  },
+  {
+   "slab": 6,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 6/9 geometry 42 value 1153 levels 1093 60 0 splits 1194 depth 18 largest_bound 0.999984",
+   "seconds": 571
+  },
+  {
+   "slab": 7,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 7/9 geometry 18 value 243 levels 243 0 0 splits 260 depth 13 largest_bound 0.999260",
+   "seconds": 100
+  },
+  {
+   "slab": 8,
+   "exit": 0,
+   "output": "PASS k 9 T 448146/100000 part 8/9 geometry 1 value 0 levels 0 0 0 splits 0 depth 0 largest_bound 0.000000",
+   "seconds": 0
+  }
+ ],
+ "source_sha256": "8ed01978b4a977a8caba2ecb9dce10ceb5713bf2c9f7512f5a52ca6485a9073d"
+}

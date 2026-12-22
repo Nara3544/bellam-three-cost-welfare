@@ -1,0 +1,3 @@
+FIXED 10 paths 1000 attempts 7965 dual 0.9863333287756186 worst_F_minus_dual -0.000338635308209434 minimum_majorant_slack 9.983731499851878e-05 failures 0
+FIXED 11 paths 1000 attempts 10775 dual 0.9963351695127838 worst_F_minus_dual -0.0004073029622501112 minimum_majorant_slack 0.00020456237654875586 failures 0
+FIXED_FAILURES 0

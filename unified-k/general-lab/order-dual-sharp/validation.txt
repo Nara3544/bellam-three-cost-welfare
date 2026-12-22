@@ -1,0 +1,7 @@
+RANDOM 9 paths 2000 attempts 10812 initial_violations 0 refined_violations 0 worst_initial_deficit -0.000761759270760165 worst_refined_deficit -0.0009407791808168087 minimum_majorant_slack 9.22801626469516e-05
+RANDOM 10 paths 2000 attempts 10714 initial_violations 0 refined_violations 0 worst_initial_deficit -0.0020202342842720045 worst_refined_deficit -0.0023446473340376084 minimum_majorant_slack 0.000287293568608904
+RANDOM 11 paths 2000 attempts 11876 initial_violations 0 refined_violations 0 worst_initial_deficit -0.002668446918637768 worst_refined_deficit -0.0027510128976182546 minimum_majorant_slack 0.0003730698365912444
+KNOWN_CHECK 9 F 0.9740433442980688 majorant 0.9742771894342137 dual 0.9742958802076633 F_minus_dual -0.000252535909594509 majorant_minus_F 0.00023384513614488345
+KNOWN_CHECK 10 F 0.9860033129925173 majorant 0.9863255123306166 dual 0.9863448948190974 F_minus_dual -0.00034158182658006186 majorant_minus_F 0.0003221993380992938
+KNOWN_CHECK 11 F 0.9959410642549871 majorant 0.9963195272142529 dual 0.9963432100664473 F_minus_dual -0.00040214581146025274 majorant_minus_F 0.00037846295926580176
+VALIDATION_FAILURES 0
