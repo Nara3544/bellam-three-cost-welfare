@@ -298,16 +298,16 @@ odds cap does not supply the missing upper-tail certificate either.
   exit 1 for the two recorded unresolved runs.
 - [README.md][readme] — this note.
 
-[activation-readme]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/activation-bridge/README.md
-[effective-startup]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EFFECTIVE_STARTUP.md
-[short-startup]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHORT_STARTUP.md
-[banded-startup]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/BANDED_STARTUP.md
-[joint-reciprocal]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/JOINT_RECIPROCAL.md
-[finite-mass]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FINITE_MASS.md
-[density-price]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DENSITY_PRICE.md
-[high-trials]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HIGH_TRIALS.md
-[mixed-trials]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/MIXED_TRIALS.md
-[upper408]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/UPPER408.md
-[verifier]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/lower-activation/verify_lower_activation.py
-[targeted-replay]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/lower-activation/targeted_replay.py
-[readme]: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/lower-activation/README.md
+[activation-readme]: ../activation-bridge/README.md
+[effective-startup]: ../../wave3/teamB_localization/EFFECTIVE_STARTUP.md
+[short-startup]: ../../wave3/teamB_localization/SHORT_STARTUP.md
+[banded-startup]: ../../wave3/teamB_localization/BANDED_STARTUP.md
+[joint-reciprocal]: ../../wave3/teamB_localization/JOINT_RECIPROCAL.md
+[finite-mass]: ../../wave3/teamB_localization/FINITE_MASS.md
+[density-price]: ../../wave3/teamB_localization/DENSITY_PRICE.md
+[high-trials]: ../../wave3/teamB_localization/HIGH_TRIALS.md
+[mixed-trials]: ../../wave3/teamB_localization/MIXED_TRIALS.md
+[upper408]: ../../wave3/teamB_localization/UPPER408.md
+[verifier]: verify_lower_activation.py
+[targeted-replay]: targeted_replay.py
+[readme]: README.md

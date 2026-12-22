@@ -1,6 +1,6 @@
 # AUDIT_CURVATURE
 
-Independent adversarial audit of [curvature.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/curvature.py) and [direct_box.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/direct_box.py) against [A2.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/A2.md) and the final sections of [README.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/README.md). No git or delegation was used. All replays used `python3 -B` with assertions enabled.
+Independent adversarial audit of [curvature.py](curvature.py) and [direct_box.py](direct_box.py) against [A2.md](A2.md) and the final sections of [README.md](README.md). No git or delegation was used. All replays used `python3 -B` with assertions enabled.
 
 ## Verdict
 
@@ -12,9 +12,9 @@ I have three non-blocking objections about certificate self-containment and audi
 
 ### Objection 1: the welfare inference relies on denominator positivity that neither target script checks
 
-The README says to divide `180388*B - 819612*L` by positive `1000000*(B+L)` to infer welfare above `819612/1000000` ([README.md:105](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/README.md:105)). However, [direct_box.py:6](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/direct_box.py:6) returns only the residual, and neither target script evaluates `B+L` or asserts that it is positive. Residual positivity alone would not imply the welfare inequality if `B+L` were negative.
+The README says to divide `180388*B - 819612*L` by positive `1000000*(B+L)` to infer welfare above `819612/1000000` ([README.md:105](README.md#L105)). However, [direct_box.py:6](direct_box.py#L6) returns only the residual, and neither target script evaluates `B+L` or asserts that it is positive. Residual positivity alone would not imply the welfare inequality if `B+L` were negative.
 
-This is **not a present counterexample**. The external diagonal theorem in [DIAGONAL_TELESCOPING.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/DIAGONAL_TELESCOPING.md) proves `B>1` and `L>0` on the open cube, and the scripts' `r < CENTER[i] < 1-r` assertions place both exact closed boxes inside that cube. In addition, my separate interval-AD component evaluation gave these lower endpoints:
+This is **not a present counterexample**. The external diagonal theorem in [DIAGONAL_TELESCOPING.md](../prover/DIAGONAL_TELESCOPING.md) proves `B>1` and `L>0` on the open cube, and the scripts' `r < CENTER[i] < 1-r` assertions place both exact closed boxes inside that cube. In addition, my separate interval-AD component evaluation gave these lower endpoints:
 
 | Box radius | lower endpoint of `B` | lower endpoint of `L` | lower endpoint of `B+L` |
 |---|---:|---:|---:|
@@ -25,13 +25,13 @@ The independent canonical `ExactSeller` evaluation also gave `B>1` and `L>0` at 
 
 ### Objection 2: `curvature.py` does not assert or print its final Taylor bound, and prints a hardcoded count
 
-[curvature.py:20](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/curvature.py:20) checks `shift>0` and positive definiteness, but never evaluates the README's final quantity `(b-4*h*r^2)/SCALE`. [curvature.py:39](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/curvature.py:39) prints the literal `128`, rather than a measured pattern or matrix count.
+[curvature.py:20](curvature.py#L20) checks `shift>0` and positive definiteness, but never evaluates the README's final quantity `(b-4*h*r^2)/SCALE`. [curvature.py:39](curvature.py#L39) prints the literal `128`, rather than a measured pattern or matrix count.
 
 The algebra does imply positivity, and I independently recomputed the exact bound as `1/(360000*2^224) = 1.0303350418576171e-73` (approximately), so this is not a scale failure. I also counted 128 distinct tested matrices and verified that all 256 sign vectors collapse to exactly those matrices. Nevertheless, the script's own output does not replay either the final residual margin or the claimed count. Compute, assert, and print the exact final bound and the actual number of tested matrices.
 
 ### Objection 3: the Bareiss/Sylvester step relies on symmetry without checking it
 
-[curvature.py:5](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/curvature.py:5) updates and reads only the upper triangle. Sylvester's criterion applies to a symmetric matrix; the construction is symmetric only if corresponding interval-Hessian endpoints are symmetric. There is no explicit symmetry assertion before elimination.
+[curvature.py:5](curvature.py#L5) updates and reads only the upper triangle. Sylvester's criterion applies to a symmetric matrix; the construction is symmetric only if corresponding interval-Hessian endpoints are symmetric. There is no explicit symmetry assertion before elimination.
 
 The present certificate passes this premise: I checked exact equality of `H[i][j]` and `H[j][i]` endpoints on the `r=1/1200` enclosure, and the AD product and reciprocal formulas preserve symmetry. Therefore this is a robustness objection, not a current mathematical error. An explicit symmetry assertion would prevent a future AD or rounding change from invalidating the elimination silently.
 
@@ -63,7 +63,7 @@ The shared A2 replay printed margin `5376502003`, `Fro2 78689`, `pass True`, and
 
 ### 1. Exact residual and welfare sign
 
-I wrote a separate exact-`Fraction` tree recurrence and compared it with [direct_box.py:6](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/direct_box.py:6) at 14 rational points, including `CENTER`, the old witness, and 12 deterministic pseudo-random interior points. Every value matched. At every point I also verified exactly:
+I wrote a separate exact-`Fraction` tree recurrence and compared it with [direct_box.py:6](direct_box.py#L6) at 14 rational points, including `CENTER`, the old witness, and 12 deterministic pseudo-random interior points. Every value matched. At every point I also verified exactly:
 
 ```text
 R = 180388*B - 819612*L
@@ -73,7 +73,7 @@ R = 1000000*(B+L)*(F - 819612/1000000).
 
 Thus `R>0` and `B+L>0` give `F>819612/1000000`; the coefficient `180388` is exactly `1000000-819612`.
 
-As a common-mode check on the tree recurrence itself, I compared against the separately implemented `ExactSeller.from_aY(...).staircase_stats()` in [canonical_k.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/canonical_k.py). It matched `B`, `L`, and `R` exactly at both a simple rational point and the current A2 `CENTER`, with 65 buyer nodes in each case. At `CENTER`, the exact residual is approximately `0.4533577759324121`.
+As a common-mode check on the tree recurrence itself, I compared against the separately implemented `ExactSeller.from_aY(...).staircase_stats()` in [canonical_k.py](../breaker/canonical_k.py). It matched `B`, `L`, and `R` exactly at both a simple rational point and the current A2 `CENTER`, with 65 buyer nodes in each case. At `CENTER`, the exact residual is approximately `0.4533577759324121`.
 
 ### 2. Interval multiplication and reciprocal rounding
 
@@ -84,13 +84,13 @@ I checked the four-endpoint multiplication rule over all sign regimes:
 - rational product probes for every non-dyadic pair;
 - 100 non-dyadic positive reciprocal intervals.
 
-Every lower endpoint equaled the exact floor on the `2^-224` grid, every upper endpoint equaled the exact ceiling, and every probe lay inside the resulting enclosure. I found no sign or outward-rounding error in [a2_hessian.py:37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/a2_hessian.py:37).
+Every lower endpoint equaled the exact floor on the `2^-224` grid, every upper endpoint equaled the exact ceiling, and every probe lay inside the resulting enclosure. I found no sign or outward-rounding error in [a2_hessian.py:37](a2_hessian.py#L37).
 
 A separately written exact second-order AD implementation was enclosed by the interval value, all 8 gradient components, and all 64 Hessian components at a small-denominator rational point. This checks the AD product and reciprocal derivative rules independently of their interval implementation.
 
 ### 3. `direct_box.py` Taylor scale and center curvature
 
-I recomputed [direct_box.py:36](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/direct_box.py:36) directly from the integer endpoints, converting value, gradient, and Hessian endpoints by `SCALE` exactly once. The result agreed exactly with `floor(mid,r)`:
+I recomputed [direct_box.py:36](direct_box.py#L36) directly from the integer endpoints, converting value, gradient, and Hessian endpoints by `SCALE` exactly once. The result agreed exactly with `floor(mid,r)`:
 
 ```text
 lower bound = 0.18399845167298304 (approximately)

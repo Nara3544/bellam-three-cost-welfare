@@ -264,7 +264,7 @@ If these files are produced later, the key questions to ask are:
 ## 9. Reproducible commands
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+cd unified-k/eight-lab
 
 # Exact-rational verification of the O1 resolution and case split
 python3 -B one_inactive_verify.py

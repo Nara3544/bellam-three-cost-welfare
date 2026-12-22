@@ -10,7 +10,7 @@ The remaining log changed between reads. The snapshot used for the counts below 
 2df8faa23351bd5b17020a809513079ce708d7016f8822ac1b2c1bb8705f4c1b
 ```
 
-for [stream_remaining.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_remaining.json). At that read it was `RUNNING`, with 76 records out of the 238 controls required from that subset; all 76 were `PASS`. An earlier read had zero records. These are therefore snapshot counts, not a final result.
+for [stream_remaining.json](stream_remaining.json). At that read it was `RUNNING`, with 76 records out of the 238 controls required from that subset; all 76 were `PASS`. An earlier read had zero records. These are therefore snapshot counts, not a final result.
 
 No git operation or delegation was used. I made no source or log edits and did not run the expensive r=5 recursive replays. The checks below are short exact-arithmetic, fixed-base, and static record checks.
 
@@ -20,11 +20,11 @@ No git operation or delegation was used. I made no source or log edits and did n
 
 The ratio-control shape is `(7,6,5,4)`, hence 840 root controls. The target suffix `(5,4,3)` has seven controls, one for each first index; the other suffixes require 833 root controls for the proposed grouped composition.
 
-* [stream_full_r5.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_full_r5.json) contains the first 600 lexicographic controls, with no duplicates: 599 `PASS` and one `UNDECIDED` at `(4,5,4,3)`. Only **595** of those passes are in the required non-target set; the other four are target-suffix roots and do not reduce the 833-control requirement.
-* The `--remaining-r5` filter itself selects the correct current remainder: first indices 5 and 6, excluding suffix `(5,4,3)`, which is **238** controls ([stream_certificate.py:385-386](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:385-386)). The 76 records in the snapshot follow that filtered prefix exactly, with no duplicates or out-of-subset controls.
-* Consequently, 595 + 76 = 671 of the 833 required non-target roots are recorded as passed, leaving **162 missing**. The 14 target-suffix local records in [halves_results.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/halves_results.json) do not fill those non-target root positions.
+* [stream_full_r5.json](stream_full_r5.json) contains the first 600 lexicographic controls, with no duplicates: 599 `PASS` and one `UNDECIDED` at `(4,5,4,3)`. Only **595** of those passes are in the required non-target set; the other four are target-suffix roots and do not reduce the 833-control requirement.
+* The `--remaining-r5` filter itself selects the correct current remainder: first indices 5 and 6, excluding suffix `(5,4,3)`, which is **238** controls ([stream_certificate.py:385-386](stream_certificate.py#L385-L386)). The 76 records in the snapshot follow that filtered prefix exactly, with no duplicates or out-of-subset controls.
+* Consequently, 595 + 76 = 671 of the 833 required non-target roots are recorded as passed, leaving **162 missing**. The 14 target-suffix local records in [halves_results.json](halves_results.json) do not fill those non-target root positions.
 
-Running [coverage_r5.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/coverage_r5.py) at that snapshot produced:
+Running [coverage_r5.py](coverage_r5.py) at that snapshot produced:
 
 ```text
 stream_full_r5.json 595 new controls
@@ -38,23 +38,23 @@ and exited 1. Its set calculation is at lines 16–24. Until a terminal remainin
 
 The subset selection is right for the present logs, but its driver bookkeeping is not subset-aware:
 
-* `total_controls` remains 840. Completion is tested with `attempted == total_controls`, and `limited` does not include `remaining_r5` ([stream_certificate.py:488-509](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:488-509)). Thus, if all 238 selected slices pass, the run falls through to `PARTIAL`, with `full_cube_pass=false`, and returns exit status 2 at line 543 rather than reporting a successful subset run.
-* The final runtime estimate also uses `840 - attempted` ([stream_certificate.py:519-533](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:519-533)). After a complete 238-slice subset it would report **602 remaining controls**, although the selected subset has none. During the run it likewise counts controls belonging to the other log and the excluded suffix.
-* `no_more_slices` uses the same 840 total ([stream_certificate.py:426-435](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:426-435)), so the source polynomial is not released at the actual end of this subset. That is a resource-management defect, not evidence about polynomial sign.
+* `total_controls` remains 840. Completion is tested with `attempted == total_controls`, and `limited` does not include `remaining_r5` ([stream_certificate.py:488-509](stream_certificate.py#L488-L509)). Thus, if all 238 selected slices pass, the run falls through to `PARTIAL`, with `full_cube_pass=false`, and returns exit status 2 at line 543 rather than reporting a successful subset run.
+* The final runtime estimate also uses `840 - attempted` ([stream_certificate.py:519-533](stream_certificate.py#L519-L533)). After a complete 238-slice subset it would report **602 remaining controls**, although the selected subset has none. During the run it likewise counts controls belonging to the other log and the excluded suffix.
+* `no_more_slices` uses the same 840 total ([stream_certificate.py:426-435](stream_certificate.py#L426-L435)), so the source polynomial is not released at the actual end of this subset. That is a resource-management defect, not evidence about polynomial sign.
 
-[coverage_r5.py:17-24](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/coverage_r5.py:17-24) bypasses these top-level status problems by counting per-record `PASS` flags, even while the file is `RUNNING`. That is useful for checkpoint inspection, but it is not a terminal subset validation or an integrated full-cube status. A final coverage check should verify the exact expected 238-control set, non-duplication, terminal run state, and every required record rather than relying only on the top-level label or a changing prefix.
+[coverage_r5.py:17-24](coverage_r5.py#L17-L24) bypasses these top-level status problems by counting per-record `PASS` flags, even while the file is `RUNNING`. That is useful for checkpoint inspection, but it is not a terminal subset validation or an integrated full-cube status. A final coverage check should verify the exact expected 238-control set, non-duplication, terminal run state, and every required record rather than relying only on the top-level label or a changing prefix.
 
 ### O3 — Verification boundary: the JSON passes are not self-certifying recursive proofs
 
 The JSON files store exact witness values, denominators, scales, conversion minima/maxima, supports, and proof statistics. They do **not** store the sparse slice dictionaries, converted Bernstein arrays, recursive leaf controls, or leaf boxes. Those summaries cannot be independently recomputed into the claimed r=5 recursive proofs from JSON alone.
 
-[halves_verify.py:65-108](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/halves_verify.py:65-108) checks 21 fixed-base exact values and canonical final/replay equality, and explicitly says that it does not replace the recursive base-cube proofs. My static checks found the recorded supports, weights, shapes, and binary node counts consistent, but I did not independently replay every r=5 tree. Accordingly, this audit finds no arithmetic objection to the examined HALVES construction; it does not independently reprove its `PASS_SUFFIX` or any STREAM recursive `PASS`.
+[halves_verify.py:65-108](halves_verify.py#L65-L108) checks 21 fixed-base exact values and canonical final/replay equality, and explicitly says that it does not replace the recursive base-cube proofs. My static checks found the recorded supports, weights, shapes, and binary node counts consistent, but I did not independently replay every r=5 tree. Accordingly, this audit finds no arithmetic objection to the examined HALVES construction; it does not independently reprove its `PASS_SUFFIX` or any STREAM recursive `PASS`.
 
 ### O4 — Lower-severity reproducibility and wording objections
 
-* The reproduction list in [STREAM.md:206-220](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/STREAM.md:206-220) omits both `--remaining-r5` and `coverage_r5.py`, although they are necessary to evaluate the proposed combined coverage.
-* The current [HALVES.md:235-238](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/HALVES.md:235-238) says “From any directory” but sets `LAB=unified-k/eight-lab`; that relative path does not work from an arbitrary directory.
-* [STREAM.md:271-279](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/STREAM.md:271-279) calls the fixed-base thresholds “original cleared polynomial units.” [ratio_fiber.py:18-25](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/ratio_fiber.py:18-25) actually stores exact `Fraction` slice values after rational base substitution, and line 46 prints their integer floors. The inequalities pass, but 4739235 and 5324 should be described as display floors in those evaluated rational units, not as a separate integer-cleared certificate.
+* The reproduction list in [STREAM.md:206-220](STREAM.md#L206-L220) omits both `--remaining-r5` and `coverage_r5.py`, although they are necessary to evaluate the proposed combined coverage.
+* The current [HALVES.md:235-238](HALVES.md#L235-L238) says “From any directory” but sets `LAB=unified-k/eight-lab`; that relative path does not work from an arbitrary directory.
+* [STREAM.md:271-279](STREAM.md#L271-L279) calls the fixed-base thresholds “original cleared polynomial units.” [ratio_fiber.py:18-25](ratio_fiber.py#L18-L25) actually stores exact `Fraction` slice values after rational base substitution, and line 46 prints their integer floors. The inequalities pass, but 4739235 and 5324 should be described as display floors in those evaluated rational units, not as a separate integer-cleared certificate.
 
 ## Mathematical and implementation checks with no objection found
 
@@ -66,15 +66,15 @@ For degree `n`, power `q`, and control `k`, the implemented weight is
 binom(n-q,k-q) / binom(n,k) = binom(k,q) / binom(n,q)   (q <= k),
 ```
 
-and zero when `q > k`. `make_slice` uses the left form and `ratio_fiber.py` uses the right form; the identity is correct. The denominator `prod_i binom(n_i,k_i)` is positive, so clearing it preserves sign. The half-slice clearing multiplier in [halves_certificate.py:98-121](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/halves_certificate.py:98-121) also has the correct `D/(d_j*den(w_j))` factor.
+and zero when `q > k`. `make_slice` uses the left form and `ratio_fiber.py` uses the right form; the identity is correct. The denominator `prod_i binom(n_i,k_i)` is positive, so clearing it preserves sign. The half-slice clearing multiplier in [halves_certificate.py:98-121](halves_certificate.py#L98-L121) also has the correct `D/(d_j*den(w_j))` factor.
 
 The short `stream_certificate.py` and `halves_certificate.py` self-tests both returned `PASS`. An independent fixed-base run of `ratio_fiber.py` returned `PASS`, matched the stored negative witness exactly, found exactly one negative root control at that base, and confirmed the left/right floors 4739235 and 5324. This witness defeats the unsplit independent-slice strategy; it is **not** a counterexample to the full 11-variable polynomial.
 
 ### 2. Outward rounding and int64 arithmetic
 
-The base conversion in [stream_certificate.py:188-246](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:188-246) uses exact Python integer tensor contraction followed by floor division. Python `//` rounds negative values downward as required. The scale bound is valid because each normalized power-to-Bernstein weight is at most one in absolute value.
+The base conversion in [stream_certificate.py:188-246](stream_certificate.py#L188-L246) uses exact Python integer tensor contraction followed by floor division. Python `//` rounds negative values downward as required. The scale bound is valid because each normalized power-to-Bernstein weight is at most one in absolute value.
 
-The de Casteljau recurrence at [stream_certificate.py:118-144](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py:118-144) likewise floors pair averages, preserving lower bounds under convex combinations. Independent checks performed for this audit were:
+The de Casteljau recurrence at [stream_certificate.py:118-144](stream_certificate.py#L118-L144) likewise floors pair averages, preserving lower bounds under convex combinations. Independent checks performed for this audit were:
 
 * all 24 converted coefficients of a deterministic three-variable test polynomial matched separately computed exact `Fraction` coefficients and floors;
 * 16 random rounded-split cases were bounded above by their exact de Casteljau children;

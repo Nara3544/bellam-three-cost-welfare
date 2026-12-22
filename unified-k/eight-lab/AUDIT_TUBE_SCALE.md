@@ -16,11 +16,11 @@ verifier were **not** replayed for this audit. The moving tube is a certificate
 at the milestone odds, not an all-scale certificate along the segment. Nothing
 here extends the diagonal-family claim to off-diagonal sellers or to H4.
 
-Sources: [README.md:252-290](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/README.md:252),
-[diag_scale_extension.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_scale_extension.py),
-[DIAG_TAYLOR_COVER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/DIAG_TAYLOR_COVER.md),
-[diag_taylor_cover_verify.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_taylor_cover_verify.py).
-The reproducible checks are in [audit_tube_scale_check.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/audit_tube_scale_check.py).
+Sources: [README.md:252-290](README.md#L252),
+[diag_scale_extension.py](diag_scale_extension.py),
+[DIAG_TAYLOR_COVER.md](DIAG_TAYLOR_COVER.md),
+[diag_taylor_cover_verify.py](diag_taylor_cover_verify.py).
+The reproducible checks are in [audit_tube_scale_check.py](audit_tube_scale_check.py).
 
 Run from `eight-lab`:
 

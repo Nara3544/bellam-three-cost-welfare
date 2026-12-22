@@ -4,12 +4,12 @@
 
 Reviewed this snapshot:
 
-- [ROOT_REFRESH.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ROOT_REFRESH.md)
-- [verify_129.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_129.py)
-- [verify_125.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_125.py)
-- [verify_121.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_121.py)
+- [ROOT_REFRESH.md](ROOT_REFRESH.md)
+- [verify_129.py](verify_129.py)
+- [verify_125.py](verify_125.py)
+- [verify_121.py](verify_121.py)
 
-Reference points: [verify_134.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_134.py), [PREFIX_MEAN.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PREFIX_MEAN.md), [prefix_mean.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/prefix_mean.py), [verify_mean_gap.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_mean_gap.py), [verify_band_mass.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_band_mass.py), [verify_tangent_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_tangent_price.py).
+Reference points: [verify_134.py](verify_134.py), [PREFIX_MEAN.md](PREFIX_MEAN.md), [prefix_mean.py](prefix_mean.py), [verify_mean_gap.py](verify_mean_gap.py), [verify_band_mass.py](verify_band_mass.py), [verify_tangent_price.py](verify_tangent_price.py).
 
 Method: line-by-line diff of all three target scripts against verify_134.py and against each other; traced every string replacement in the patch chains; cross-checked every numeric claim in ROOT_REFRESH.md against the corresponding code substitution; traced the `widened()` loading path for verify_band_mass.py. No replays executed, no git mutations, no delegation.
 
@@ -38,7 +38,7 @@ if 32*Q < U <= 36*Q and p:
     p=a
 ```
 
-- **Scope.** The guard `32*Q < U <= 36*Q` uses the band's right endpoint U. Since S ranges up to U within a band, this correctly captures "32 < S ≤ 36" as stated in [ROOT_REFRESH.md:5-6](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ROOT_REFRESH.md:5). At U=32 the block is skipped (strict inequality), consistent with S=32 belonging to the lower band.
+- **Scope.** The guard `32*Q < U <= 36*Q` uses the band's right endpoint U. Since S ranges up to U within a band, this correctly captures "32 < S ≤ 36" as stated in [ROOT_REFRESH.md:5-6](ROOT_REFRESH.md#L5). At U=32 the block is skipped (strict inequality), consistent with S=32 belonging to the lower band.
 - **Search interval.** `a,b=0,low-t` searches [0, L−t] as documented. The `if not test:break` guard prevents testing 0, so a=0 is never validated by a call — it serves only as the initial lower bound, which is safe because p=0 means "no positive floor" and is trivially admissible.
 - **Bisection invariant.** `test=(a+b+1)//2` is the ceiling midpoint. On success `a=test`; on failure `b=test-1`. The invariant "all values ≤ a pass, all values > b fail" is maintained throughout. 24 iterations on an interval of size at most ~16·10¹² gives resolution ~10⁶, sufficient for integer search.
 - **Zero interpretation.** The `and p` guard means p=0 skips the block entirely, matching "Zero has the same interpretation as in PROJECTED."

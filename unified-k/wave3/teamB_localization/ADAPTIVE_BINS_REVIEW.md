@@ -16,9 +16,9 @@ was not re-proved. No git mutations or further delegates were used.
 
 ## Files reviewed
 
-- [ADAPTIVE_BINS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md)
-- [adaptive_bins.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_bins.py)
-- [verify_150.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_150.py)
+- [ADAPTIVE_BINS.md](ADAPTIVE_BINS.md)
+- [adaptive_bins.py](adaptive_bins.py)
+- [verify_150.py](verify_150.py)
 
 The source templates and proof notes needed to check the transformations were
 read as supporting context, including DUAL_GAP, HARMONIC, OVERLAP,
@@ -29,8 +29,8 @@ templates.
 
 ### 1. Actual dual parameter and bins
 
-[ADAPTIVE_BINS.md:14-37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:14)
-and [adaptive_bins.py:2-20](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_bins.py:2)
+[ADAPTIVE_BINS.md:14-37](ADAPTIVE_BINS.md#L14)
+and [adaptive_bins.py:2-20](adaptive_bins.py#L2)
 implement lambda=29/50, rather than merely relabelling the old lambda=.55
 trial. The generated trial uses `dd(580000000,420000000)` for
 lambda/(1-lambda), the bin sentinel and successful assignment use 580000000,
@@ -63,7 +63,7 @@ For lambda=29/50, `c=(1-lambda)/lambda=21/29` and
     (1/c-1)/3 = 8/63.
 
 With `b<=39/50` and `h<=f<=4/25`, the mean-denominator bound in
-[ADAPTIVE_BINS.md:3-12](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:3)
+[ADAPTIVE_BINS.md:3-12](ADAPTIVE_BINS.md#L3)
 is exactly
 
     39/50 + (4/25)(8/63) = 2521/3150 = 0.800317460317... .
@@ -87,13 +87,13 @@ Therefore
 
     (z-C/B)/(1-b) = [J-(S+K)/B]/p.
 
-The transformation in [adaptive_bins.py:22-37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_bins.py:22)
+The transformation in [adaptive_bins.py:22-37](adaptive_bins.py#L22)
 changes the generated debit to the clamped lower numerator and changes its
 division to `dd(debit,P)`, where `P` is upper `p`. The lower `J`, upper `S`
 and fixed upper `kappa` in `B=1+kappa` make the numerator a lower bound;
 division by upper `p` keeps the debit lower and the hazard budget upper.
 This is the exact cancellation claimed in
-[ADAPTIVE_BINS.md:56-63](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:56),
+[ADAPTIVE_BINS.md:56-63](ADAPTIVE_BINS.md#L56),
 not an additional approximation using separately bounded `y` and `b`.
 
 ### 4. Normalized mass
@@ -132,10 +132,10 @@ boundary violations. This checks structure only, not the proof margins.
 
 ### O1 (nonblocking): the empty first bin is not actually skipped
 
-[ADAPTIVE_BINS.md:31-35](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:31)
+[ADAPTIVE_BINS.md:31-35](ADAPTIVE_BINS.md#L31)
 says that when the starting floor exceeds `.20`, the first check is redundant
 and the remaining bins cover all necessary scores. However
-[adaptive_bins.py:6-7](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_bins.py:6)
+[adaptive_bins.py:6-7](adaptive_bins.py#L6)
 always emits `(lam,200000000)`, and the generated C++ loop always executes
 that first iteration. If `lam>.20`, this is a reversed/empty bin and its
 arbitrary test can still set `good=False`.
@@ -148,9 +148,9 @@ the documentation to say that an empty-bin failure merely falls back.
 
 ### O2 (nonblocking): ten tangent iterations are undocumented here
 
-[verify_150.py:151-153](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_150.py:151)
+[verify_150.py:151-153](verify_150.py#L151)
 rewrites `ix<4` to `ix<10` and `range(4)` to `range(10)`. The parameter
-discussion in [ADAPTIVE_BINS.md:39-52](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:39)
+discussion in [ADAPTIVE_BINS.md:39-52](ADAPTIVE_BINS.md#L39)
 does not mention this generated-code change or its justification. The next
 window's LOCAL_DENOMINATOR note explicitly describes ten iterations as
 independent valid lower bounds; ADAPTIVE_BINS should state the same inherited
@@ -164,7 +164,7 @@ mode. Consequently I do not independently confirm the chord excess `7130150`
 trillionths, minimum projected margin `109647` trillionths, the nine C++ box
 counts `6163 8959 1224811 695397 159417 57067 11989 14349 17015`, successful
 exit statuses, or paired C++/Python agreement in
-[ADAPTIVE_BINS.md:74-82](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md:74).
+[ADAPTIVE_BINS.md:74-82](ADAPTIVE_BINS.md#L74).
 The 534-record/144024-cell counts were checked structurally as described
 above; the margins and box counts were not.
 

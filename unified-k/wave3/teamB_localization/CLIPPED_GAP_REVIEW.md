@@ -21,21 +21,21 @@ substitutions themselves match the 113-120 table in PROJECTED_MASS.md.
 
 Reviewed:
 
-- [CLIPPED_GAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/CLIPPED_GAP.md)
-- [clipped_gap.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py)
-- [verify_113.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_113.py)
-- [verify_117.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_117.py)
+- [CLIPPED_GAP.md](CLIPPED_GAP.md)
+- [clipped_gap.py](clipped_gap.py)
+- [verify_113.py](verify_113.py)
+- [verify_117.py](verify_117.py)
 - [/tmp/clip113.cpp](/tmp/clip113.cpp) and [/tmp/clip113.py](/tmp/clip113.py)
 
 I also checked the relevant definitions in
-[LIVE_GAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_GAP.md),
-[PROJECTED_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PROJECTED_MASS.md),
-[INITIAL_RATIO.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INITIAL_RATIO.md),
-[OVERLAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/OVERLAP.md),
-[TANGENT_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TANGENT_PRICE.md), and
-[PREFIX_MEAN.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PREFIX_MEAN.md).
+[LIVE_GAP.md](LIVE_GAP.md),
+[PROJECTED_MASS.md](PROJECTED_MASS.md),
+[INITIAL_RATIO.md](INITIAL_RATIO.md),
+[OVERLAP.md](OVERLAP.md),
+[TANGENT_PRICE.md](TANGENT_PRICE.md), and
+[PREFIX_MEAN.md](PREFIX_MEAN.md).
 For the concurrent wiring update I also inspected
-[kernel_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/kernel_price.py)
+[kernel_price.py](kernel_price.py)
 only for transformation interaction; I did not independently prove its
 separate kernel inequality.
 
@@ -43,7 +43,7 @@ Cheap checks only:
 
 - Static parameter and error-table audit of both drivers.
 - Removal and regeneration of the inserted block in each `/tmp` example;
-  the current [clipped_gap.py:2](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:2)
+  the current [clipped_gap.py:2](clipped_gap.py#L2)
   reproduced each original file exactly.
 - Python parsing of both drivers, the transformer, and `/tmp/clip113.py`;
   `g++ -std=c++17 -fsyntax-only` passed for `/tmp/clip113.cpp`.
@@ -62,7 +62,7 @@ For `Delta<=e`, PROJECTED_MASS with `D=e` gives
     barX >= 1 + (p*k' + 4.037 - e)/(1+p).
 
 The implementation at
-[clipped_gap.py:12](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:12)
+[clipped_gap.py:12](clipped_gap.py#L12)
 uses upper `P`, lower `k`, and downward `md`/`dd`. This is conservative:
 the fraction is decreasing in `p` on the stated domain because
 `k'<=1.63<4.037-e`; the transformer restricts `e<=1`, so even at `e=1`
@@ -80,16 +80,16 @@ The next three stages are also in the correct direction:
   upper `L`, lower `p`, and upward `du`.
 
 These are exactly the operations used by PROJECTED_MASS, as claimed at
-[CLIPPED_GAP.md:27](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/CLIPPED_GAP.md:27).
+[CLIPPED_GAP.md:27](CLIPPED_GAP.md#L27).
 
 ## 2. Initial length and initial integral
 
 The code uses `x=max(box_x,.133)` at
-[clipped_gap.py:18](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:18).
+[clipped_gap.py:18](clipped_gap.py#L18).
 Both drivers explicitly make the same `.134 -> .133` substitution at
-[verify_113.py:27](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_113.py:27)
+[verify_113.py:27](verify_113.py#L27)
 and
-[verify_117.py:27](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_117.py:27).
+[verify_117.py:27](verify_117.py#L27).
 The constant is conservative relative to the earlier `.134` startup
 floor. `box_x` is reset to zero outside the tangent block and is a
 validated lower iterate, not a fixed-point identification; this agrees
@@ -111,7 +111,7 @@ Integration gives
       = x^2/(2p) * (1+2x/(3p)).
 
 The implementation at
-[clipped_gap.py:19](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:19)
+[clipped_gap.py:19](clipped_gap.py#L19)
 uses upper `P` in both denominators and downward operations, so
 `initialX` is a lower bound. The initial interval and tail interval are
 disjoint in the LIVE_GAP decomposition, so adding the two credits does
@@ -145,7 +145,7 @@ box `p` preserves the lower bound. Therefore
     p*T >= p*t^2/(2m) * (1+2t/(3m)).
 
 The expression at
-[clipped_gap.py:17](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:17)
+[clipped_gap.py:17](clipped_gap.py#L17)
 decodes exactly to this bound. Its `2*m` and `3*m` denominators are
 correct; for the 113-116 example, `N=116`, `m=114`, and the generated
 constants are `228` and `342` at
@@ -162,12 +162,12 @@ Since `q<=p` and `I+p*T>=0`, replacing `1+1/q` by `1+1/p` is a valid,
 somewhat weaker bound. Under `Delta<=e`, replacing `barX` by lower `X`,
 `I` by `initialX`, and `p*T` by `dropX` proves `Delta>=B`. The multiplier
 at
-[clipped_gap.py:20](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/clipped_gap.py:20)
+[clipped_gap.py:20](clipped_gap.py#L20)
 uses upper `P` in `1+1/P`, lower `r`, and downward products, all in the
 conservative direction.
 
 The clipping argument at
-[CLIPPED_GAP.md:22](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/CLIPPED_GAP.md:22)
+[CLIPPED_GAP.md:22](CLIPPED_GAP.md#L22)
 is correct, including taking the maximum with the older unconditional
 floor `G` before clipping. Let `H=max(G,B)`:
 
@@ -193,7 +193,7 @@ down. The new estimate does not enter the main integral's independent
 ## 5. Driver parameter audit
 
 All checked substitutions agree with the recomputed-mesh table in
-[PROJECTED_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PROJECTED_MASS.md):
+[PROJECTED_MASS.md](PROJECTED_MASS.md):
 
 | Quantity | verify_113.py (113-116) | verify_117.py (117-120) |
 |---|---:|---:|
@@ -215,7 +215,7 @@ All checked substitutions agree with the recomputed-mesh table in
 
 The 113 driver alone replaces `F(249,100)` by `F(2486,1000)` in the
 scalar path at
-[verify_113.py:120](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_113.py:120),
+[verify_113.py:120](verify_113.py#L120),
 matching the documented `log(12)<2.486` scalar-only change.
 
 Initial error additions through band ends `24,29,30,32,36,42` are:
@@ -247,7 +247,7 @@ call and predate the current `kernel_price` composition.
 
 The drivers changed while this review was running. In the latest snapshot
 actually read,
-[verify_113.py:200](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_113.py:200)
+[verify_113.py:200](verify_113.py#L200)
 contains `s=kernel(credit(boost(s,116),116,32000000))`. This applies the
 clipped gap after the projected-mass boost and uses the correct 113-116
 parameters. The subsequent kernel transform targets the separate
@@ -256,7 +256,7 @@ variables or their error clip, so I found no composition conflict. Its
 separate mathematics was outside this review.
 
 In that same snapshot,
-[verify_117.py:197](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_117.py:197)
+[verify_117.py:197](verify_117.py#L197)
 still contains only `s=boost(s,120)`. The 117-120 clipped-gap wiring is
 therefore still missing. Because the files were updated concurrently,
 this wiring status should be rechecked if either driver changes again.

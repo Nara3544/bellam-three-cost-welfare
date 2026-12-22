@@ -27,8 +27,9 @@ Run: python3 -B one_inactive_verify.py
 from fractions import Fraction as Fr
 import random
 import sys
+from pathlib import Path
 
-sys.path.insert(0, "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c")
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 from inactive_toolkit import Seller, random_seller
 
 

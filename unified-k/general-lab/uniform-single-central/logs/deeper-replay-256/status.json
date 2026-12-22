@@ -11,8 +11,8 @@
   ],
   "archived_files": {
     "full-replay.md": {
-      "after": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228",
-      "before": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228"
+      "after": "a03e701fe9ce808277ecb91d8495fe3149b1788d781c102c27916116f9cf5476",
+      "before": "a03e701fe9ce808277ecb91d8495fe3149b1788d781c102c27916116f9cf5476"
     },
     "replay_optimized.py": {
       "after": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb",
@@ -23,7 +23,7 @@
     "/Library/Developer/CommandLineTools/usr/bin/python3",
     "-B",
     "-u",
-    "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/deeper_replay.py",
+    "unified-k/general-lab/uniform-single-central/deeper_replay.py",
     "--pieces",
     "256",
     "--jobs",
@@ -4851,7 +4851,7 @@
   ],
   "runtime_end_precision": "External stop recorded at this snapshot; no checker PASS or UNRESOLVED output was received.",
   "schema": 2,
-  "source": "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
+  "source": "unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
   "source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
   "started_utc": "2026-12-21T13:50:34.439150+00:00",
   "state": "STOPPED_INCOMPLETE",

@@ -1,4 +1,4 @@
-2026-12-21T13:01:59.165733+00:00 START pieces=16 guard=1e-10 log_dir=/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/logs/deeper-replay-16
+2026-12-21T13:01:59.165733+00:00 START pieces=16 guard=1e-10 log_dir=unified-k/general-lab/uniform-single-central/logs/deeper-replay-16
 2026-12-21T13:01:59.165838+00:00 SOURCE sha256=ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc
 2026-12-21T13:01:59.165903+00:00 OPTIMIZED_SOURCE sha256=d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043
 2026-12-21T13:01:59.165940+00:00 FULL_COVERAGE_SOURCE sha256=925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44

@@ -1,15 +1,15 @@
 # TERMINAL_TWO.md / verify_terminal_two.cpp / STRONG_EXPOSURE.md / verify_strong_exposure.py 独立監査（三者審査）
 
-対象: [TERMINAL_TWO.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_TWO.md)  
+対象: [TERMINAL_TWO.md](TERMINAL_TWO.md)  
 対象 SHA-256: `88ec800a471d20f406ad1ae5896383049377d39dffdf1e3faebbe23ef2404891`  
-対象: [verify_terminal_two.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_terminal_two.cpp)  
+対象: [verify_terminal_two.cpp](verify_terminal_two.cpp)  
 対象 SHA-256: `197a320c19f0d470ac5239d8b1ff428a3db1d061860bffb4ff9d9a7c7105366b`  
-対象: [STRONG_EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/STRONG_EXPOSURE.md)  
+対象: [STRONG_EXPOSURE.md](STRONG_EXPOSURE.md)  
 対象 SHA-256: `716b31846e7e8516f5514ccf85f07a3faf08df8cab6738f716241adcb23e37ed`  
-対象: [verify_strong_exposure.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_strong_exposure.py)  
+対象: [verify_strong_exposure.py](verify_strong_exposure.py)  
 対象 SHA-256: `c46660523aaf76ff719c4824c0e2d8d93f37a69b0e6253f32c1826a347432696`
 
-照合先: [TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md)、[EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)、[HOLE_VARIATION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HOLE_VARIATION.md)、[HYBRID_BOX.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HYBRID_BOX.md)、[TERMINAL_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_REVIEW.md)、[EXPOSURE_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE_REVIEW.md)、[finite-support/THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) (B)–(F)、[continuous/ADJACENT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/ADJACENT.md) §2、[continuous/SUPPORT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/SUPPORT.md) §3、[unified-k/prover/PREFIX_REDUCTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/PREFIX_REDUCTION.md) §0
+照合先: [TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md)、[EXPOSURE.md](EXPOSURE.md)、[HOLE_VARIATION.md](HOLE_VARIATION.md)、[HYBRID_BOX.md](HYBRID_BOX.md)、[TERMINAL_REVIEW.md](TERMINAL_REVIEW.md)、[EXPOSURE_REVIEW.md](EXPOSURE_REVIEW.md)、[finite-support/THEOREM.md](../../../finite-support/THEOREM.md) (B)–(F)、[continuous/ADJACENT.md](../../../continuous/ADJACENT.md) §2、[continuous/SUPPORT.md](../../../continuous/SUPPORT.md) §3、[unified-k/prover/PREFIX_REDUCTION.md](../../prover/PREFIX_REDUCTION.md) §0
 
 ## 判定
 
@@ -17,7 +17,7 @@
 
 結論の連鎖（k≥8、canonical one-high buyer、高値 1 正規化、`Y_i=(1−c_i)F_i/q`）:
 
-1. [TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md): `n(θ_1(1))>0`（full activation なら従う）の下で `Y_{m−1}=Y_m=x`。
+1. [TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md): `n(θ_1(1))>0`（full activation なら従う）の下で `Y_{m−1}=Y_m=x`。
 2. TERMINAL_TWO: full activation の下で `Y_{m−2}>x` は矛盾 → `Y_{m−2}≤x`。
 3. STRONG_EXPOSURE の Terminal implication: `Y_{m−1}=Y_m` のもとで j=m−2 の bypass（⟺ `Y_{m−2}<x`）は矛盾 → `Y_{m−2}≥x`。この部分は本文の主張どおり k≥4 で full activation 不要。
 4. 三場合は網羅的ゆえ `Y_{m−2}=Y_{m−1}=Y_m`、すなわち最後の3正ランクの高値 bid 利得 `(1−c_i)F_i=qY_i` が等しい。
@@ -50,7 +50,7 @@
 
 **(f) `1/q≤(t+ax)n+bxN≤ZN` — 証明を再構成、正しい。** high equality `Σf_i(1−c_i)n_K(θ_i(1))=1` を q で割ると `1/q=Σz_in_K(θ_i(1))`。nested cutoffs `θ_i(1)≤θ_j(1)=U`（i<j）と単調性から各項 `≤n`、`θ_m(1)=V` 項は `N`。ゆえに `1/q≤tn+axn+bxN`、さらに `n≤N` で `≤ZN`。
 
-**(g) "Full activation implies `1/q−1−Z<K(1−x)`" — 正しい（実は rank-1 の活性だけで十分）。** PREFIX_REDUCTION §0 より `(0,c_1]` 上 `n_K(u)=(K−M/(qu))⁺`、活性閾値 `ℓ_C=M/(qK)`。rank 1 が活性なら `θ_1(1)>ℓ_C`。また直接の reserve 掃引から `θ_1(1)=max(0,min(c_1,1−Y_max))≤1−Y_max≤1−x`（`Y_max≥Y_{m−1}=x`、m≥2）。ゆえに `M/q<Kθ_1(1)≤K(1−x)`、すなわち `1/q−1−Z<K(1−x)`。なお「full high activation」は両本文とも局所定義がなく、自然な読みは「全正ランクが H=1 で厳密活性（`n_K(θ_i(1))>0`、同値に `θ_i(1)>ℓ_C`）」（[UNIFIED_STATUS_AND_IMPOSSIBILITY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/UNIFIED_STATUS_AND_IMPOSSIBILITY.md) の "strict activation of all positive costs at H=1" と整合）。この不等式には rank-1 活性だけで十分で、TERMINAL_GLOBAL の仮定 `n(θ_1(1))>0` が既にそれを与える — 仮定は十分（やや過剰）である。
+**(g) "Full activation implies `1/q−1−Z<K(1−x)`" — 正しい（実は rank-1 の活性だけで十分）。** PREFIX_REDUCTION §0 より `(0,c_1]` 上 `n_K(u)=(K−M/(qu))⁺`、活性閾値 `ℓ_C=M/(qK)`。rank 1 が活性なら `θ_1(1)>ℓ_C`。また直接の reserve 掃引から `θ_1(1)=max(0,min(c_1,1−Y_max))≤1−Y_max≤1−x`（`Y_max≥Y_{m−1}=x`、m≥2）。ゆえに `M/q<Kθ_1(1)≤K(1−x)`、すなわち `1/q−1−Z<K(1−x)`。なお「full high activation」は両本文とも局所定義がなく、自然な読みは「全正ランクが H=1 で厳密活性（`n_K(θ_i(1))>0`、同値に `θ_i(1)>ℓ_C`）」（[UNIFIED_STATUS_AND_IMPOSSIBILITY.md](../../prover/UNIFIED_STATUS_AND_IMPOSSIBILITY.md) の "strict activation of all positive costs at H=1" と整合）。この不等式には rank-1 活性だけで十分で、TERMINAL_GLOBAL の仮定 `n(θ_1(1))>0` が既にそれを与える — 仮定は十分（やや過剰）である。
 
 **(h) `Z<4` — 正しい。** `N≥1/(qZ)≥exp(Z)/Z`（(b),(f) より）、`N≤K+1≤111/20=5.55<exp(4)/4≈13.65`、`exp(Z)/Z` は `Z≥1` で増加 → `Z<4`。初期箱 `t∈[0,4]` は `t≤Z<4` を覆う。
 
@@ -102,7 +102,7 @@
 
 ## 6. 留保
 
-1. **Frozen certificate の unfolding 機構:** TERMINAL_TWO の stationarity 等式（b 変分の `N` 式、a 変分の左微分上界）と不等式 (1)、およびスロープ上界 `p₁,p₂` の導出は、TERMINAL_GLOBAL の frozen derivative 式とツリー unfolding（`−Hδ'`）に依拠する。代数的整合性・速度・界の向き・コード実装はすべて検証したが、unfolding 自体の完全な再導出は本レビューでも行っていない（[TERMINAL_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_REVIEW.md) の留保 1 と同じ）。
+1. **Frozen certificate の unfolding 機構:** TERMINAL_TWO の stationarity 等式（b 変分の `N` 式、a 変分の左微分上界）と不等式 (1)、およびスロープ上界 `p₁,p₂` の導出は、TERMINAL_GLOBAL の frozen derivative 式とツリー unfolding（`−Hδ'`）に依拠する。代数的整合性・速度・界の向き・コード実装はすべて検証したが、unfolding 自体の完全な再導出は本レビューでも行っていない（[TERMINAL_REVIEW.md](TERMINAL_REVIEW.md) の留保 1 と同じ）。
 2. **「full high activation」の定義欠如:** 両本文とも局所定義がない。自然な読み（全正ランクが H=1 で厳密活性 `n_K(θ_i(1))>0`）の下では使用される帰結はすべて検証済みで、かつ (g) の不等式は rank-1 活性だけで十分である。読者がより弱い意味に解した場合、TERMINAL_TWO の適用範囲は変わりうる — 定義の明記を推奨する。
 3. **外部依存:** TERMINAL_GLOBAL（`n(θ_1(1))>0` と k≥8 が必要、`K≤91/20` は k=8 witness 由来）、EXPOSURE.md、HOLE_VARIATION.md、finite-support/THEOREM.md (B)–(F)、ADJACENT §2、SUPPORT §3 はそれぞれのレビュー済み・引用元として整合性を確認したのみで再証明していない。
 4. **区間証明の経験的マージン:** §3 の minor notes (i) — 二つの除算分母の正性は実行時の計測マージンに支えられている。決定論的実行ゆえ `PASS 836585` は成立するが、文書上の証明はない。

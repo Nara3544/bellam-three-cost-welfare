@@ -171,7 +171,7 @@ validated order. Confirmed.
 
 1. **Harmonic triangle applied without verifying λz≤Z**
    ([OVERLAP.md §2, "Its triangle ends by Z since λz≤Z"]; 
-   [verify_overlap.py finite(), the `lam`/`unused`/`frac`/`j+=` block](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_overlap.py)).
+   [verify_overlap.py finite(), the `lam`/`unused`/`frac`/`j+=` block](verify_overlap.py)).
    The formula λ/(2(1−λ))·(m/D)² is the area of the *full* triangle
    ∫₀^{mλ/(1−λ)} [m−(1/λ−1)u]/D² du. It equals the true improvement
    only when the triangle fits inside [0,Z], i.e. mλ/(1−λ) ≤ Z, which
@@ -208,7 +208,7 @@ validated order. Confirmed.
 ## Notes (nonblocking)
 
 - The `start` patch in `finite()`
-  ([verify_overlap.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_overlap.py))
+  ([verify_overlap.py](verify_overlap.py))
   does `c.replace(start, ...)` for `'if budget<=j:'` without the
   `assert c.count(start)==1` guard that the adjacent for-loop patch
   has. The count is 1 by construction (the for-loop replace preserves

@@ -1,9 +1,9 @@
 # LIVE_BLOCK.md independent audit
 
-Target: [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md)  
+Target: [LIVE_BLOCK.md](LIVE_BLOCK.md)  
 Target SHA-256: `0458a38f47acefb35281183baa68ce010a58ffc17074e588659bbf14b60e9c23`
 
-Checked against: [finite-support/THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) (B)–(F), [TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md), [INACTIVE_TRANSFER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_TRANSFER.md), [EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md), [FIRST_IDENTITY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FIRST_IDENTITY.md)
+Checked against: [finite-support/THEOREM.md](../../../finite-support/THEOREM.md) (B)–(F), [TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md), [INACTIVE_TRANSFER.md](INACTIVE_TRANSFER.md), [EXPOSURE.md](EXPOSURE.md), [FIRST_IDENTITY.md](FIRST_IDENTITY.md)
 
 ## Verdict
 

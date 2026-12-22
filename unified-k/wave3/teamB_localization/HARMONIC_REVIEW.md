@@ -6,7 +6,7 @@ No blocking analytic-inequality or interval-direction finding in the reviewed sn
 
 ## Nonblocking objection
 
-1. [PREFIX_RESIDUAL.md:14](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PREFIX_RESIDUAL.md:14) asserts `B<1` without proof, although the subsequent division by `1−B` depends on it. Add the short justification from the source definitions: the zero-cost atom gives `L_{c_j}=E(c_j)/F≥Qc_j`, hence
+1. [PREFIX_RESIDUAL.md:14](PREFIX_RESIDUAL.md#L14) asserts `B<1` without proof, although the subsequent division by `1−B` depends on it. Add the short justification from the source definitions: the zero-cost atom gives `L_{c_j}=E(c_j)/F≥Qc_j`, hence
    `
    B≤Σ_j(f_j/F)(c_j−h)/(LQc_j)≤(1−Q)/(LQ)<1
    `
@@ -14,10 +14,10 @@ No blocking analytic-inequality or interval-direction finding in the reviewed sn
 
 ## Checks with no objection
 
-- [HARMONIC.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HARMONIC.md): the denominator majorization telescopes in the stated direction, AM-GM and the Cauchy quadratic give (1), and the count-free logarithm is smaller than the finite-count `J`. The unused-gain debit correctly gives `Σw_i/y_i≤a′`; upper `z` is used for upper `d`, while lower `z` is used for the debit in upper `a′`. The rectangle calculation gives excess `U²/2+ρU³/6`, and Jensen gives the stated `ρ length³/(6n²)` correction.
-- [verify_five_harmonic.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_five_harmonic.cpp): `product5` is a positive-series lower bound for five live ranks. The score update uses lower `J` and upper `budget` in both positions of `a′J/(a′−J)`; the mass update correctly retains `a`. The new cubic term has `6n²=150` and conservative interval endpoints.
-- [LEAF_COVARIANCE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LEAF_COVARIANCE.md): `L(y)` is nonincreasing, including at ties; both reversed-covariance steps have the required directions. The two price conditions follow from (1), and the displayed quadratic root is correct. Its lower evaluation uses upper `S` and lower `c,Q`, as stated.
-- [PREFIX_RESIDUAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PREFIX_RESIDUAL.md) and [verify_prefix_residual.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_prefix_residual.py): the transfer excess is at least `(c_j−h)n(v)/L`, yielding `S≥P₀−C/Q+BS`. The activation test is conservatively rearranged as `(1−Q)b≤μ+Qh`. The `a/x` monotonicity checks are made after replacing `a` by its lower bound, and the mean, price-cap, charge, and square-root endpoints are in conservative directions.
+- [HARMONIC.md](HARMONIC.md): the denominator majorization telescopes in the stated direction, AM-GM and the Cauchy quadratic give (1), and the count-free logarithm is smaller than the finite-count `J`. The unused-gain debit correctly gives `Σw_i/y_i≤a′`; upper `z` is used for upper `d`, while lower `z` is used for the debit in upper `a′`. The rectangle calculation gives excess `U²/2+ρU³/6`, and Jensen gives the stated `ρ length³/(6n²)` correction.
+- [verify_five_harmonic.cpp](verify_five_harmonic.cpp): `product5` is a positive-series lower bound for five live ranks. The score update uses lower `J` and upper `budget` in both positions of `a′J/(a′−J)`; the mass update correctly retains `a`. The new cubic term has `6n²=150` and conservative interval endpoints.
+- [LEAF_COVARIANCE.md](LEAF_COVARIANCE.md): `L(y)` is nonincreasing, including at ties; both reversed-covariance steps have the required directions. The two price conditions follow from (1), and the displayed quadratic root is correct. Its lower evaluation uses upper `S` and lower `c,Q`, as stated.
+- [PREFIX_RESIDUAL.md](PREFIX_RESIDUAL.md) and [verify_prefix_residual.py](verify_prefix_residual.py): the transfer excess is at least `(c_j−h)n(v)/L`, yielding `S≥P₀−C/Q+BS`. The activation test is conservatively rearranged as `(1−Q)b≤μ+Qh`. The `a/x` monotonicity checks are made after replacing `a` by its lower bound, and the mean, price-cap, charge, and square-root endpoints are in conservative directions.
 
 ## Reviewed snapshots
 

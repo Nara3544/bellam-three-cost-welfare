@@ -8,5 +8,5 @@ BOX 6: t=0.650 order=2 floor=+3.427e-07 Qlo=+6.854e-04 X signs=-1,1 margins=(1.1
 BOX 7: t=0.750 order=2 floor=+4.613e-07 Qlo=+6.717e-04 X signs=-1,1 margins=(1.162e-02,1.291e-02) seconds=10.56
 BOX 8: t=0.850 order=2 floor=+5.934e-07 Qlo=+6.582e-04 X signs=-1,1 margins=(1.181e-02,1.268e-02) seconds=10.94
 BOX 9: t=0.950 order=2 floor=+7.390e-07 Qlo=+6.450e-04 X signs=-1,1 margins=(1.207e-02,1.237e-02) seconds=10.81
-PASS all-scale seven-hazard tube radius 1/100000 on [0,1]; 10 boxes; exact results /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_results.json
+PASS all-scale seven-hazard tube radius 1/100000 on [0,1]; 10 boxes; exact results unified-k/eight-lab/radial_tube_results.json
 elapsed=147.98s

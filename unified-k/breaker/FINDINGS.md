@@ -1,6 +1,6 @@
 # Adversarial Breaker Findings: Finite-$k$ Unified Reductions
 
-**Scope.** All scripts, data, and verifiers live exclusively inside `unified-k/breaker/`. No tracked files outside this directory were modified, and no `git commit` / `git push` was run. Every claimed upper-bound witness and every claimed counterexample is verified in **pure Python stdlib `fractions.Fraction` arithmetic** (zero floats, assertions enabled, never `-O`) via independent checkers ([verify_witnesses_k8_9_10.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_witnesses_k8_9_10.py) and [verify_counterexamples.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_counterexamples.py)).
+**Scope.** All scripts, data, and verifiers live exclusively inside `unified-k/breaker/`. No tracked files outside this directory were modified, and no `git commit` / `git push` was run. Every claimed upper-bound witness and every claimed counterexample is verified in **pure Python stdlib `fractions.Fraction` arithmetic** (zero floats, assertions enabled, never `-O`) via independent checkers ([verify_witnesses_k8_9_10.py](verify_witnesses_k8_9_10.py) and [verify_counterexamples.py](verify_counterexamples.py)).
 
 > **Sign convention check.** Throughout, $K = \gamma/(1-\gamma)$ and $\lambda = 1/(1+K)$, so $\gamma = K/(1+K)$ is **strictly increasing** in $K$ and $n_K(v) = N_K(v)/\lambda$ is **nondecreasing** in $K$. Thus:
 > - At $K < K_D^{(k)}$, the target welfare $\gamma < \tau_D^{(k)}$ is easier (if **H4** holds, $S(a, Y; K) < 1$ everywhere).
@@ -11,13 +11,13 @@
 
 ## 1. Benchmark cross-check ($k=3,\dots,7$) and new exact witnesses ($k=8,9,10$)
 
-[canonical_k.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/canonical_k.py) implements true adverse-tie missed-cost thresholds $\theta_i(v)$ (handling arbitrary bypassed profits and $q < \max_m F_m(v - c_m)$), exact piecewise-smooth running-sup canonical envelopes $n_K(v)$ (with an exact rational derivative-monotonicity shortcut giving zero-width evaluations on monotone segments and sound rational branch-and-bound on non-monotone segments), staircase witness construction, and an independent primal reserve-ratio audit over all exact cuts, open-interval midpoints, and tail.
+[canonical_k.py](canonical_k.py) implements true adverse-tie missed-cost thresholds $\theta_i(v)$ (handling arbitrary bypassed profits and $q < \max_m F_m(v - c_m)$), exact piecewise-smooth running-sup canonical envelopes $n_K(v)$ (with an exact rational derivative-monotonicity shortcut giving zero-width evaluations on monotone segments and sound rational branch-and-bound on non-monotone segments), staircase witness construction, and an independent primal reserve-ratio audit over all exact cuts, open-interval midpoints, and tail.
 
 Self-tests verified:
 - Exact adverse-tie $\theta_i(v)$ matches brute-force bid enumeration across random ordered, bypassed, $q < \max$, and exact-tie instances ($k = 3,\dots,7$).
 - Exact rational `Fraction` primal audit and canonical score $S = [1, 1]$ reproduce all repo witnesses for $k = 3, 4, 5, 6, 7$ (`four-cost/ENCLOSURE.md`, `five-cost/verify.py`, `six-cost/verify_upper.py`, `seven-cost/upper.py`, and `verify.py` for $k=3$ where the explicit witness is $K = 38653/6825$, $\tau \approx 0.849927437442$, while the optimal $k=3$ staircase is $\tau_D^{(3)} \approx 0.849633306131$).
 
-New exact rational upper-bound witnesses for **$k = 8, 9, 10$** are stored in [witnesses_k8_9_10.json](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/witnesses_k8_9_10.json) and verified in pure stdlib `Fraction` (all $1 + 2^{k-2}$ buyer values, all cuts/probes, `best_R = 0`, canonical score exactly `1`, and strict uniform bound $W_R < \tau_{\text{hi}} \cdot W^*$ across every probe):
+New exact rational upper-bound witnesses for **$k = 8, 9, 10$** are stored in [witnesses_k8_9_10.json](witnesses_k8_9_10.json) and verified in pure stdlib `Fraction` (all $1 + 2^{k-2}$ buyer values, all cuts/probes, `best_R = 0`, canonical score exactly `1`, and strict uniform bound $W_R < \tau_{\text{hi}} \cdot W^*$ across every probe):
 
 | $k$ | Buyers ($1+2^{k-2}$) | Cuts / Probes | $\tau_{\text{upper}}^{(k)}$ (exact enclosure) | $K_{\text{upper}}^{(k)} = \tau/(1-\tau)$ | $\Gamma + \frac{C}{k} + \frac{C_2}{k^2}$ | $k^3(\tau - \text{asymp}_2)$ |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -38,7 +38,7 @@ Here $\Gamma \approx 0.8015037351341864$ (corresponding to $K_\Gamma = \Gamma/(1
 
 ## 2. Verdict summary on all hypotheses
 
-Every exact counterexample below is stored in [counterexamples.json](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/counterexamples.json) and independently verified (**16/16 PASS**) in pure stdlib `fractions.Fraction` by [verify_counterexamples.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_counterexamples.py).
+Every exact counterexample below is stored in [counterexamples.json](counterexamples.json) and independently verified (**16/16 PASS**) in pure stdlib `fractions.Fraction` by [verify_counterexamples.py](verify_counterexamples.py).
 
 | Hypothesis | Global (arbitrary feasible seller) | $S \ge 1$ outside $(K_D^{(k)}, K_D^{(k-1)})$ (large $K$) | $S \ge 1$ strictly inside $(K_D^{(k)}, K_D^{(k-1)})$ | Notes / Exact witness key |
 | :--- | :--- | :--- | :--- | :--- |
@@ -101,7 +101,7 @@ Every single claim in Sections 1–3 reflects the post-fix, independently verifi
 ## 5. Exact replay commands (pure stdlib Python 3.12, assertions enabled)
 
 ```sh
-PY=/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+PY=python3.12
 DIR=unified-k/breaker
 "$PY" -B "$DIR/canonical_k.py"
 "$PY" -B "$DIR/verify_witnesses_k8_9_10.py"

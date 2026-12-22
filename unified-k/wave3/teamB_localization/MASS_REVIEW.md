@@ -1,11 +1,11 @@
 # INACTIVE_MASS.md independent audit
 
-Target: [INACTIVE_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_MASS.md)  
+Target: [INACTIVE_MASS.md](INACTIVE_MASS.md)  
 Target SHA-256: `4992624925630526b2cda36873dbd0b6d87b510c0a6076846f002916aead23cb`  
-Script: [verify_inactive_mass.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_inactive_mass.py)  
+Script: [verify_inactive_mass.py](verify_inactive_mass.py)  
 Script SHA-256: `e4160392a678b2dc662db28a7501ba57ef5ef534f8c2c916ab0bd0fcbd54a39a`
 
-Checked against: [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md), [INACTIVE_TRANSFER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_TRANSFER.md), [TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md), [EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md), [finite-support/THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) (B)–(F), [continuous/ADJACENT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/ADJACENT.md) §2, [LIVE_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_REVIEW.md), [INACTIVE_GAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_GAP.md) (downstream consumer).
+Checked against: [LIVE_BLOCK.md](LIVE_BLOCK.md), [INACTIVE_TRANSFER.md](INACTIVE_TRANSFER.md), [TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md), [EXPOSURE.md](EXPOSURE.md), [finite-support/THEOREM.md](../../../finite-support/THEOREM.md) (B)–(F), [continuous/ADJACENT.md](../../../continuous/ADJACENT.md) §2, [LIVE_REVIEW.md](LIVE_REVIEW.md), [INACTIVE_GAP.md](INACTIVE_GAP.md) (downstream consumer).
 
 ## Verdict
 
@@ -85,5 +85,5 @@ Summing with INACTIVE_TRANSFER's identity (2) — re-derived: the scaling variat
 
 - External dependencies (THEOREM.md (B)–(F), ADJACENT §2's high equality, TERMINAL_GLOBAL's frozen-certificate framework, LIVE_BLOCK's setting facts, INACTIVE_TRANSFER's variation arguments) were checked for consistency and re-derived where feasible, not re-proved from scratch.
 - The empirical spot-checks validate the algebra and bid comparisons on arbitrary sellers, not the attaining-seller hypotheses themselves; they are auxiliary evidence, not a proof.
-- Downstream: [INACTIVE_GAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_GAP.md) consumes q > 1/3, (1) and (2); its use is consistent with this audit (its "t < log 3 by q > 1/3" follows from C/Q = 1/q < 3 and Q ≤ 1).
+- Downstream: [INACTIVE_GAP.md](INACTIVE_GAP.md) consumes q > 1/3, (1) and (2); its use is consistent with this audit (its "t < log 3 by q > 1/3" follows from C/Q = 1/q < 3 and Q ≤ 1).
 - This review covers SHA-256 `49926249…ad23cb` (doc) and `e4160392…54a39a` (script). Any subsequent edit requires re-review.

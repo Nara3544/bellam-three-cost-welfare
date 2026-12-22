@@ -273,7 +273,7 @@ Accordingly, the result is a complementary scale-stationarity restriction, not g
 From this directory, with assertions enabled:
 
 ```sh
-PY=/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+PY=python3.12
 
 "$PY" -B diag_radial_bracket.py identities
 "$PY" -B diag_radial_bracket.py boxes --radii 1/1000 --max-steps 16 --target 1/1000000

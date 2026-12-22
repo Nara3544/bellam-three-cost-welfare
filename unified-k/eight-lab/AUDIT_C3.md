@@ -51,7 +51,7 @@ Consequence: F ≤ 1 implies J < 1 **strictly** (since J ≤ F − gap < F ≤ 1
 
 **Reproducible command:**
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/scratch_shared_review
+cd ../scratch_shared_review
 $PY -B attack_c3_endpoint_v.py   # scans 300 profiles for F-J gap, dense v-cutoff scan
 ```
 
@@ -67,7 +67,7 @@ C3.md's language is careful ("battery minimum"), but the EXCLUDED-ALL interval v
 
 **Reproducible command:**
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/scratch_shared_review
+cd ../scratch_shared_review
 $PY -B attack_c3_beta.py   # 62-profile beta sign search
 ```
 
@@ -105,7 +105,7 @@ C3.md §9 item 8 acknowledges this ("no region-level tie certificate exists at k
 
 **Reproducible command:**
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/scratch_shared_review
+cd ../scratch_shared_review
 $PY -B attack_c3_jump_b2.py   # jump size at 6 different base points
 ```
 
@@ -199,8 +199,8 @@ B2.md posts six critiques. C3.md §6 responds to four of them (as B2-1 through B
 ## 5. Reproducible commands
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
-PY=/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+cd unified-k/eight-lab
+PY=python3.12
 
 # Replay C3's own certificates (all pass)
 $PY -B c3_ordered_majorant.py
@@ -209,7 +209,7 @@ $PY -B c3_deviations.py
 $PY -B c3_adverse_ties.py
 
 # Independent attack scripts (this audit)
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/scratch_shared_review
+cd ../scratch_shared_review
 $PY -B attack_c3_beta.py         # Objection 2: 62-profile beta sign search
 $PY -B attack_c3_endpoint_v.py   # Objections 1,3: F-J gap scan + dense v-cutoff scan
 $PY -B attack_c3_jump_b2.py      # Objections 4,5: jump at 6 base points + B2 protocol comparison

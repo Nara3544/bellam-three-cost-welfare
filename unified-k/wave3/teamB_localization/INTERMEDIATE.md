@@ -122,6 +122,6 @@ returned to Astra.
 
 ## Reproduction
 
-    PY=/Users/narakensei/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/bin/python3.12
+    PY=python3.12
     "$PY" -B intermediate.py        # part A: witness identities + evidence; part B: lemma tests
     "$PY" -B verify_switch.py       # switch identity vs forward differentiation (unchanged)

@@ -24,11 +24,11 @@ or further delegates were used.
 
 ## Files reviewed
 
-- [SHORTER_FLOOR.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHORTER_FLOOR.md)
-- [narrow_bins.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/narrow_bins.py)
-- [verify_144.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py)
-- [DENSITY_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DENSITY_PRICE.md)
-- [density_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/density_price.py)
+- [SHORTER_FLOOR.md](SHORTER_FLOOR.md)
+- [narrow_bins.py](narrow_bins.py)
+- [verify_144.py](verify_144.py)
+- [DENSITY_PRICE.md](DENSITY_PRICE.md)
+- [density_price.py](density_price.py)
 
 Supporting context read: ADAPTIVE_BINS.md, ADAPTIVE_BINS_REVIEW.md,
 verify_139.py, verify_density_price.py.
@@ -42,7 +42,7 @@ The upper-numerator bound
 The second-harmonic bound
 `.78+.08·7/27 = 0.80074074`, inverse square `1.559610 > 1.55`, holds.
 The parameter replacements in
-[verify_144.py:7-23](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:7)
+[verify_144.py:7-23](verify_144.py#L7)
 match the MD exactly for n=149, 143 chord steps, e=.025, κ=4.063,
 B=5.063, shifts .06875/.0688 and .0625, legacy .075, sub-20 .107,
 sub-24 .0653, r_lo≥.0197 reduction .0642, and coarse length .133.
@@ -61,7 +61,7 @@ for all a,v ≥ 0 (confirmed on a sample grid). Since
 holds in both branches (when the RHS bracket is positive, the difference
 reduces to LHS ≥ negative number; when nonpositive, it is the stated
 nonnegativity). The fixed-point rounding directions in
-[density_price.py:5-20](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/density_price.py:5)
+[density_price.py:5-20](density_price.py#L5)
 are conservative: `dd` for the first fraction (down), `du` for the second
 (up), `max(0, …)` for the positive part, `md`/`mu`/`dd` for the final
 S/A-weighted division (all lower-bound directions). The clip at .85
@@ -70,26 +70,26 @@ replaces the older .69 as documented.
 ### 3. Triangle constants and case count verified
 
 Both exact triangle constants in
-[verify_density_price.py:16-19](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_density_price.py:16)
+[verify_density_price.py:16-19](verify_density_price.py#L16)
 hold: `(0.78+0.16·8/63)²·1.55 = 0.992787 < 1` (λ=.58, f≤.16) and
 `(0.78+0.08·7/27)²·1.55 = 0.993838 < 1` (λ=.64, f≤.08). The rational
 case count in the test loops is exactly 3150, matching
-[DENSITY_PRICE.md:40](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DENSITY_PRICE.md:40).
+[DENSITY_PRICE.md:40](DENSITY_PRICE.md#L40).
 
 ### 4. Projected error values: MD vs code mismatch (blocking)
 
-[SHORTER_FLOOR.md:20-23](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHORTER_FLOOR.md:20)
+[SHORTER_FLOOR.md:20-23](SHORTER_FLOOR.md#L20)
 states total projected errors `.06719, .07643, .06281, .05423, .04554`.
-[verify_144.py:10](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:10)
+[verify_144.py:10](verify_144.py#L10)
 hardcodes `3719, 4643, 5281, 5423, 4554` (i.e. `.03719, .04643, .05281,
 .05423, .04554`). The first three differ by exactly `.03, .03, .01`;
 bands 32 and 36 match exactly. The reduced values `.04732` and `.02637`
 match the code's `4732` and `2637`.
 
 The identical pattern appears in the 139–143 trial:
-[DENSITY_PRICE.md:55-57](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DENSITY_PRICE.md:55)
+[DENSITY_PRICE.md:55-57](DENSITY_PRICE.md#L55)
 states `.06935, .07896, .06542, .05693, .04842` while
-[verify_139.py:10](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_139.py:10)
+[verify_139.py:10](verify_139.py#L10)
 hardcodes `3935, 4896, 5542, 5693, 4842` — again off by `.03, .03, .01`
 on the first three bands, exact match on the last two.
 
@@ -104,7 +104,7 @@ independently confirmed from the static code.
 
 ### 5. narrow_bins.py transformation logic
 
-[narrow_bins.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/narrow_bins.py)
+[narrow_bins.py](narrow_bins.py)
 duplicates the `if lam>=…` block, producing a `narrow` variant (λ=.64,
 bins extended through .64, 1−λ=.36, f-bound halved .16→.08) placed
 before the `basic` variant (guarded with `lam!=640000000`). The tail
@@ -148,7 +148,7 @@ Several replacements lack count assertions:
 
 ### O4 (nonblocking): refine() accepts p=0 without root verification
 
-In [verify_144.py:77-88](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:77),
+In [verify_144.py:77-88](verify_144.py#L77),
 the `while p:` loop decrements p by 0.01% per iteration until
 `env['root'](low,t,p)` succeeds. If all positive p fail, p reaches 0
 and the loop exits; `[t,x,0]` is appended without ever calling
@@ -160,10 +160,10 @@ but the code does not document it at the loop site.
 ### O5 (nonblocking): two different thresholds for the same error reduction
 
 The Python dict path uses `L>=31*Q` and `L>=33*Q`
-([verify_144.py:126-129](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:126))
+([verify_144.py:126-129](verify_144.py#L126))
 for the [31,32] and [33,36] error reductions. The C++/alternative path
 uses `md(p,U+k)>=30*U` and `md(p,U+k)>=32*U`
-([verify_144.py:136-137](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:136)).
+([verify_144.py:136-137](verify_144.py#L136)).
 These reference different numbers (31/33 vs 30/32) for what the MD
 describes as the same reduction. They may be equivalent under the
 relationship between p, U, k, and L, but the equivalence is not
@@ -172,7 +172,7 @@ demonstrated in either file.
 ### O6 (nonblocking): bonus `spare` computed before original slope reduction
 
 In the bonus insertion at
-[verify_144.py:49-63](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:49),
+[verify_144.py:49-63](verify_144.py#L49),
 `spare=max(0,box_w-slope)` is computed before the original
 `slope-=md(dd(min(a,box_x),P),max(0,box_w-slope))` line. The bonus then
 uses this pre-reduction `spare` to compute additional savings. If the
@@ -182,10 +182,10 @@ may be intentional but is undocumented.
 
 ### O7 (nonblocking): density_price Python/C++ numerator variables differ
 
-[density_price.py:10](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/density_price.py:10)
+[density_price.py:10](density_price.py#L10)
 Python uses `md(band[0]*U,area)`; the C++ path uses `md(u.Slo*U,area)`.
 These must represent the same quantity S in their respective source
-contexts. In [verify_density_price.py:33](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_density_price.py:33),
+contexts. In [verify_density_price.py:33](verify_density_price.py#L33),
 the test mock sets `band=(24,29)` making `band[0]=24`, which does not
 obviously correspond to S≈4.037. Either the test mock does not
 faithfully represent the real `band[0]`, or the Python and C++ paths
@@ -193,7 +193,7 @@ compute different numerators. The equivalence should be documented.
 
 ### O8 (nonblocking): unasserted replacement `"+'67'"` → `"+'66'"`
 
-[verify_144.py:110](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_144.py:110)
+[verify_144.py:110](verify_144.py#L110)
 replaces `"+'67'"` with `"+'66'"` without a count assert. If this pattern
 appears multiple times or in an unexpected context, the substitution
 could be incorrect. All other replacements in the same block have

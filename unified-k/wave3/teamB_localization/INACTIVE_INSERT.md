@@ -134,7 +134,7 @@ All numerics use an exact-rational cutoff formula (verified against brute-force 
 ## 8. Reproduction
 
 Scripts (exact rational arithmetic, Python 3; outside the repository, scratch parent directory):
-`/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/inactive_toolkit.py` (seller/cutoff/envelope toolkit; L1, L2, cutoff formula vs brute force),
+`../inactive_toolkit.py` (seller/cutoff/envelope toolkit; L1, L2, cutoff formula vs brute force),
 `inactive_transform.py` (T1–T5, derivatives),
 `inactive_explore.py` (L4, L5 + random branch scan),
 `inactive_path.py` (Lemma G, along-path margins),

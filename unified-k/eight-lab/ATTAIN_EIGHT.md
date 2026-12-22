@@ -583,7 +583,7 @@ the `γ_7` gap (§6), and the automatic exclusion of the zero-benchmark limit
 ## 10. Reproducible commands
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+cd unified-k/eight-lab
 
 # Verify the key numerical inequalities used in this note
 python3 -B attain_eight_verify.py

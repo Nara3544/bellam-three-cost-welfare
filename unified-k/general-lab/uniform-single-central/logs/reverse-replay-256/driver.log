@@ -1,8 +1,8 @@
-2026-12-21T14:25:52.475916+00:00 START pieces=256 archive=0..95 pending=160 jobs=3 order=255..96 guard=1e-10 log_dir=/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/logs/reverse-replay-256
+2026-12-21T14:25:52.475916+00:00 START pieces=256 archive=0..95 pending=160 jobs=3 order=255..96 guard=1e-10 log_dir=unified-k/general-lab/uniform-single-central/logs/reverse-replay-256
 2026-12-21T14:25:52.476013+00:00 SOURCE sha256=ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc
 2026-12-21T14:25:52.476053+00:00 OPTIMIZED_SOURCE sha256=d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043
 2026-12-21T14:25:52.476084+00:00 FULL_COVERAGE_SOURCE sha256=925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44
-2026-12-21T14:25:52.476124+00:00 ARCHIVE_VERIFIED status_sha256=58e7a192c41df09fc7a31b27dd28ecd7f749625cc55194d6d0a81753bcc7d3a1 hashes_sha256=3bbd0caed0a29805dc7d34c638d76beb3af206da4148b3983601191335f5598b logs=298
+2026-12-21T14:25:52.476124+00:00 ARCHIVE_VERIFIED status_sha256=a05d06a267db8b15af5cffaf38756fe3e9b83d10ac43e2c47135dd4b74ed14d7 hashes_sha256=58dff548286d6a2bcb844f0ca3a981d0fc95a4101f88e494e2151a40bf3f7169 logs=298
 2026-12-21T14:25:52.476160+00:00 RUNTIME_NOTE no arbitrary time cutoff; UNRESOLVED is distinct from runtime incompleteness
 2026-12-21T14:25:52.478535+00:00 DISPATCH position=1 index=255
 2026-12-21T14:25:52.478666+00:00 PIECE_START index=255 t=[13305/32768,13/32] hex=[0x1.9fc8000000000p-2,0x1.a000000000000p-2]

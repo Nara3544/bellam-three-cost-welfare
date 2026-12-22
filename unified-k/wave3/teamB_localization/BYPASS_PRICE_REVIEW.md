@@ -2,12 +2,12 @@
 
 ## Scope and verdict
 
-Reviewed the current versions of [BYPASS_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/BYPASS_PRICE.md) and [verify_bypass_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_bypass_price.py).
+Reviewed the current versions of [BYPASS_PRICE.md](BYPASS_PRICE.md) and [verify_bypass_price.py](verify_bypass_price.py).
 
 - `BYPASS_PRICE.md` SHA-256: `b1a768135ddfc0bcd7dc48f0c63401424db627638fdae12aee53fa2d77599a67`
 - `verify_bypass_price.py` SHA-256: `6ef2ca6320a29968c1f5dd9c4dfa6aa39bdc23c643e49a9683a1d1b070cc4e83`
 
-**Verdict: no precise mathematical gap found in the requested derivative, algebra, or interval-bound checks.** This is conditional on the hypotheses imported from [INACTIVE_BYPASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_BYPASS.md), [INACTIVE_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_MASS.md), [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md), [RECORD_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/RECORD_PRICE.md), [BLOCK_TRANSFER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/BLOCK_TRANSFER.md), and [UNIFORM_REENTRY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/UNIFORM_REENTRY.md). I did not reprove those prerequisites or the external attainment/frozen-certificate theorems.
+**Verdict: no precise mathematical gap found in the requested derivative, algebra, or interval-bound checks.** This is conditional on the hypotheses imported from [INACTIVE_BYPASS.md](INACTIVE_BYPASS.md), [INACTIVE_MASS.md](INACTIVE_MASS.md), [LIVE_BLOCK.md](LIVE_BLOCK.md), [RECORD_PRICE.md](RECORD_PRICE.md), [BLOCK_TRANSFER.md](BLOCK_TRANSFER.md), and [UNIFORM_REENTRY.md](UNIFORM_REENTRY.md). I did not reprove those prerequisites or the external attainment/frozen-certificate theorems.
 
 ## Derivative: tied, bypass, and equality cases
 
@@ -87,7 +87,7 @@ Thus `1+min(1+k c/(1-c),Q/((1-Q)(1-c)))` is a valid lower bound in either case. 
 
 The initial box covers the imported ranges `9/40<=t<=11/10`, `9/20<=Q<=1`, and, for this exclusion, `1/5<=c<=3/5`. The upper `c` endpoint is supplied by LIVE_BLOCK; the note correctly imports the other ranges through UNIFORM_REENTRY.
 
-The endpoint directions in [verify_bypass_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_bypass_price.py) are outward:
+The endpoint directions in [verify_bypass_price.py](verify_bypass_price.py) are outward:
 
 - `C` is a degree-12 Taylor lower bound at lower `t`; `z=T(1-c)` is an upper bound from `z<=t(1-c_l)` and `c_l>=c`.
 - `mu` and both lower bounds on `b` are safe. The first uses the monotonicity of `exp(t)-1-t`, upper `c` in the positive reciprocal term, and upper `Q` in the denominator. The second increases in `Q,c` and follows from inactivity.
@@ -100,7 +100,7 @@ All divisions are guarded on surviving boxes, and the width guard raises `ValueE
 
 ## Execution and diagnostics
 
-Running [verify_bypass_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_bypass_price.py) with `python3 -B` reproduced:
+Running [verify_bypass_price.py](verify_bypass_price.py) with `python3 -B` reproduced:
 
 ```text
 PASS 22519

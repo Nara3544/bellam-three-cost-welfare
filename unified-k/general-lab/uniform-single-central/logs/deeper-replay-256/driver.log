@@ -1,4 +1,4 @@
-2026-12-21T13:16:59.914335+00:00 START pieces=256 pending=256 jobs=8 guard=1e-10 log_dir=/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/logs/deeper-replay-256
+2026-12-21T13:16:59.914335+00:00 START pieces=256 pending=256 jobs=8 guard=1e-10 log_dir=unified-k/general-lab/uniform-single-central/logs/deeper-replay-256
 2026-12-21T13:16:59.914432+00:00 SOURCE sha256=ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc
 2026-12-21T13:16:59.914468+00:00 OPTIMIZED_SOURCE sha256=d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043
 2026-12-21T13:16:59.914504+00:00 FULL_COVERAGE_SOURCE sha256=925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44
@@ -202,7 +202,7 @@
 2026-12-21T13:20:26.686134+00:00 PIECE_START index=102 t=[6117/16384,12241/32768] hex=[0x1.7e50000000000p-2,0x1.7e88000000000p-2]
 2026-12-21T13:23:27.856806+00:00 PIECE_END index=95 status=PASS returncode=0 nodes=44833141
 2026-12-21T13:23:27.857282+00:00 PIECE_START index=103 t=[12241/32768,1531/4096] hex=[0x1.7e88000000000p-2,0x1.7ec0000000000p-2]
-2026-12-21T13:50:34.452055+00:00 START pieces=256 pending=160 jobs=8 guard=1e-10 log_dir=/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/logs/deeper-replay-256
+2026-12-21T13:50:34.452055+00:00 START pieces=256 pending=160 jobs=8 guard=1e-10 log_dir=unified-k/general-lab/uniform-single-central/logs/deeper-replay-256
 2026-12-21T13:50:34.452198+00:00 SOURCE sha256=ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc
 2026-12-21T13:50:34.452243+00:00 OPTIMIZED_SOURCE sha256=d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043
 2026-12-21T13:50:34.452284+00:00 FULL_COVERAGE_SOURCE sha256=925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44

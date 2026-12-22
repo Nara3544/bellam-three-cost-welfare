@@ -247,7 +247,7 @@ The inserted code in `finite()` was mapped to the SECOND_LAYER.md formulas:
 ## Objections (nonblocking)
 
 1. **Missing lemma: all nonroot values exceed h**
-   ([SECOND_LAYER.md:30-33](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SECOND_LAYER.md:30)).
+   ([SECOND_LAYER.md:30-33](SECOND_LAYER.md#L30)).
    The step "Consequently `T_j≤Bρz_j` for live ranks with
    `ρ=h(J−M)/(1−h)`" requires `Σ_first w(v−h) ≤ Σ_nonroot w(v−h)`, which
    holds only because every nonroot value exceeds `h` (INACTIVE_TRANSFER.md:43,
@@ -260,7 +260,7 @@ The inserted code in `finite()` was mapped to the SECOND_LAYER.md formulas:
    should be added.
 
 2. **Radial identity extension not cited**
-   ([SECOND_LAYER.md:47-48](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SECOND_LAYER.md:47)).
+   ([SECOND_LAYER.md:47-48](SECOND_LAYER.md#L47)).
    "Radial stationarity gives `(B−R)H≥R+F₀+N`" uses the full-nonroot
    identity `Σ_nonroot w(K+1−n_v) = (1+H)/q` from INACTIVE_TRANSFER (2),
    which captures all levels' scores. LIVE_BLOCK's displayed radial
@@ -270,7 +270,7 @@ The inserted code in `finite()` was mapped to the SECOND_LAYER.md formulas:
    explicitly rather than just "radial stationarity."
 
 3. **`patch()` lacks uniqueness assertions**
-   ([verify_second.py:11-15](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_second.py:11)).
+   ([verify_second.py:11-15](verify_second.py#L11)).
    `patch()` uses `str.replace` (replace-all) and only checks presence,
    not uniqueness. Unlike `edit()` in verify_tangent_price.py (which
    asserts `s.count(a)==1`), a pattern appearing multiple times would be

@@ -1,8 +1,8 @@
 # Independent audit of BLOCK_TRANSFER.md and verify_block.py
 
-Target: [BLOCK_TRANSFER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/BLOCK_TRANSFER.md)  
+Target: [BLOCK_TRANSFER.md](BLOCK_TRANSFER.md)  
 Target SHA-256: `107821d5f18811249be4516c6b1767224f5bc06390426e8ce12bb7ed72db948a`  
-Script: [verify_block.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_block.py)  
+Script: [verify_block.py](verify_block.py)  
 Script SHA-256: `dcbba781386d8a7e8f8ffb82d46df590a98b2ce06e0711abcec8eac159ca29ab`
 
 Checked against LIVE_BLOCK, INACTIVE_MASS, INACTIVE_TRANSFER,

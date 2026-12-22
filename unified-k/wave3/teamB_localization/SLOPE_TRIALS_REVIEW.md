@@ -19,14 +19,14 @@ DENSITY_PRICE.md are unverified by me. No git mutations or delegates used.
 
 ## Files reviewed
 
-- [SLOPE_TRIALS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SLOPE_TRIALS.md)
-- [adaptive_trials.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_trials.py)
-- [local_density.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/local_density.py)
-- [LOCAL_DENSITY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LOCAL_DENSITY.md)
+- [SLOPE_TRIALS.md](SLOPE_TRIALS.md)
+- [adaptive_trials.py](adaptive_trials.py)
+- [local_density.py](local_density.py)
+- [LOCAL_DENSITY.md](LOCAL_DENSITY.md)
 
-Reviewed against: [DUAL_GAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DUAL_GAP.md),
-[ADAPTIVE_BINS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ADAPTIVE_BINS.md),
-[DENSITY_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/DENSITY_PRICE.md),
+Reviewed against: [DUAL_GAP.md](DUAL_GAP.md),
+[ADAPTIVE_BINS.md](ADAPTIVE_BINS.md),
+[DENSITY_PRICE.md](DENSITY_PRICE.md),
 plus supporting context from SHORTER_FLOOR.md, OVERLAP.md, narrow_bins.py,
 adaptive_bins.py, density_price.py, verify_mean_gap.py, verify_tangent_price.py,
 verify_density_price.py, verify_local_density.py, verify_134.py, verify_139.py.
@@ -35,7 +35,7 @@ verify_density_price.py, verify_local_density.py, verify_134.py, verify_139.py.
 
 ### 1.1 The same `frac` flows through all three computations
 
-In [adaptive_trials.py:14-16](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_trials.py:14):
+In [adaptive_trials.py:14-16](adaptive_trials.py#L14):
 
 - **Cap guard**: `if frac>cap*10000000:continue` — `cap` (f_max) is used
   only here, to decide whether the 1.55 factor is valid for this λ.
@@ -85,10 +85,10 @@ at 496 < 500 (diff 4); the tightest relative margin is (58,16) at
 
 ### 1.4 The generator formula matches the doc
 
-[adaptive_trials.py:9](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_trials.py:9)
+[adaptive_trials.py:9](adaptive_trials.py#L9)
 computes `F(y*(2*x-100), 300*(100-x))` where x=100λ, y=100f_max.
 This equals `y(2x−100)/(300(100−x))` = `f_max·(2λ−1)/(3(1−λ))` =
-`f_max·(1/c−1)/3`, matching [SLOPE_TRIALS.md:14](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SLOPE_TRIALS.md:14). ✓
+`f_max·(1/c−1)/3`, matching [SLOPE_TRIALS.md:14](SLOPE_TRIALS.md#L14). ✓
 
 ## 2. Rounding directions — all conservative (numerically verified)
 
@@ -173,7 +173,7 @@ the factor is U=1.0 (no 1.55 boost). ✓
 
 ### 3.3 Length denominator positivity
 
-[SLOPE_TRIALS.md:24](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SLOPE_TRIALS.md:24)
+[SLOPE_TRIALS.md:24](SLOPE_TRIALS.md#L24)
 claims `.68·5.065 < 4.037`. Verified: 0.68×5.065 = 3.4442 < 4.037 (verify_134,
 B=5.065) and 0.68×5.064 = 3.44352 < 4.037 (verify_139, B=5.064). The maximum
 bin endpoint is the maximum target 0.68, so hB ≤ 0.68·B < 4.037 for all bins,
@@ -183,15 +183,15 @@ keeping 1−hB/4.037 > 0. ✓
 
 ### 4.1 Centered kernel correction term — correctly added, conservatively rounded
 
-[local_density.py:14](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/local_density.py:14)
+[local_density.py:14](local_density.py#L14)
 replaces `du(2*length,span)` with `du(2*length,span)+dd(length+md(length,length)//2,mu(span,span))`.
-In the source context ([density_price.py:9](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/density_price.py:9)):
+In the source context ([density_price.py:9](density_price.py#L9)):
 
     area=max(0,dd(2*length,2*U+length)-du(2*length,span))
 
 After replacement, left-to-right evaluation gives
 `...−du(2*length,span)+dd(...)` — the correction **is added** (not
-subtracted), matching [LOCAL_DENSITY.md:5](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LOCAL_DENSITY.md:5)
+subtracted), matching [LOCAL_DENSITY.md:5](LOCAL_DENSITY.md#L5)
 `2v/(2+v) − 2v/u + (v+v²/2)/u²`. ✓
 
 Rounding of the correction term:
@@ -202,7 +202,7 @@ Rounding of the correction term:
 
 ### 4.2 Monotonicity claim — verified
 
-[LOCAL_DENSITY.md:7](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LOCAL_DENSITY.md:7)
+[LOCAL_DENSITY.md:7](LOCAL_DENSITY.md#L7)
 claims the derivative of `2v/(2+v) − 2v/u + (v+v²/2)/u²` with respect to u
 is `2v(u−1−v/2)/u³`. Verified symbolically:
 d/du[−2v/u + (v+v²/2)/u²] = 2v/u² − (2v+v²)/u³ = (2vu−2v−v²)/u³ =
@@ -211,7 +211,7 @@ in u. Evaluating at the lower span is therefore conservative. ✓
 
 ### 4.3 Band intersection — outward enclosure correct
 
-[local_density.py:11](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/local_density.py:11):
+[local_density.py:11](local_density.py#L11):
 - Lower: `max(band[0]*U, U+md(p,U+k))` — md rounds p(1+k) down → lower
   bound on S=1+p(1+k′) ✓
 - Upper: `min(band[1]*U, U+mu(P,U+K))` — mu rounds P(1+K) up → upper
@@ -225,12 +225,12 @@ appears twice in `dd(band[0]*U,band[0]*U+A)` and once in `md(band[0]*U,area)`;
 ### 4.4 G constant change — consistent with doc
 
 `G=md(p,k)+4*U` → `G=md(p,k)+4037000000` implements "use K≥4.037 from
-FAMILY" ([LOCAL_DENSITY.md:11](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LOCAL_DENSITY.md:11)).
+FAMILY" ([LOCAL_DENSITY.md:11](LOCAL_DENSITY.md#L11)).
 The cap `85*U` is unchanged (it is the end marker, not modified). ✓
 
 ### 4.5 Additional lower-k provision
 
-[verify_local_density.py:8](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_local_density.py:8)
+[verify_local_density.py:8](verify_local_density.py#L8)
 adds `k=dd(g,p)` alongside the existing `K=du(g,p)`. The `sharpen`
 transformation references `md(p,U+k)` (lower k) in the band intersection,
 which requires this additional lower-bound variable. The provision is
@@ -246,8 +246,8 @@ pairs. If the b≤39/50 bound or the f≤7/100 cap is ever relaxed, this pair
 would be the first to fail. Consider documenting the margin.
 
 **O2 (nonblocking): The lam<0.40 precondition is structural, not checked in
-the guard.** [SLOPE_TRIALS.md:20](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SLOPE_TRIALS.md:20)
-states g∈[.10,.40) "by SHORTER_FLOOR", which [SHORTER_FLOOR.md:75-77](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHORTER_FLOOR.md:75)
+the guard.** [SLOPE_TRIALS.md:20](SLOPE_TRIALS.md#L20)
+states g∈[.10,.40) "by SHORTER_FLOOR", which [SHORTER_FLOOR.md:75-77](SHORTER_FLOOR.md#L75)
 derives from the template running the harmonic block only for L≤1 (giving
 λ=(4.037/B)·L/(1+L) < 0.4). The entry guard in adaptive_trials.py checks
 only `lam>=100000000` — there is no `lam<400000000` check. If the template
@@ -267,14 +267,14 @@ that breaks the invariant would produce a negative numerator silently.
 Restoring `max(0,target-low)` would be harmless and defensive.
 
 **O4 (nonblocking): The Python/C++ structural difference is undocumented.**
-[SLOPE_TRIALS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SLOPE_TRIALS.md)
+[SLOPE_TRIALS.md](SLOPE_TRIALS.md)
 does not mention that the Python implementation uses a `for...else` clause
 while C++ uses `if(low==target)`. They are equivalent under the lam<target
 precondition (§3.1), but a reader comparing the two generated paths would
 not find this explained.
 
 **O5 (nonblocking): The post-block sentinel change to 500000000 is not
-justified in the doc.** [adaptive_trials.py:53](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/adaptive_trials.py:53)
+justified in the doc.** [adaptive_trials.py:53](adaptive_trials.py#L53)
 changes `lam>=580000000` to `lam>=500000000`. The value 500000000 is the
 minimum target across all choices, so any successful trial sets lam≥0.50.
 The doc says "Only a success can produce a value ≥.50" but does not
@@ -282,7 +282,7 @@ explicitly connect this to the sentinel change in the j-increment factor
 selection.
 
 **O6 (nonblocking): LOCAL_DENSITY coverage limitation is documented but
-worth repeating.** [LOCAL_DENSITY.md:14](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LOCAL_DENSITY.md:14)
+worth repeating.** [LOCAL_DENSITY.md:14](LOCAL_DENSITY.md#L14)
 states "This does not check the startup integral." The 3150 rational checks
 in verify_local_density.py cover the centered increment only. The full
 integral coverage must be verified separately (as the doc notes for the

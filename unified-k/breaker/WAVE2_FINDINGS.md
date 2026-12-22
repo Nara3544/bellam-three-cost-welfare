@@ -1,8 +1,8 @@
 # Wave 2 Adversarial Breaker Findings: Skewed Hazards, Single-Crossing of $J^{(k)}$, and Candidate A
 
 **Scope.** All Wave 2 scripts, data, and verifiers live exclusively inside `unified-k/breaker/`. No tracked files outside this directory (and no Wave 1 files) were modified; no `git commit` / `git push` was run. Every claimed counterexample and every Candidate A evaluation for $k = 3,\dots,8$ is verified in **pure Python stdlib `fractions.Fraction` arithmetic** (zero floats in assertions, assertions enabled, never `-O`) via standalone verifiers:
-- [verify_wave2_counterexamples.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_wave2_counterexamples.py) (**11/11 PASS** on [wave2_counterexamples.json](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/wave2_counterexamples.json)),
-- [verify_wave2_candidateA.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_wave2_candidateA.py) (exact `Fraction` Candidate A audit for $k = 3,\dots,8$, saved to [wave2_candidateA.json](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/wave2_candidateA.json)).
+- [verify_wave2_counterexamples.py](verify_wave2_counterexamples.py) (**11/11 PASS** on [wave2_counterexamples.json](wave2_counterexamples.json)),
+- [verify_wave2_candidateA.py](verify_wave2_candidateA.py) (exact `Fraction` Candidate A audit for $k = 3,\dots,8$, saved to [wave2_candidateA.json](wave2_candidateA.json)).
 
 *(Reference thresholds used throughout: $K_D^{(2)} \approx 6.729032$ [$\ge 6.7$ proved], $K_D^{(3)} \approx 5.650409$, $K_D^{(4)} \approx 5.169624$, $K_D^{(5)} \approx 4.905012$, $K_D^{(6)} \approx 4.739053$, $K_D^{(7)} \approx 4.625730$, $K_{\text{upper}}^{(8)} \approx 4.543615$.)*
 
@@ -88,7 +88,7 @@ At `H2d_H3c_H2abc_k3_EXACT_IN_GAP` ($k = 3, K = 13/2, a = (3/100, 37/100)$):
 
 ## 4. Exact Pure-`Fraction` Evaluation of Prover's Candidate A (Motion 3 eq. (15) & eq. (11))
 
-[verify_wave2_candidateA.py](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_wave2_candidateA.py) evaluates $J_j^{(k)}$, $E(c_j)^2 J_j^{(k)}$, $E(U_j)^2 J_j^{(k)}$, $\widehat J(c_j; \beta_j)$ (eq. (11)), and Motion 3 $K_P(c_j)$ vs. RHS (eq. (15)) in **exact stdlib `fractions.Fraction`** (with exact antiderivative evaluation of $K_P(c_j)$, independently verified against 24-node composite Gauss-Legendre quadrature to $\le 6.4 \times 10^{-16}$ for $k=3,4,5$, and exact `Fraction` dual-number verification of eq. (10) & eq. (15) signs!).
+[verify_wave2_candidateA.py](verify_wave2_candidateA.py) evaluates $J_j^{(k)}$, $E(c_j)^2 J_j^{(k)}$, $E(U_j)^2 J_j^{(k)}$, $\widehat J(c_j; \beta_j)$ (eq. (11)), and Motion 3 $K_P(c_j)$ vs. RHS (eq. (15)) in **exact stdlib `fractions.Fraction`** (with exact antiderivative evaluation of $K_P(c_j)$, independently verified against 24-node composite Gauss-Legendre quadrature to $\le 6.4 \times 10^{-16}$ for $k=3,4,5$, and exact `Fraction` dual-number verification of eq. (10) & eq. (15) signs!).
 
 ### Two exact boundary subtleties caught on the staircase
 1. **Atom at $v = c_j$ in eq. (11):** On the staircase, the depth-1 buyer node $(j+1)$ sits **exactly at** $v = c_j$ with mass $w_{(j+1)} > 0$ for $1 \le j \le m - 1$ (no atom at $c_m$). Hence, using the row-$j$ right derivative $P'(c_{j-1}+)$:
@@ -126,14 +126,14 @@ At `H2d_H3c_H2abc_k3_EXACT_IN_GAP` ($k = 3, K = 13/2, a = (3/100, 37/100)$):
 - At all optimal/near-optimal staircases $k = 3,\dots,8$, `LHS < RHS_r < 0` and `LHS < RHS_l < 0` **do hold** at every $j = 2,\dots,k-1$, contradicting a tiny drop via Motion 3 eq. (15) (though at the slightly suboptimal $k=3$ repo explicit witness `a=(1/6,1/4), x=7/8`, `LHS > RHS_r` fails by `1.0%`!).
 - **However, the discrete correction at $j = 2$ does NOT shrink rapidly for $k \le 10$!** Even though $a_2 \sim 1/k$, $P'(c_1+)$ grows almost linearly with $k$ (`1.07` at $k=3$ to `2.91` at $k=8$, `3.68` at $k=10$ float), so $|\text{RHS}_r/\text{LHS}|$ at $j = 2$ plateaus around **$55\%$** (`0.554` at $k=6$, `0.551` at $k=7$, `0.553` at $k=8$, and float `0.556` at $k=9$, `0.560` at $k=10$), while $|\text{RHS}_l/\text{LHS}|$ actually *rises* from `0.423` ($k=3$) to `0.515` ($k=8$). (Over $98\%$ of `RHS_r` at $j=2$ comes from the root buyer $v=1$ alone in `term2` and `term3`.) Thus any uniform-$k_1$ crossover using eq. (15) will need tight non-asymptotic bounds at the bottom cost $j = 2$ rather than crude $\max \beta_i \cdot \|P'\|_\infty$ estimates!
 
-*(Exact $J^{(k)}$, $E(c_j)^2 J_j^{(k)}$, $E(U_j)^2 J_j^{(k)}$ vectors for all $k=3..8$ are stored in [wave2_candidateA.json](file:///Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/wave2_candidateA.json). Note `J_5 < J_4` at $k=6$, `J_6 < J_5` at $k=7$, and `J_7 < J_6` at $k=8$, while $E(c_j)^2 J_j$ and $E(U_j)^2 J_j$ are strictly increasing on every staircase $k=3..8$.)*
+*(Exact $J^{(k)}$, $E(c_j)^2 J_j^{(k)}$, $E(U_j)^2 J_j^{(k)}$ vectors for all $k=3..8$ are stored in [wave2_candidateA.json](wave2_candidateA.json). Note `J_5 < J_4` at $k=6$, `J_6 < J_5` at $k=7$, and `J_7 < J_6` at $k=8$, while $E(c_j)^2 J_j$ and $E(U_j)^2 J_j$ are strictly increasing on every staircase $k=3..8$.)*
 
 ---
 
 ## 5. Exact Replay Commands (pure stdlib Python 3.12, assertions enabled)
 
 ```sh
-PY=/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+PY=python3.12
 DIR=unified-k/breaker
 "$PY" -B "$DIR/verify_wave2_counterexamples.py"
 "$PY" -B "$DIR/verify_wave2_candidateA.py"

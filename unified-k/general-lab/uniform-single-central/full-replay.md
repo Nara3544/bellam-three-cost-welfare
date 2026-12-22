@@ -6,7 +6,7 @@
 
 | Item | Recorded value |
 |---|---|
-| Working directory | `/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central` |
+| Working directory | `unified-k/general-lab/uniform-single-central` |
 | Command | `python3 -B -u replay_optimized.py --full` |
 | Raw driver process exit | `1` |
 | Checker exit reported by the driver | `1` (`subprocess.CalledProcessError`) |
@@ -23,8 +23,8 @@ SHA-256 was computed before and after the run; the values were identical. The op
 
 | Role | File or stream | SHA-256 |
 |---|---|---|
-| Replay driver | [replay_optimized.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/replay_optimized.py) | `b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb` |
-| C++ source read by the driver | [verify_weighted.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp) | `ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc` |
+| Replay driver | [replay_optimized.py](replay_optimized.py) | `b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb` |
+| C++ source read by the driver | [verify_weighted.cpp](../uniform-single-replay/verify_weighted.cpp) | `ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc` |
 | Optimized in-memory source stream | `I(a.l)/(N-1)` replaced once by `9*I(a.l)/(10*(N-1))` | `d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043` |
 
 No source file was edited during the replay or the subsequent diagnostic. No git operation or delegation was used.
@@ -41,9 +41,9 @@ x2=[0.022786490619182587,0.022786553949117661] hex=[0x1.755578p-6,0x1.7555bcp-6]
 x3=[1.9533885419368744,1.9533923268318176] hex=[0x1.f411458p+0,0x1.f41185p+0]
 x4=[1.2871856689453125,1.2872314453125] hex=[0x1.4985p+0,0x1.4988p+0]
 Traceback (most recent call last):
-  File "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/replay_optimized.py", line 46, in <module>
+  File "unified-k/general-lab/uniform-single-central/replay_optimized.py", line 46, in <module>
     main()
-  File "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/replay_optimized.py", line 42, in main
+  File "unified-k/general-lab/uniform-single-central/replay_optimized.py", line 42, in main
     subprocess.run([binary], check=True)
   File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
     raise CalledProcessError(retcode, process.args,

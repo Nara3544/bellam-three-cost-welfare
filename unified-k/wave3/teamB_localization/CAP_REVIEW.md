@@ -2,7 +2,7 @@
 
 ## Scope and verdict
 
-Reviewed the current versions of [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md), especially its final section at line 95, and [verify_prefix_cap.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_prefix_cap.py).
+Reviewed the current versions of [TAIL_MOTION.md](TAIL_MOTION.md), especially its final section at line 95, and [verify_prefix_cap.py](verify_prefix_cap.py).
 
 - `TAIL_MOTION.md` SHA-256: `d5a0f5490195121f1d39ef0b29c874099213aa4a366fc20852b1f1b3402cae`
 - `verify_prefix_cap.py` SHA-256: `487dc4612daa24fe5b03fd789fe8f2fbd925e0d2928df512aeb6a7b3ad171455`

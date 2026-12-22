@@ -1,11 +1,11 @@
 # SPLIT_JOINT.md / verify_split_joint.py 独立監査
 
-対象: [SPLIT_JOINT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_JOINT.md)  
+対象: [SPLIT_JOINT.md](SPLIT_JOINT.md)  
 対象 SHA-256: `0122db8a8f2136e7899163c2eb4db0f144d0cd8db13db1441e011e932e709d97`  
-対象: [verify_split_joint.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_split_joint.py)  
+対象: [verify_split_joint.py](verify_split_joint.py)  
 対象 SHA-256: `08d1e715c3fd4e9ad704400907ec1c290a603e48e6efcd5a6de4fc3fe9524e11`
 
-照合先: [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md) (SHA-256: `6319ce01b727d7b57a580e704ed8b60f7ded5cecec5ff42d947bfe69d61791e4`)、[SPLIT_CAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_CAP.md) (SHA-256: `121622192fcbf3a3bacc40dea9f3a20154312bdb8b284e4006278452d0736160`)、[TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md) (SHA-256: `7272bbbabb7c02aa9791fbf808003fb9ed752b3cfae9cb896faa451b20552956`)、[SPLIT_HAZARD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_HAZARD.md) (SHA-256: `21d3735109fed93ec686a074436a59ba27b56c4610c7bce5340cfa22bd6f9c12`)
+照合先: [TAIL_MOTION.md](TAIL_MOTION.md) (SHA-256: `6319ce01b727d7b57a580e704ed8b60f7ded5cecec5ff42d947bfe69d61791e4`)、[SPLIT_CAP.md](SPLIT_CAP.md) (SHA-256: `121622192fcbf3a3bacc40dea9f3a20154312bdb8b284e4006278452d0736160`)、[TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md) (SHA-256: `7272bbbabb7c02aa9791fbf808003fb9ed752b3cfae9cb896faa451b20552956`)、[SPLIT_HAZARD.md](SPLIT_HAZARD.md) (SHA-256: `21d3735109fed93ec686a074436a59ba27b56c4610c7bce5340cfa22bd6f9c12`)
 
 ## 判定
 

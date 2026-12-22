@@ -3,7 +3,7 @@
 ## Verdict and scope
 
 This audit reconstructs the two inputs left open in
-[uniform-bounds/README.md §8](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-bounds/README.md:283):
+[uniform-bounds/README.md §8](../uniform-bounds/README.md#L283):
 
 1. the ORDER_ROWS suffix flow `e = t − U W` and root-rectangle bound
    `W ≥ log(1 + t/(U + y − y_m))`; and
@@ -17,16 +17,16 @@ DIAGONAL_TELESCOPING (14) is unconditional. It also makes the root exception
 and the one-sided derivative convention at ties explicit.
 
 This closes the corresponding part of
-[original-split/OBJECTIONS.md O5](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/original-split/OBJECTIONS.md:116),
+[original-split/OBJECTIONS.md O5](../original-split/OBJECTIONS.md#L116),
 but **not all of O5**: the adjoint identity ORDER_ROWS (1), the FULL_ORDER
 computer-assisted slope certificate, the other ORDER_SPLIT bounds, and the
 interval implementation are outside this audit.
 
-Source basis: [ORDER_ROWS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ORDER_ROWS.md:35),
-[ORDER_SPLIT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ORDER_SPLIT.md:77),
-[FULL_ORDER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FULL_ORDER.md:59),
-[ENDPOINT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ENDPOINT.md), and
-[DIAGONAL_TELESCOPING.md (13)–(14)](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/DIAGONAL_TELESCOPING.md:189).
+Source basis: [ORDER_ROWS.md](../../wave3/teamB_localization/ORDER_ROWS.md#L35),
+[ORDER_SPLIT.md](../../wave3/teamB_localization/ORDER_SPLIT.md#L77),
+[FULL_ORDER.md](../../wave3/teamB_localization/FULL_ORDER.md#L59),
+[ENDPOINT.md](../../wave3/teamB_localization/ENDPOINT.md), and
+[DIAGONAL_TELESCOPING.md (13)–(14)](../../prover/DIAGONAL_TELESCOPING.md#L189).
 
 ## 1. Notation and exact denominator identities
 
@@ -335,7 +335,7 @@ At the root, `d_v=0`, `α=0`, and `l=y`, so the bracket is exactly
 
   Thus the scaled rank-`j` slope includes the jump
   `xQ·K f_{j−1}/E(c_{j−1}) = K a_{j−1}/D`. This is the same adjustment
-  made in [verify_order_rows.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_order_rows.py:31).
+  made in [verify_order_rows.py](../../wave3/teamB_localization/verify_order_rows.py#L31).
   Applying (14) on cell `j` and taking the right limit proves (P1)–(P2)
   for this slope. For lower rows `i<j`, the supplied implementation uses
   `jet`'s left derivative even at a tied root cutoff; the checker uses
@@ -408,7 +408,7 @@ Run the self-contained checker (stdlib `Fraction` only, no floats and no
 repository imports):
 
 ```sh
-python3 -B /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/rows-audit/verify_rows_audit.py
+python3 -B unified-k/general-lab/rows-audit/verify_rows_audit.py
 ```
 
 The checker independently implements the ordered tree, raw left

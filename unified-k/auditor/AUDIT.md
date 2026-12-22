@@ -98,7 +98,7 @@
 
 ## 3. Standalone Zero-Float Verifier (`unified-k/verify_unified.py`)
 
-- **Command:** `/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12 -B unified-k/verify_unified.py`
+- **Command:** `python3.12 -B unified-k/verify_unified.py`
 - **AST audit:** `float literals: 0`, `float name refs: 0`, imports = `['__future__', 'bisect', 'fractions', 'heapq', 'json', 'pathlib', 'sys', 'typing']` (zero prover/breaker imports, assertions enforced, refuses `-O`).
 - **Exit status:** `0` (duration `1m18s`).
 

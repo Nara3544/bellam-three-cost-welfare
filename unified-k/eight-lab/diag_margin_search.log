@@ -6,4 +6,4 @@ smallest exact point: 4760776334975617/100000000000000000, 11968753731129833/200
 smallest margin: 1.1960258817302176e-06 true B-K*L: 2.513283539002405e-06 gap: 1.3172576572721874e-06
 margin scaled 1e30 enclosure: ['1196025881730217592275695', '1196025881730217592275696']
 elapsed seconds: 103.460594541 maxrss MiB: 61.5
-output: /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_margin_search_results.json
+output: unified-k/eight-lab/diag_margin_search_results.json

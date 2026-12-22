@@ -494,7 +494,7 @@ ordering proof is not yet review-complete.
 ## 8. Reproduction
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+cd unified-k/eight-lab
 python3 -B active_eight_beta.py
 # Expected: all beta induction checks PASS, condition (A) PASS,
 #           FULL_ORDER bound sanity PASS, "ALL PASS" at end.

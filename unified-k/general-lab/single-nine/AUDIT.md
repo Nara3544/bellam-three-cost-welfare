@@ -10,7 +10,7 @@ This is not full activation. The `l=2` and `l=0` branches, the unrestricted acti
 
 ## Audited versions and executed checks
 
-Audited [README.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/README.md), SHA-256 `391b015f6723cdb6861074450790d8690ce1f1a4653f54a231315bec894ac0ce`, and all three C++ checkers plus the three Python scripts. Adapted C++ hashes match the README:
+Audited [README.md](README.md), SHA-256 `391b015f6723cdb6861074450790d8690ce1f1a4653f54a231315bec894ac0ce`, and all three C++ checkers plus the three Python scripts. Adapted C++ hashes match the README:
 
 | Source | SHA-256 |
 | --- | --- |
@@ -40,9 +40,9 @@ An additional temporary directed variant with only the weighted `bonus` replaced
 
 ## Finding 1: the weighted tie citation is under-scoped, although the needed lemma is true
 
-[README.md:247](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/README.md:247) says that the count-free `TERMINAL_GLOBAL` block argument supplies the first-suffix-child tie premise. However, [TERMINAL_GLOBAL.md:3](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md:3) explicitly assumes `n(theta_1(1))>0`; its opening defines and invokes full high activation. In the `l=1` branch the first high branch is inactive. “No finite-`N` constant” does not itself prove “valid without full activation.” The later root-mass paragraph also says “all first-level children are present,” which is not available in this branch.
+[README.md:247](README.md#L247) says that the count-free `TERMINAL_GLOBAL` block argument supplies the first-suffix-child tie premise. However, [TERMINAL_GLOBAL.md:3](../../wave3/teamB_localization/TERMINAL_GLOBAL.md#L3) explicitly assumes `n(theta_1(1))>0`; its opening defines and invokes full high activation. In the `l=1` branch the first high branch is inactive. “No finite-`N` constant” does not itself prove “valid without full activation.” The later root-mass paragraph also says “all first-level children are present,” which is not available in this branch.
 
-This matters because the parent [WEIGHTED_REVIEW.md:264](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/WEIGHTED_REVIEW.md:264) labeled tie-premise coverage potentially blocking. The finite pattern script does not remove that objection: it applies the cutoff formula rather than deriving it from buyer optimization.
+This matters because the parent [WEIGHTED_REVIEW.md:264](../../wave3/teamB_localization/WEIGHTED_REVIEW.md#L264) labeled tie-premise coverage potentially blocking. The finite pattern script does not remove that objection: it applies the cutoff formula rather than deriving it from buyer optimization.
 
 **Direct resolution.** The required cutoff identity can be proved without any activation assumption. Assume a shared maximum and let `l*` be the first later rank with
 
@@ -59,7 +59,7 @@ No step uses `n(theta_1(1))>0` or full activation. Thus the mathematical premise
 
 ## Finding 2: provenance hashes are printed, not enforced; two mathematical parent notes differ from their reviewed versions
 
-[verify_constants.py:101](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/verify_constants.py:101) computes and prints current parent and adapted hashes but never compares them with pinned expected values. Consequently the byte reconstruction detects an adapted-only edit relative to the **current** parent, but would not detect a coordinated parent/adapted edit or enforce the hashes named in [README.md:86](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/README.md:86).
+[verify_constants.py:101](verify_constants.py#L101) computes and prints current parent and adapted hashes but never compares them with pinned expected values. Consequently the byte reconstruction detects an adapted-only edit relative to the **current** parent, but would not detect a coordinated parent/adapted edit or enforce the hashes named in [README.md:86](README.md#L86).
 
 I manually compared the current files with the recorded reviews:
 
@@ -77,8 +77,8 @@ There is no present hidden C++ change: all three current parent code hashes matc
 
 ## Finding 3: two script-coverage limitations should not be mistaken for independent proof
 
-* [README.md:86](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/README.md:86) says `verify_constants.py` checks the exact arithmetic below, but the script has no assertion for the displayed cap-derived identity `(9/40)^2/(2K_+)=375/66392>1/200` at [README.md:128](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/README.md:128). I checked it independently: `375/66392=0.005648270876009158...>0.005=1/200`, and `1/256<1/200`, so the arithmetic and box containment are correct. The omission is in automated coverage, not in the mathematics.
-* [verify_case_split.py:48](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/single-nine/verify_case_split.py:48) evaluates the asserted block-cutoff formula, and line 52 assigns `E_c1=q*c_1` rather than computing it from a cost vector. The exhaustive patterns are useful regressions, exactly as the README's disclaimer says, but they do not independently prove the cutoff, activation scope, or denominator identity.
+* [README.md:86](README.md#L86) says `verify_constants.py` checks the exact arithmetic below, but the script has no assertion for the displayed cap-derived identity `(9/40)^2/(2K_+)=375/66392>1/200` at [README.md:128](README.md#L128). I checked it independently: `375/66392=0.005648270876009158...>0.005=1/200`, and `1/256<1/200`, so the arithmetic and box containment are correct. The omission is in automated coverage, not in the mathematics.
+* [verify_case_split.py:48](verify_case_split.py#L48) evaluates the asserted block-cutoff formula, and line 52 assigns `E_c1=q*c_1` rather than computing it from a cost vector. The exhaustive patterns are useful regressions, exactly as the README's disclaimer says, but they do not independently prove the cutoff, activation scope, or denominator identity.
 
 ## `N=7` conversions and arithmetic
 

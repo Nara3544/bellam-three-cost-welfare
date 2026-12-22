@@ -1,6 +1,6 @@
 # EXPOSURE.md 独立監査
 
-対象: [EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)  
+対象: [EXPOSURE.md](EXPOSURE.md)  
 対象 SHA-256: `ed22522c0e24a9efe6db9384570befe801b6e1b52d328b860bf018d49794cc6a`  
 監査開始版 `b7c01c0d1a1c6fde96e32a6d249494cc41f5ff0e025e29797b4ead027b82c8d8` から本文が更新されたため、以下の判定は上記の最新版を再監査したものである。
 
@@ -10,7 +10,7 @@
 
 ## 1. Welfare 規約との照合
 
-[README.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/README.md)、[ADJACENT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/ADJACENT.md)、[PREFIX_REDUCTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/PREFIX_REDUCTION.md) の定義を突き合わせた。
+[README.md](../../../README.md)、[ADJACENT.md](../../../continuous/ADJACENT.md)、[PREFIX_REDUCTION.md](../../prover/PREFIX_REDUCTION.md) の定義を突き合わせた。
 
 - seller cost と buyer value は独立・非負・有限平均で、first-best welfare は正である。reserve `R≥0`、bid `p≥R`、受理確率は `F(p)=Pr(C≤p)`、利潤は `(v-p)F(p)` である。
 - adverse tie は利潤最大化行動のうち受理確率最小のものを選び、最大利潤が零なら opt out を選ぶ。したがって (1) の等号では `c_j` が higher bid より選ばれ、`R=v` では opt out になるという本文の使い方は正しい。
@@ -21,7 +21,7 @@
 
 ## 2. Finite exposure の証明
 
-[EXPOSURE.md:3-37](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md:3) の中心主張を、費用 `c_j` を `c_j-η` に移す変更について型ごとに再導出した。
+[EXPOSURE.md:3-37](EXPOSURE.md#L3) の中心主張を、費用 `c_j` を `c_j-η` に移す変更について型ごとに再導出した。
 
 1. **`v>c_j`。** (1) を満たす buyer がいないという仮定から、各 supported `v` について、ある `l>j` が旧 bid `c_j` に厳密に勝つ。有限台なので、十分小さい `η` でこの厳密優位は `(v-c_j+η)F_j` に対しても保たれる。変更 bid `p∈[c_j-η,c_j)` は新受理確率 `F_j` を持ち、その利潤は高々 `(v-c_j+η)F_j` なので、feasible なら同じ higher bid に厳密に支配される。旧最適 bid が変更区間にあったとすると、新利潤は旧利潤より大きく、higher bid は新利潤にも厳密に勝つので旧最適性に矛盾する。旧 bid `c_j` も同様に排除される。よって新旧の最適行動は不変 bid の間で一致し、trade rank は変わらない。first best は `v>c_j` で不変なので、loss は減らない。
 2. **`v<c_j`。** `η<c_j-v` なら moved cost も変更 bid も依然として `v` より高く、正利潤の変更 bid はない。moved rank は取引されず、実現 welfare と first best がともに `f_jη` だけ下がるので、loss は変わらない。
@@ -33,7 +33,7 @@
 
 となり、より悪い welfare ratio を持つ k-cost pair が得られて最小性に矛盾する。そうでなければ `D'=D` で、変更 pair も最小化する。
 
-このとき moved positive cost は最小 supported buyer value より厳密に低い。[SUPPORT.md §3](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/SUPPORT.md) の点ごとの比較は、固定 seller の canonical reserve law と worst buyer の tightness から得られる正の下界と、全 reserve での `L_R≥λD` だけを使うので、有限 `k` の attaining pair にも適用できる。最小 buyer value 未満の cost を 0 にまとめれば台は高々 `k-1` で、specific pair の best ratio は `γ_k` 以下である。ゆえに `γ_{k-1}≤γ_k` となり、ADJACENT の `γ_k<γ_{k-1}` に矛盾する。この support 削減の向きも正しい。
+このとき moved positive cost は最小 supported buyer value より厳密に低い。[SUPPORT.md §3](../../../continuous/SUPPORT.md) の点ごとの比較は、固定 seller の canonical reserve law と worst buyer の tightness から得られる正の下界と、全 reserve での `L_R≥λD` だけを使うので、有限 `k` の attaining pair にも適用できる。最小 buyer value 未満の cost を 0 にまとめれば台は高々 `k-1` で、specific pair の best ratio は `γ_k` 以下である。ゆえに `γ_{k-1}≤γ_k` となり、ADJACENT の `γ_k<γ_{k-1}` に矛盾する。この support 削減の向きも正しい。
 
 **η についての補足:** `η` には、cost order を保つ gap、`D'>0`、有限個の厳密利潤 gap、および `v=c_j` 用の上界も一括して課すと明確である。本文の「sufficiently small η」で充足可能だが、最初の `η` の文だけではこれらの条件がすべて見えない。
 
@@ -60,7 +60,7 @@ prover の記法を明示的に補うと、`q=f_0`、`P_i=q/F_i`、`Y_i=(1-c_i)/
 
 ## 4. Canonical tree と penultimate hole
 
-[finite-support/THEOREM.md (F)](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) の再帰では、子 cutoff は親 value より厳密に小さい cost 以下なので、子孫 value は branch の第一 child value 以下に留まる。高値では `θ_1(1)≤...≤θ_m(1)` である。したがって、`[c_j,c_l)` の全 bid が高値で `≥c_l` の bid に負けるなら、`R>c_j` で `c_l` を miss する最適 bid は存在せず、`θ_l(1)≤c_j` である。rank `≤l` の first-level branch とその子孫はすべて `≤θ_l(1)≤c_j` なので、bypassed `j` の exposing low buyer は rank `>l` の branch に限定されるという推論は正しい。
+[finite-support/THEOREM.md (F)](../../../finite-support/THEOREM.md) の再帰では、子 cutoff は親 value より厳密に小さい cost 以下なので、子孫 value は branch の第一 child value 以下に留まる。高値では `θ_1(1)≤...≤θ_m(1)` である。したがって、`[c_j,c_l)` の全 bid が高値で `≥c_l` の bid に負けるなら、`R>c_j` で `c_l` を miss する最適 bid は存在せず、`θ_l(1)≤c_j` である。rank `≤l` の first-level branch とその子孫はすべて `≤θ_l(1)≤c_j` なので、bypassed `j` の exposing low buyer は rank `>l` の branch に限定されるという推論は正しい。
 
 `m≥3`、`j=m-2` の場合、rank `m-1` の contact と bypass から `Y_j<Y_{m-1}` が出る（higher rank は `m-1,m` のみで、`Y_{m-1}≥Y_m` を使う）。よって `θ_{m-1}(1)≤c_j` で、露出可能な branch は rank `m` だけになる。top branch の canonical root `u` は `u≤b<c_m` を満たす。
 

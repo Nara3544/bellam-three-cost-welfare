@@ -69,14 +69,14 @@ I executed verify_kernel_price.py (PASS 4050) and ran numerical verification of 
 
 ## Reviewed snapshots
 
-- [KERNEL_PRICE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/KERNEL_PRICE.md): `65c61963c09791b232bcc0e5009d17caa1bab28b5f0d0437f49cc94acda730b9`
-- [kernel_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/kernel_price.py): `32f73d770f6d1f9254325a6c107f67452c9944ee13385eec83db89ce70629cee`
-- [verify_kernel_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_kernel_price.py): `e76488f148b0ea2bcbc2eff953af4eaf716abc10c9c36764f75acf368784d605`
-- [FINITE_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FINITE_MASS.md): `5e7d0a203e4babca9f5863c8657f7aec08361ac876e8d218305e4ad9f3a9d44f`
-- [INACTIVE_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_MASS.md): `dc66454e4be357c9a3d11a7c2ca9fc901d7368bac76ded2bd288f55d701dab4d`
-- [SHORT_STARTUP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHORT_STARTUP.md): `9b1f1f1ea30a8aa169a275485b0977b4804b78460805507e795b70428e12121a`
-- [verify_110.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_110.py): `ecb6c36b68f35730acefcbc575be84d9d0e4156bf5d99206ef454b0b0a63089b`
-- Baseline [BRIDGE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/global/BRIDGE.md): `f60bd1cddbb9de14c619d0dca54b4d844a8ccb8da6ee7c19d457742319a04b17`
-- Baseline [STARTUP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/global/STARTUP.md): `f14a86be95bffc2c0c389da163b26cf247212e0452965241eaf61fe2a5b5f5d1`
-- Baseline [startup_check.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/global/startup_check.cpp): `0640e4a5de59aeddf7ea30efd890e28e0bb5524ee864cf0ce4c94917a0a2b8c6`
-- Baseline [startup_independent.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/global/startup_independent.py): `c52b6455dc0f66a4700f8c46f9b25cd3c6a43df3eed0ebfc13e2c7b1ed31374b`
+- [KERNEL_PRICE.md](KERNEL_PRICE.md): `65c61963c09791b232bcc0e5009d17caa1bab28b5f0d0437f49cc94acda730b9`
+- [kernel_price.py](kernel_price.py): `32f73d770f6d1f9254325a6c107f67452c9944ee13385eec83db89ce70629cee`
+- [verify_kernel_price.py](verify_kernel_price.py): `e76488f148b0ea2bcbc2eff953af4eaf716abc10c9c36764f75acf368784d605`
+- [FINITE_MASS.md](FINITE_MASS.md): `5e7d0a203e4babca9f5863c8657f7aec08361ac876e8d218305e4ad9f3a9d44f`
+- [INACTIVE_MASS.md](INACTIVE_MASS.md): `dc66454e4be357c9a3d11a7c2ca9fc901d7368bac76ded2bd288f55d701dab4d`
+- [SHORT_STARTUP.md](SHORT_STARTUP.md): `9b1f1f1ea30a8aa169a275485b0977b4804b78460805507e795b70428e12121a`
+- [verify_110.py](verify_110.py): `ecb6c36b68f35730acefcbc575be84d9d0e4156bf5d99206ef454b0b0a63089b`
+- Baseline [BRIDGE.md](../../../continuous/global/BRIDGE.md): `f60bd1cddbb9de14c619d0dca54b4d844a8ccb8da6ee7c19d457742319a04b17`
+- Baseline [STARTUP.md](../../../continuous/global/STARTUP.md): `f14a86be95bffc2c0c389da163b26cf247212e0452965241eaf61fe2a5b5f5d1`
+- Baseline [startup_check.cpp](../../../continuous/global/startup_check.cpp): `0640e4a5de59aeddf7ea30efd890e28e0bb5524ee864cf0ce4c94917a0a2b8c6`
+- Baseline [startup_independent.py](../../../continuous/global/startup_independent.py): `c52b6455dc0f66a4700f8c46f9b25cd3c6a43df3eed0ebfc13e2c7b1ed31374b`

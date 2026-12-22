@@ -11,13 +11,13 @@ The ordinary, non-optimized exact replay passes, and independent recomputation g
 
 There is one replay-safety defect: `python3 -O -B verify_mass.py` also prints both `PASS` lines, because every test is an assertion and the file has no `__debug__` guard. This does not affect the documented non-optimized run, but an optimized run is not a certificate.
 
-Two true premises should be made explicit in [MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/MASS.md): `W>0` for the strict `dW` step, and `C0<T+1` for the `a<2` domain reduction. Both follow from cited upstream material, as detailed below.
+Two true premises should be made explicit in [MASS.md](MASS.md): `W>0` for the strict `dW` step, and `C0<T+1` for the `a<2` domain reduction. Both follow from cited upstream material, as detailed below.
 
 This audit checked the use and arithmetic of the upstream theorems. I replayed the exact rational witness and fixed-live arithmetic scripts, but did not rerun the very large eight- and seven-cost localization proofs; their published **unrestricted** theorem statements remain dependencies, not results independently reproved here.
 
 ## Replays performed
 
-From [general-lab](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab), the principal command is:
+From [general-lab](.), the principal command is:
 
 ```sh
 python3 -B verify_mass.py
@@ -45,7 +45,7 @@ By contrast, this command is **unsafe**:
 python3 -O -B verify_mass.py
 ```
 
-It exits zero and prints the same two `PASS` lines with all assertions removed. Add the following near the top of [verify_mass.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/verify_mass.py) to prevent a false replay certificate:
+It exits zero and prints the same two `PASS` lines with all assertions removed. Add the following near the top of [verify_mass.py](verify_mass.py) to prevent a false replay certificate:
 
 ```python
 if not __debug__:
@@ -85,7 +85,7 @@ For the shorter-support comparison odds, the published rational welfare lower pi
 
 Both exceed `T`. Therefore `S=4.5436` and `S=4.625` are conservative lower comparison odds, and `g=1-T/S` is positive. The proof keeps the actual nine-cost odds `K` distinct from the shorter unrestricted comparison odds `S`; it does not substitute a diagonal-only lower bound.
 
-Sources checked: [FIXED_LIVE_COLLAPSE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/general-inactive-collapse/FIXED_LIVE_COLLAPSE.md), [eight-cost unrestricted result](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/order-split-witness-cap/README.md), [seven-cost sharp result](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/seven-cost/SHARP.md), and [witness replay](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/verify_witnesses_k8_9_10.py).
+Sources checked: [FIXED_LIVE_COLLAPSE.md](../../continuous/general-inactive-collapse/FIXED_LIVE_COLLAPSE.md), [eight-cost unrestricted result](../eight-lab/order-split-witness-cap/README.md), [seven-cost sharp result](../../seven-cost/SHARP.md), and [witness replay](../breaker/verify_witnesses_k8_9_10.py).
 
 ## 2. The `n(b)` relaxation and AM–GM step
 
@@ -128,7 +128,7 @@ Together with \(z/C\le(1-b)a/C_0\), this proves
 
 No ordering of the live hazards is used. The selected-argument argument also addresses the main potential `n(b)` objection: the raw recurrence is evaluated at a maximizer, child scores are bounded by envelope monotonicity, and \(u\le b\) is essential to both level bounds.
 
-Sources checked: [PREFIX_SCORE_LEAKAGE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/general-inactive-collapse/PREFIX_SCORE_LEAKAGE.md), [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md), and [EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md).
+Sources checked: [PREFIX_SCORE_LEAKAGE.md](../../continuous/general-inactive-collapse/PREFIX_SCORE_LEAKAGE.md), [LIVE_BLOCK.md](../wave3/teamB_localization/LIVE_BLOCK.md), and [EXPOSURE.md](../wave3/teamB_localization/EXPOSURE.md).
 
 ## 3. Strict collapse floor and the `p` conversion
 
@@ -139,7 +139,7 @@ FIXED_LIVE_COLLAPSE §3 gives, at comparison odds `S`,
  J_0\le n(b)\eta(z-QcW).
 \]
 
-Here `W>0` by high equality: inactive ranks contribute zero, so some live positive-gain branch must carry positive score. This is stated explicitly in [PREFIX_LEAKAGE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/general-inactive-leakage/PREFIX_LEAKAGE.md). Also `d>0` and `S>T≥K`. Consequently `dW>0`, and with \(g=1-T/S\),
+Here `W>0` by high equality: inactive ranks contribute zero, so some live positive-gain branch must carry positive score. This is stated explicitly in [PREFIX_LEAKAGE.md](../../continuous/general-inactive-leakage/PREFIX_LEAKAGE.md). Also `d>0` and `S>T≥K`. Consequently `dW>0`, and with \(g=1-T/S\),
 
 \[
  gC<J_0\le n(b)\eta z,
@@ -233,7 +233,7 @@ It suffices to prove \(B<(n-1)g\). At `n=26`, the script's assertion `B*(26/25)<
 
 The next test fails: \(24g-B=-0.00726923609029130\ldots\). Thus the factor `F(n,n-1)` in the script is correct for the two-rank negation.
 
-The earlier published floors use the coarser collapse estimate. Exact recomputation from [verify_fixed_live_collapse.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/general-inactive-collapse/verify_fixed_live_collapse.py) gives approximately:
+The earlier published floors use the coarser collapse estimate. Exact recomputation from [verify_fixed_live_collapse.py](../../continuous/general-inactive-collapse/verify_fixed_live_collapse.py) gives approximately:
 
 | Case | Earlier continuous floor | Earlier integer | New continuous reciprocal | Approximate strengthening |
 | --- | ---: | ---: | ---: | ---: |

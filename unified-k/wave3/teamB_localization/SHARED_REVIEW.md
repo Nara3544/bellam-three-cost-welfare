@@ -4,9 +4,9 @@
 
 Reviewed, as the review sub-agent for the inactive weak/shared first maximum at
 k=8 (N = k−2 = 6 suffix ranks), the finite G and H corrections in
-[verify_shared.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_shared.cpp)
-against [SHARED_RECORD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHARED_RECORD.md)
-and [STRICT_RECORD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/STRICT_RECORD.md),
+[verify_shared.cpp](verify_shared.cpp)
+against [SHARED_RECORD.md](SHARED_RECORD.md)
+and [STRICT_RECORD.md](STRICT_RECORD.md),
 with the cited notes FIRST_GLOBAL, RECORD_CAP, RECORD_PRICE, RECORD_REINSERT,
 ADAPTIVE_REINSERT, DEEP_WEIGHT, GEOMETRIC_WEIGHT, INACTIVE_BYPASS,
 INACTIVE_STATIONARY, LAST-SPLIT §2, QUADRATIC, REENTRY_MARGIN.

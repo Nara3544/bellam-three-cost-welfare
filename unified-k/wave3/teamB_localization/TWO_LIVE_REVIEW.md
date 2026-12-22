@@ -2,7 +2,7 @@
 
 ## Scope and verdict
 
-Reviewed only the last two sections of [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md) ("At least two high branches are live" and "At least three high branches are live"), plus [verify_live.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_live.py) and [verify_two_live.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_two_live.cpp). The header and "Two moment bounds" sections of LIVE_BLOCK.md were read only as dependencies, not audited.
+Reviewed only the last two sections of [LIVE_BLOCK.md](LIVE_BLOCK.md) ("At least two high branches are live" and "At least three high branches are live"), plus [verify_live.py](verify_live.py) and [verify_two_live.cpp](verify_two_live.cpp). The header and "Two moment bounds" sections of LIVE_BLOCK.md were read only as dependencies, not audited.
 
 - `LIVE_BLOCK.md` SHA-256: `184e974a8d494b709a31982662335d46ad3793690f32bf930232ff3d713ba93e`
 - `verify_live.py` SHA-256: `24631cba9c961e3b33f966c65d11eca2904d6ce7931f150f9de0f8b87dfc6175`

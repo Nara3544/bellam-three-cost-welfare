@@ -2,7 +2,7 @@
 
 ## Verdict and scope
 
-I independently reviewed [MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/MASS.md), [verify_mass.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/verify_mass.py), and the earlier [AUDIT_MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/AUDIT_MASS.md), together with the cited collapse, live-block, prefix, and canonical-tree definitions.
+I independently reviewed [MASS.md](MASS.md), [verify_mass.py](verify_mass.py), and the earlier [AUDIT_MASS.md](AUDIT_MASS.md), together with the cited collapse, live-block, prefix, and canonical-tree definitions.
 
 * The unchanged script passes all four calls: the older `1/56` and `1/26` tests and the new credit tests `1/54` and `1/25`. The optimized-mode defect identified in AUDIT_MASS is repaired: `python3 -O -B verify_mass.py` exits 1 rather than printing a certificate.
 * I found no algebraic, normalization, root-weight, `d/C`, interval-direction, or odds-conversion counterexample to the **current** `1/54` and `1/25` claims. The root-weight inequality is not missing a factor of `Q`.
@@ -14,7 +14,7 @@ I independently reviewed [MASS.md](/Users/narakensei/.t3/scratch/2026-12-19-gith
 From any working directory, I ran:
 
 ```sh
-python3 -B /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/verify_mass.py
+python3 -B unified-k/general-lab/verify_mass.py
 ```
 
 Output:
@@ -29,7 +29,7 @@ PASS 6 25 True 18414125190764822363535479830562980931106745803760544053354587862
 I also ran:
 
 ```sh
-python3 -O -B /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/verify_mass.py
+python3 -O -B unified-k/general-lab/verify_mass.py
 ```
 
 It exited with status 1 and printed:
@@ -49,13 +49,13 @@ For two ranks, dividing the script margin by `n/(n-1)` gives the equivalent marg
 
 ## 2. Actual root weights and `d/C`
 
-Let `x_i=f_i(1-c_i)` on a live root rank, and let `v_i` be its selected child value. The canonical threshold decomposition in [THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) gives `v_i<=c_i`; the high-value normalization gives `c_i<1`. Since `E(v)=sum_j f_j(v-c_j)_+<=v`,
+Let `x_i=f_i(1-c_i)` on a live root rank, and let `v_i` be its selected child value. The canonical threshold decomposition in [THEOREM.md](../../finite-support/THEOREM.md) gives `v_i<=c_i`; the high-value normalization gives `c_i<1`. Since `E(v)=sum_j f_j(v-c_j)_+<=v`,
 
 ```text
 L(v_i)=E(v_i)/F <= v_i/F <= c_i/F <= 1/F=C.
 ```
 
-With normalized root gain `x_i/F`, the derivative-weight convention in [canonical_k.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/canonical_k.py) gives
+With normalized root gain `x_i/F`, the derivative-weight convention in [canonical_k.py](../breaker/canonical_k.py) gives
 
 ```text
 w_i=(x_i/F)/L(v_i)=x_i/E(v_i) >= x_i/c_i >= x_i.
@@ -67,7 +67,7 @@ The retained live root gains sum to `z`, so with `X=z/C=sum_live x_i`,
 W >= sum_root w_i >= X = z/C >= 1/(K+1).
 ```
 
-The last inequality is high equality plus the score ceiling, equivalently `C<=(K+1)z` from [LIVE_BLOCK.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/LIVE_BLOCK.md). Thus the extension's basic weight bound is valid with the repository's normalization.
+The last inequality is high equality plus the score ceiling, equivalently `C<=(K+1)z` from [LIVE_BLOCK.md](../wave3/teamB_localization/LIVE_BLOCK.md). Thus the extension's basic weight bound is valid with the repository's normalization.
 
 For the debit ratio, `d=C-1-z+mu`, `z<=(1-b)a<=a`, and `mu>=0` imply `d>=C-1-a`. Since `C>=C0`,
 
@@ -85,7 +85,7 @@ Using `W>=X` gives `Q c_1 W/z=(Q c_1/C)(W/X)>y/T`, hence `(z-Qc_1W)/z<1-y/T`. Us
 
 ### Exact witness sanity check
 
-I constructed the exact nine-cost diagonal tree from [witnesses_k8_9_10.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/breaker/witnesses_k8_9_10.json), recorded every root edge, and checked the rational identities directly. All eight root children satisfied `v_i<=c_i` and `w_i=x_i/E(v_i)`. Rounded values were:
+I constructed the exact nine-cost diagonal tree from [witnesses_k8_9_10.json](../breaker/witnesses_k8_9_10.json), recorded every root edge, and checked the rational identities directly. All eight root children satisfied `v_i<=c_i` and `w_i=x_i/E(v_i)`. Rounded values were:
 
 | Quantity | Value |
 | --- | ---: |

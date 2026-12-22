@@ -15,7 +15,7 @@ checkers at cap 4047/1000 are not independently confirmed here.
 
 ## Independent derivations (checks with no objection)
 
-### Coordinate conversion ([COUPLED_PRICE.md:11-22](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/COUPLED_PRICE.md:11))
+### Coordinate conversion ([COUPLED_PRICE.md:11-22](COUPLED_PRICE.md#L11))
 
 All derived identities re-derived independently and confirmed:
 
@@ -91,7 +91,7 @@ Each step re-derived:
   `E≤0`) each correspond to a genuine infeasibility (HARMONIC `J<a`, radial
   stationarity `K+1>C/Q`, `C>1`, strict left side). Confirmed.
 
-### Code directions ([coupled_cut.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/coupled_cut.py))
+### Code directions ([coupled_cut.py](coupled_cut.py))
 
 Line-by-line check of both the `cpp` and `py` strings (they are identical in
 logic): `s,S` are lower/upper bounds on `S`; `h0,h1` lower/upper on `h`;
@@ -106,7 +106,7 @@ outward); the `x₀W` subtraction `E−=md(135U/1000,w)` rounds down, keeping
 LHS against a rounded-up RHS (`B−1=4.048≥K`), the correct rejection
 direction. No inward rounding found.
 
-### Constants ([verify_coupled_price.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_coupled_price.py))
+### Constants ([verify_coupled_price.py](verify_coupled_price.py))
 
 All recomputed by hand: `18·4.047³=1193.09<1200`; `g/(1−g)+.009=4.046885<4.047`;
 `29/(1+1/4.05)=23.26<24`; both `pk'` budget corners (`11/18` with `1+p≤19`,
@@ -141,7 +141,7 @@ MOMENT_PRICE.md:34-40 and re-verified at the new cap via `widened('verify_band_m
   removes rejections, so it is conservative.
 - The second-choice pairs `(price,err)` are valid projected rows; testing a
   subset of valid pairs is sound.
-- [verify_cap4047.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_cap4047.py)'s
+- [verify_cap4047.py](verify_cap4047.py)'s
   regexes were checked at every literal site: `501`/`124` occur only at
   verify_S.py:7 and verify_projected.py:25,50,87,89, always as the cap
   numerator/denominator in consistent roles, so `4047`/`1000` is
@@ -155,7 +155,7 @@ MOMENT_PRICE.md:34-40 and re-verified at the new cap via `widened('verify_band_m
 ## Objections (nonblocking)
 
 1. **Tie-sensitive coordinate identification is asserted, not argued**
-   ([COUPLED_PRICE.md:13-17](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/COUPLED_PRICE.md:13)).
+   ([COUPLED_PRICE.md:13-17](COUPLED_PRICE.md#L13)).
    The conversion's two primitives — posting profit `q=(1−h)/h` and first
    high record profit `p=(1−b)/y` at level `(b−μ)/y=1+L` — are equalities,
    but LIVE_BLOCK gives only "live high bid profit/F **at most** `1−c_l`".
@@ -171,7 +171,7 @@ MOMENT_PRICE.md:34-40 and re-verified at the new cap via `widened('verify_band_m
    inherited attaining-pair hypotheses prove this, or add the argument.
 
 2. **Cutoff bound stated without derivation**
-   ([COUPLED_PRICE.md:36-38](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/COUPLED_PRICE.md:36)).
+   ([COUPLED_PRICE.md:36-38](COUPLED_PRICE.md#L36)).
    "Testing the bid b against posting below c bounds this cutoff by
    `b−α(v−b)` when `v>b`" appears in no cited note (grepped). The `v≤b` case
    is verified trivial (cutoff `≤c≤b≤b−α(v−b)`), and all downstream algebra
@@ -180,13 +180,13 @@ MOMENT_PRICE.md:34-40 and re-verified at the new cap via `widened('verify_band_m
    `α(v−b)` in cutoff units — needs a derivation or a citation.
 
 3. **`α≥L/p` skips a step**
-   ([COUPLED_PRICE.md:21](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/COUPLED_PRICE.md:21)).
+   ([COUPLED_PRICE.md:21](COUPLED_PRICE.md#L21)).
    "`(p+L)y≤1−h`, so `α=(1−Q)/Q≥L/p`" additionally needs `1−h≤ph`, i.e.
    `h≥1/(1+p)`, which follows from `h=(1+r)/(1+r+p)` and `r≥0` (`rp≥0`).
    True, but unstated; add the one line.
 
 4. **`widened()` lacks the count assertions `edit()` enforces**
-   ([verify_coupled_price.py:53-56](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_coupled_price.py:53)).
+   ([verify_coupled_price.py:53-56](verify_coupled_price.py#L53)).
    A mistyped pattern would silently skip a needed modification. Verified
    harmless in this snapshot: `F(501,124)` occurs in verify_band_mass.py:3
    and verify_step_moment.py:4; `[(29,225,140)` occurs only in

@@ -1,11 +1,11 @@
 # TAIL_MOTION.md / verify_tail.py 独立監査
 
-対象: [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md)  
+対象: [TAIL_MOTION.md](TAIL_MOTION.md)  
 対象 SHA-256: `40a1fa52855ce5c61c664d5862aeaac9ff3ebf8d5a9ae1536e4e7b890fcb7b15`  
-対象: [verify_tail.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_tail.py)  
+対象: [verify_tail.py](verify_tail.py)  
 対象 SHA-256: `72e238d824df3801299ec0ca3a01d7ca4bab425ce9f5450d553ca537ea6a94f3`
 
-照合先: [finite-support/THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) (C)–(F)、[TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md)、[EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)、[HOLE_VARIATION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HOLE_VARIATION.md)、[HAZARD_ROWS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HAZARD_ROWS.md)
+照合先: [finite-support/THEOREM.md](../../../finite-support/THEOREM.md) (C)–(F)、[TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md)、[EXPOSURE.md](EXPOSURE.md)、[HOLE_VARIATION.md](HOLE_VARIATION.md)、[HAZARD_ROWS.md](HAZARD_ROWS.md)
 
 ## 判定
 

@@ -5,7 +5,7 @@
 
 ## 1. Question and relationship to the existing work
 
-[DIAG_TANGENT_CUT2.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/DIAG_TANGENT_CUT2.md) gives a 1,376-node division-free `Poly` DAG with exact degrees
+[DIAG_TANGENT_CUT2.md](DIAG_TANGENT_CUT2.md) gives a 1,376-node division-free `Poly` DAG with exact degrees
 
 ```
 (14,14,13,11,9,7,3,15)
@@ -13,13 +13,13 @@ Bernstein shape = (15,15,14,12,10,8,4,16)
 entries = 193,536,000.
 ```
 
-The old dense route needs a power-coefficient array and forms the global binomial guard `794,991,001,396,181,990,400`, which is `344.772388328...` times `2^61`. [diag_tangent_cut2.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_tangent_cut2.py) supplies the DAG, rational tangent replay, and exact interval semantics. [stream_certificate.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/stream_certificate.py) demonstrates ratio-slice streaming, but still converts each slice through a dense object array and a divisor tensor. [OUTER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/OUTER.md) records the related lesson that subdivision time, rather than RSS alone, can be the limiting factor.
+The old dense route needs a power-coefficient array and forms the global binomial guard `794,991,001,396,181,990,400`, which is `344.772388328...` times `2^61`. [diag_tangent_cut2.py](diag_tangent_cut2.py) supplies the DAG, rational tangent replay, and exact interval semantics. [stream_certificate.py](stream_certificate.py) demonstrates ratio-slice streaming, but still converts each slice through a dense object array and a divisor tensor. [OUTER.md](OUTER.md) records the related lesson that subdivision time, rather than RSS alone, can be the limiting factor.
 
 This pilot is independent of the parent's scaled dense power-tensor/per-axis outward conversion. It asks whether specializing the DAG first and evaluating its operations directly in the Bernstein basis can produce useful slices without either dense structure. It also tests exact interval sign rules where tangent factors can be negative.
 
 ## 2. Exact sparse Bernstein producer
 
-The implementation is [tangent_stream.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream.py). A `BPoly` stores a structural degree tuple `n_i` and a sparse map from multi-indices `k` to exact normalized coefficients `c_k`:
+The implementation is [tangent_stream.py](tangent_stream.py). A `BPoly` stores a structural degree tuple `n_i` and a sparse map from multi-indices `k` to exact normalized coefficients `c_k`:
 
 ```
 p(x) = sum_k c_k prod_i B_{k_i,n_i}(x_i),
@@ -101,7 +101,7 @@ For the 1D, 2D, and affine 2D cases, the pilot additionally checked every point 
 
 ### 4.3 Independent coefficient-wise verifier
 
-[tangent_stream_verify.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_verify.py) is a separate capped reference implementation. It compiles the same specialized DAG with independent sparse **power** arithmetic, then expands each Bernstein basis polynomial using
+[tangent_stream_verify.py](tangent_stream_verify.py) is a separate capped reference implementation. It compiles the same specialized DAG with independent sparse **power** arithmetic, then expands each Bernstein basis polynomial using
 
 ```
 B_{k,n}(x) = binom(n,k) sum_{j=0}^{n-k} (-1)^j binom(n-k,j) x^(k+j)
@@ -118,7 +118,7 @@ All four cases returned `PASS_IDENTITY` with exact dictionary equality:
 | 3D center slice | 1,798 | 3,150 | 1,512,000 | 8 | 46.877 |
 | affine 2D subbox slice | 180 | 225 | 14,400 | 8 | 2.360 |
 
-The different power and Bernstein nonzero counts are expected basis-dependent cancellations; the complete coefficient dictionaries matched exactly. Exact stream/value SHA-256 digests and all exact endpoints are saved in [tangent_stream_verification.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_verification.json) and [tangent_stream_results.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_results.json).
+The different power and Bernstein nonzero counts are expected basis-dependent cancellations; the complete coefficient dictionaries matched exactly. Exact stream/value SHA-256 digests and all exact endpoints are saved in [tangent_stream_verification.json](tangent_stream_verification.json) and [tangent_stream_results.json](tangent_stream_results.json).
 
 ## 5. Pilot results
 
@@ -183,7 +183,7 @@ The interval route has the opposite profile: O(DAG nodes) evaluation storage and
 From any working directory, with assertions enabled:
 
 ```sh
-LAB=/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+LAB=unified-k/eight-lab
 
 python3 -B "$LAB/tangent_stream.py" self-test
 
@@ -202,10 +202,10 @@ The commands write only `tangent_stream_results.json` and `tangent_stream_verifi
 
 ## 8. Files and integration boundary
 
-* [tangent_stream.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream.py): sparse direct-Bernstein DAG compiler, affine specialization, streaming summaries, exact interval/guard pilot, and resource caps.
-* [tangent_stream_verify.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_verify.py): independent capped sparse-power/coefficient-wise verifier.
-* [tangent_stream_results.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_results.json): final producer metrics, exact point/grid checks, stream digests, local tiles, and guard results.
-* [tangent_stream_verification.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/tangent_stream_verification.json): final independent coefficient-identity metrics and digests.
+* [tangent_stream.py](tangent_stream.py): sparse direct-Bernstein DAG compiler, affine specialization, streaming summaries, exact interval/guard pilot, and resource caps.
+* [tangent_stream_verify.py](tangent_stream_verify.py): independent capped sparse-power/coefficient-wise verifier.
+* [tangent_stream_results.json](tangent_stream_results.json): final producer metrics, exact point/grid checks, stream digests, local tiles, and guard results.
+* [tangent_stream_verification.json](tangent_stream_verification.json): final independent coefficient-identity metrics and digests.
 
 The producer can supply exact rational Bernstein slices for small free-axis sets to the parent’s conversion work, using the saved stream digests and pointwise replays as integration checks. It does not modify the parent’s dense tensor code and does not certify the full domain. Welfare remains in trade; no cryptanalysis or global welfare conclusion is included.
 

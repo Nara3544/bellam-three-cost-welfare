@@ -2,7 +2,7 @@
 
 ## Scope and verdict
 
-Reviewed the current versions of [STRICT_RECORD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/STRICT_RECORD.md) and [verify_strict.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_strict.cpp), with the cited notes RECORD_CAP, ADAPTIVE_REINSERT, INACTIVE_BYPASS, INACTIVE_STATIONARY, INACTIVE_REENTRY, REENTRY_MARGIN, RECORD_GAP, RECORD_MASS, RECORD_PRICE, RECORD_REINSERT, DEEP_WEIGHT, FIRST_GLOBAL, QUADRATIC, THREE_LIVE, INACTIVE_MASS, LIVE_BLOCK, TERMINAL_GLOBAL, and the predecessor checkers verify_price.py / verify_reinsert.py / verify_record_gap.py.
+Reviewed the current versions of [STRICT_RECORD.md](STRICT_RECORD.md) and [verify_strict.cpp](verify_strict.cpp), with the cited notes RECORD_CAP, ADAPTIVE_REINSERT, INACTIVE_BYPASS, INACTIVE_STATIONARY, INACTIVE_REENTRY, REENTRY_MARGIN, RECORD_GAP, RECORD_MASS, RECORD_PRICE, RECORD_REINSERT, DEEP_WEIGHT, FIRST_GLOBAL, QUADRATIC, THREE_LIVE, INACTIVE_MASS, LIVE_BLOCK, TERMINAL_GLOBAL, and the predecessor checkers verify_price.py / verify_reinsert.py / verify_record_gap.py.
 
 - `STRICT_RECORD.md` SHA-256: `57d53d583c3b9dd5a34dad6c52cd7add00678f006c158434ff3957a9dc3dde71` (md5 `330800529d6a31d9eda22a79d9c0a0fe`, revised 04:21 to add the Verification section; an earlier 04:19 draft without that section was superseded during this review)
 - `verify_strict.cpp` SHA-256: `a5a24f2a9bab08bd9f38b89812602268441ad1d0b2f0927b7a7896ce0e1ae578` (md5 `5f36b9f1c1dd271752b751712da99a73`)

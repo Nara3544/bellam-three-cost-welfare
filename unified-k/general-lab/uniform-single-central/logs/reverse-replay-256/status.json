@@ -5,14 +5,14 @@
     146
   ],
   "archived_files": {
-    "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp": {
+    "unified-k/general-lab/uniform-single-replay/verify_weighted.cpp": {
       "after": null,
       "before": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
       "unchanged": null
     },
     "deeper-replay.md": {
       "after": null,
-      "before": "a334bb716a18f2353aca98bb569bf6d1e4b7717d7296940531e5bdb75c11e193",
+      "before": "3ceebc74eb15bb31d5b3bb9f53c0ace5445870e2248176519c92d7bc5585c20e",
       "unchanged": null
     },
     "deeper_replay.py": {
@@ -22,22 +22,22 @@
     },
     "full-replay.md": {
       "after": null,
-      "before": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228",
+      "before": "a03e701fe9ce808277ecb91d8495fe3149b1788d781c102c27916116f9cf5476",
       "unchanged": null
     },
     "logs/deeper-replay-256/hashes.json": {
       "after": null,
-      "before": "3bbd0caed0a29805dc7d34c638d76beb3af206da4148b3983601191335f5598b",
+      "before": "58dff548286d6a2bcb844f0ca3a981d0fc95a4101f88e494e2151a40bf3f7169",
       "unchanged": null
     },
     "logs/deeper-replay-256/status.json": {
       "after": null,
-      "before": "58e7a192c41df09fc7a31b27dd28ecd7f749625cc55194d6d0a81753bcc7d3a1",
+      "before": "a05d06a267db8b15af5cffaf38756fe3e9b83d10ac43e2c47135dd4b74ed14d7",
       "unchanged": null
     },
     "logs/deeper-replay-finalization.json": {
       "after": null,
-      "before": "fc64ce80f75a66c9799a44c59b907a6564488d9b367e36e9cfc046ae3ee7bbce",
+      "before": "8c69cea14a90e73d527cf3b0b9ebb747e4fc3659aefa7625e15dcea59f7ddebe",
       "unchanged": null
     },
     "replay_optimized.py": {
@@ -155,7 +155,7 @@
         ]
       }
     ],
-    "hashes_sha256": "3bbd0caed0a29805dc7d34c638d76beb3af206da4148b3983601191335f5598b",
+    "hashes_sha256": "58dff548286d6a2bcb844f0ca3a981d0fc95a4101f88e494e2151a40bf3f7169",
     "manifest_log_entries_verified": 298,
     "piece_indices": [
       0,
@@ -257,14 +257,14 @@
     ],
     "results_sha256": "0a6ed242d41f5d64e2864cdfc22bc71d199e0fa7c4063b6fb19728c34f1ebe61",
     "status": "VERIFIED",
-    "status_sha256": "58e7a192c41df09fc7a31b27dd28ecd7f749625cc55194d6d0a81753bcc7d3a1",
+    "status_sha256": "a05d06a267db8b15af5cffaf38756fe3e9b83d10ac43e2c47135dd4b74ed14d7",
     "total_nodes": 136025816
   },
   "argv": [
     "/Library/Developer/CommandLineTools/usr/bin/python3",
     "-B",
     "-u",
-    "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/reverse_replay.py",
+    "unified-k/general-lab/uniform-single-central/reverse_replay.py",
     "--label",
     "reverse-replay-256"
   ],
@@ -5901,7 +5901,7 @@
     "time_cutoff": "none"
   },
   "schema": 3,
-  "source": "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
+  "source": "unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
   "source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
   "started_utc": "2026-12-21T14:25:52.473116+00:00",
   "state": "RUNNING",

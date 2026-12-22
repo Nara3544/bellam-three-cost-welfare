@@ -1,11 +1,11 @@
 # SPLIT_HAZARD.md / verify_split_hazard.py 独立監査
 
-対象: [SPLIT_HAZARD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_HAZARD.md)  
+対象: [SPLIT_HAZARD.md](SPLIT_HAZARD.md)  
 対象 SHA-256: `d6dffb2ce83deba8fa8b1d2ca4ba679b1ee23d926dc24822ed4eec443eef25db`  
-対象: [verify_split_hazard.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_split_hazard.py)  
+対象: [verify_split_hazard.py](verify_split_hazard.py)  
 対象 SHA-256: `952c6d18f64b8fe5f22ed3ea4c6376e2ca559fc939a5385dcd0d6de90fb047a6`
 
-照合先: [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md) (SHA-256: `6319ce01b727d7b57a580e704ed8b60f7ded5cecec5ff42d947bfe69d61791e4`)、[TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md) (SHA-256: `7272bbbabb7c02aa9791fbf808003fb9ed752b3cfae9cb896faa451b20552956`)、[TERMINAL_TWO.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_TWO.md)、[EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)
+照合先: [TAIL_MOTION.md](TAIL_MOTION.md) (SHA-256: `6319ce01b727d7b57a580e704ed8b60f7ded5cecec5ff42d947bfe69d61791e4`)、[TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md) (SHA-256: `7272bbbabb7c02aa9791fbf808003fb9ed752b3cfae9cb896faa451b20552956`)、[TERMINAL_TWO.md](TERMINAL_TWO.md)、[EXPOSURE.md](EXPOSURE.md)
 
 ## 判定
 

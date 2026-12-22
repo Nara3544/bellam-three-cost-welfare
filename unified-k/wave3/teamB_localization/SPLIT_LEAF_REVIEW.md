@@ -1,11 +1,11 @@
 # SPLIT_LEAF_REVIEW.md — review of SPLIT_LEAF.md and verify_split_leaf.py
 
-Target: [SPLIT_LEAF.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_LEAF.md)  
+Target: [SPLIT_LEAF.md](SPLIT_LEAF.md)  
 SHA-256: `95727961d21fe5be2312ffb6a2c6fd0bde5b68a7d83d56945bd8851982e5bcc1`  
-Target: [verify_split_leaf.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_split_leaf.py)  
+Target: [verify_split_leaf.py](verify_split_leaf.py)  
 SHA-256: `e0daa6364ca9d90c79cf1c9050e9cdf7f82eb4f1f22ab6aff0a8ca6e93bfea6f`
 
-Checked against: [INACTIVE_BYPASS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_BYPASS.md) (`bbcdd28e...`), [INACTIVE_STATIONARY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_STATIONARY.md), [SPLIT_JOINT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_JOINT.md) (`9d9b8d0c...`), [SPLIT_CAP.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_CAP.md) (`016176aa...`), [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md), [verify_split_joint.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_split_joint.py) (`08d1e715...`), [verify_bypass_motion.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_bypass_motion.py).
+Checked against: [INACTIVE_BYPASS.md](INACTIVE_BYPASS.md) (`bbcdd28e...`), [INACTIVE_STATIONARY.md](INACTIVE_STATIONARY.md), [SPLIT_JOINT.md](SPLIT_JOINT.md) (`9d9b8d0c...`), [SPLIT_CAP.md](SPLIT_CAP.md) (`016176aa...`), [TAIL_MOTION.md](TAIL_MOTION.md), [verify_split_joint.py](verify_split_joint.py) (`08d1e715...`), [verify_bypass_motion.py](verify_bypass_motion.py).
 
 Replay on this machine:
 

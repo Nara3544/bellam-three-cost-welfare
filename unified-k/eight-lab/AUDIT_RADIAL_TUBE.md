@@ -8,12 +8,12 @@ This is not a fully independent re-proof. The saved-artifact verifier imports th
 
 Scope audited:
 
-- [RADIAL_TUBE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/RADIAL_TUBE.md)
-- [radial_tube_main.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_main.py)
-- [radial_tube_verify.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_verify.py)
-- [radial_tube_results.json](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_results.json)
-- [radial_tube_run.log](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_run.log)
-- [radial_tube_verify.log](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_verify.log)
+- [RADIAL_TUBE.md](RADIAL_TUBE.md)
+- [radial_tube_main.py](radial_tube_main.py)
+- [radial_tube_verify.py](radial_tube_verify.py)
+- [radial_tube_results.json](radial_tube_results.json)
+- [radial_tube_run.log](radial_tube_run.log)
+- [radial_tube_verify.log](radial_tube_verify.log)
 
 No git or delegation was used. The constructor was not run. This audit file is the only file I wrote in the target directory.
 
@@ -22,7 +22,7 @@ No git or delegation was used. The constructor was not run. This audit file is t
 Environment: Python 3.9.6, assertions enabled, one process.
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+cd unified-k/eight-lab
 python3 -B radial_tube_verify.py
 ```
 
@@ -42,14 +42,14 @@ These are exactly the raw and canonical proof hashes recorded in the note. I als
 
 **Finding: pass.** The fallback is explicit in both code and artifact.
 
-- [radial_tube_main.py:70](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_main.py:70) tries orders `(2,3,4,5)`, appends every attempt, and returns only when `floor > 0` at line 112. A negative order-two floor is not treated as a pass.
+- [radial_tube_main.py:70](radial_tube_main.py#L70) tries orders `(2,3,4,5)`, appends every attempt, and returns only when `floor > 0` at line 112. A negative order-two floor is not treated as a pass.
 - Box 0 has exactly two recorded attempts:
   1. order 2, `cube_aware_quadratic`, best test `d_r8exact`, floor `-4.4437675655351065e-09`;
   2. order 3, `original_orthant_quadratic_floor`, floor `+6.712286760952219e-10`.
 - The note's explanation that the order-two remainder caused the failure is correct. Before remainder subtraction, the best order-two bound is `+9.608308577874554e-10`; the exact remainder is approximately `5.404598423322561e-09`, giving the negative floor above. The order-three remainder is approximately `5.83009933458237e-11`.
 - Boxes 1 through 9 each have one recorded order-two attempt with a positive floor and selected order 2. The smallest selected floor is box 1's `+4.623511174355862e-10`, as stated in the note.
 
-I also inspected [diag_taylor_dag.py:66](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_taylor_dag.py:66) and [diag_taylor_dag.py:104](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_taylor_dag.py:104). The product remainder bounds omitted retained-product tails and cross terms; the higher-order orthant debit bounds each negative monomial by averaged pair products; exact Schur completion gives a lower bound over the orthant; and the uniform DAG error is subtracted afterward. I found no sign or double-counting error in that path. The order-two cube-aware tests in [diag_taylor_cover.py:115](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_taylor_cover.py:115) are also sufficient lower bounds, including the PD-free DD relaxation.
+I also inspected [diag_taylor_dag.py:66](diag_taylor_dag.py#L66) and [diag_taylor_dag.py:104](diag_taylor_dag.py#L104). The product remainder bounds omitted retained-product tails and cross terms; the higher-order orthant debit bounds each negative monomial by averaged pair products; exact Schur completion gives a lower bound over the orthant; and the uniform DAG error is subtracted afterward. I found no sign or double-counting error in that path. The order-two cube-aware tests in [diag_taylor_cover.py:115](diag_taylor_cover.py#L115) are also sufficient lower bounds, including the PD-free DD relaxation.
 
 ## 3. Radial signs and endpoint orientation
 
@@ -62,7 +62,7 @@ r_L = r_at_x_high = (1-x_k^+)/x_k^+   (the smaller radius)
 r_U = r_at_x_low  = (1-x_k^-)/x_k^-   (the larger radius)
 ```
 
-The constructor requires `X(H_k,r_L) < 0` and `X(H_k,r_U) > 0` at [radial_tube_main.py:170](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_main.py:170). The artifact and fresh replay satisfy those strict signs for every box. The displayed positive margins `-hi X(r_L)` and `lo X(r_U)` match the note's table.
+The constructor requires `X(H_k,r_L) < 0` and `X(H_k,r_U) > 0` at [radial_tube_main.py:170](radial_tube_main.py#L170). The artifact and fresh replay satisfy those strict signs for every box. The displayed positive margins `-hi X(r_L)` and `lo X(r_U)` match the note's table.
 
 | k | selected order | floor N_T | lower Q_T | -hi X(r_L) | lo X(r_U) |
 |---:|---:|---:|---:|---:|---:|
@@ -77,7 +77,7 @@ The constructor requires `X(H_k,r_L) < 0` and `X(H_k,r_U) > 0` at [radial_tube_m
 | 8 | 2 | +5.933656151667e-7 | 6.582325800214e-4 | 1.180918293820e-2 | 1.267585269767e-2 |
 | 9 | 2 | +7.390386003759e-7 | 6.449941255163e-4 | 1.207297966447e-2 | 1.236646628959e-2 |
 
-The implementation seam in [diag_radial_bracket.py:401](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_radial_bracket.py:401) is consistent with its documentation: direct outward evaluation is intersected with a centered mean-value enclosure; hazard gradients are propagated separately from tightened values; and [interval_sign](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/diag_radial_bracket.py:474) returns `-1` only for a strictly negative upper endpoint and `+1` only for a strictly positive lower endpoint.
+The implementation seam in [diag_radial_bracket.py:401](diag_radial_bracket.py#L401) is consistent with its documentation: direct outward evaluation is intersected with a centered mean-value enclosure; hazard gradients are propagated separately from tightened values; and [interval_sign](diag_radial_bracket.py#L474) returns `-1` only for a strictly negative upper endpoint and `+1` only for a strictly positive lower endpoint.
 
 Additional audit diagnostics, not substitutes for the uniform proof:
 
@@ -99,7 +99,7 @@ For any claimed point, choose any `k` with `t in I_k`; closed-interval overlap m
 
 I independently reconstructed the geometry from the JSON using only `Fraction` arithmetic, without importing the project's geometry routines. The checks passed for `Delta=p-c`, every ray/center/radius/bound, every scale/radius identity, all open-cube bounds, and the closed `[0,1]` chain. Every recorded containment slack is exactly zero, as expected from `R_{k,i}=eta+h|Delta_i|`; this is not missing slack. The smallest open-cube coordinate margin over all boxes was `925481/20000000 = 0.04627405`.
 
-The endpoint source seam also matches: [DIAG_BRIDGE.md:42](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/DIAG_BRIDGE.md:42) gives the same `(a,x)` probe divided by `10^8`, and `ray_data()` converts its last coordinate to `s=1-x=8306719/10^8`.
+The endpoint source seam also matches: [DIAG_BRIDGE.md:42](DIAG_BRIDGE.md#L42) gives the same `(a,x)` probe divided by `10^8`, and `ray_data()` converts its last coordinate to `s=1-x=8306719/10^8`.
 
 ## 5. Shared dependencies and welfare seams
 
@@ -115,11 +115,11 @@ The import lists are identical for the following modules:
 | `diag_taylor_cover` | `gamma`, `order2_tests`, `ray_data` |
 | `diag_radial_bracket` | `box_flow_mean`, `interval_sign`, `point_flow` |
 
-See [radial_tube_main.py:29](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_main.py:29) and [radial_tube_verify.py:25](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_verify.py:25). Consequently, the replay detects a stale or inconsistent JSON artifact, but a common-mode error in these routines could reproduce and accept the same error.
+See [radial_tube_main.py:29](radial_tube_main.py#L29) and [radial_tube_verify.py:25](radial_tube_verify.py#L25). Consequently, the replay detects a stale or inconsistent JSON artifact, but a common-mode error in these routines could reproduce and accept the same error.
 
 ### 5.2 Objective identification checked at all ten centers
 
-I ran a separate exact seam check using the explicit 65-node `tree_stats` construction in [slack_check.py:197](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/slack_check.py:197), `check_tree_identities`, `point_flow`, and `tangent_eval`. At every box center it verified:
+I ran a separate exact seam check using the explicit 65-node `tree_stats` construction in [slack_check.py:197](slack_check.py#L197), `check_tree_identities`, `point_flow`, and `tangent_eval`. At every box center it verified:
 
 ```text
 radial K = retained/lost
@@ -134,7 +134,7 @@ All ten centers passed, with 65 nodes each. This supports the identification of 
 
 ### O1 — Material: “independent replay” overstates implementation independence
 
-The verifier reloads JSON in a fresh process, but it recomputes with the same local functions that constructed the artifact. The table entry calling [radial_tube_verify.log](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_verify.log) a “successful independent replay record” should therefore be read as **independent saved-artifact consistency replay**, not independent implementation or independent mathematical verification. Closing this objection requires separately implemented Taylor/interval routines or formally verified shared dependencies.
+The verifier reloads JSON in a fresh process, but it recomputes with the same local functions that constructed the artifact. The table entry calling [radial_tube_verify.log](radial_tube_verify.log) a “successful independent replay record” should therefore be read as **independent saved-artifact consistency replay**, not independent implementation or independent mathematical verification. Closing this objection requires separately implemented Taylor/interval routines or formally verified shared dependencies.
 
 ### O2 — Material but acknowledged: global analytic seams remain dependencies
 
@@ -149,20 +149,20 @@ I inspected these seams and found no inconsistency, and the note acknowledges th
 
 ### O3 — Minor: the verifier does not fully authenticate the note's schema or fallback history
 
-At [radial_tube_verify.py:89](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_verify.py:89), `eta`, `half`, and `xi` are checked only for positivity and then taken from the artifact; the two search constants are also artifact-derived. At lines 164-175, the verifier recomputes every **recorded** attempt but does not require the exact sequence `[2,3]` on box 0, `[2]` elsewhere, or that earlier attempts be the complete constructor history. Expected hashes are printed, not asserted.
+At [radial_tube_verify.py:89](radial_tube_verify.py#L89), `eta`, `half`, and `xi` are checked only for positivity and then taken from the artifact; the two search constants are also artifact-derived. At lines 164-175, the verifier recomputes every **recorded** attempt but does not require the exact sequence `[2,3]` on box 0, `[2]` elsewhere, or that earlier attempts be the complete constructor history. Expected hashes are printed, not asserted.
 
 The current artifact itself passes my separate exact checks for all these values and sequences, and its hashes match the note, so this is not a present certificate failure. It is a hardening gap if the script is intended to authenticate the note rather than merely check a self-consistent artifact.
 
 ### O4 — Replay limitation: constructor history was not reproduced
 
-[radial_tube_main.py:258](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab/radial_tube_main.py:258) overwrites `radial_tube_results.json`, and the note's `tee` commands overwrite logs. I did not run them under the one-file write restriction. Therefore I did not independently reproduce the historical statement that two constructor runs retained the same canonical proof hash. The current artifact, current scripts, and fresh verifier replay are consistent.
+[radial_tube_main.py:258](radial_tube_main.py#L258) overwrites `radial_tube_results.json`, and the note's `tee` commands overwrite logs. I did not run them under the one-file write restriction. Therefore I did not independently reproduce the historical statement that two constructor runs retained the same canonical proof hash. The current artifact, current scripts, and fresh verifier replay are consistent.
 
 ## 7. Precise non-destructive replay and audited hashes
 
 Run only the verifier and identity checks:
 
 ```sh
-cd /Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/eight-lab
+cd unified-k/eight-lab
 python3 -B radial_tube_verify.py
 python3 -B diag_radial_bracket.py identities
 shasum -a 256 RADIAL_TUBE.md radial_tube_main.py radial_tube_verify.py radial_tube_results.json radial_tube_run.log radial_tube_verify.log
@@ -178,7 +178,7 @@ Expected SHA-256 values for the exact files audited here:
 | `radial_tube_main.py` | `6375b2a8ba9b970b3e535157bec661ca8167fc5427f61cec6e4dad391ab66b0f` |
 | `radial_tube_verify.py` | `0576939ceb4075b1056bf0345ca2a1052e4c7d2c05d0c7d6ee3ce1ab0b9d94d3` |
 | `radial_tube_results.json` | `b8a56a6a77de32ca7699b4b85b595451152b8c50239c9ba54d295165517e8ea5` |
-| `radial_tube_run.log` | `9d060cf3ca01edd395786ff3fb5a152f26030f2521e600ccf1277ed42a2b8166` |
+| `radial_tube_run.log` | `59770fb7e49131fedeaf6f965590ee3f29f05c3c2d923ac9dfb9b8d46a7bdc77` |
 | `radial_tube_verify.log` | `c1a14ea40688dff4d36ea12cbb883a1c7fbbdda1c970926015cf68fd009b0780` |
 
 Do not run `radial_tube_main.py` during a non-destructive audit: it replaces the saved artifact. A constructor replay should be done only in a disposable copy and followed by the same verifier and hash comparison.

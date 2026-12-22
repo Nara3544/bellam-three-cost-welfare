@@ -1,11 +1,11 @@
 # Review of TOP_FLOOR.md / verify_top_floor.cpp
 
-Reviewed: [TOP_FLOOR.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TOP_FLOOR.md)
+Reviewed: [TOP_FLOOR.md](TOP_FLOOR.md)
 SHA-256: `65da7db05d48ea1706b7c9df929ff63d9b6d66906ec0a038d15962af8b5c9da5`
-Reviewed: [verify_top_floor.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_top_floor.cpp)
+Reviewed: [verify_top_floor.cpp](verify_top_floor.cpp)
 SHA-256: `4b5da851c427810af6a8f307f5a4d5c47b27014c89d6dd268560fc39c8ebfcb8`
 
-Checked against: [TOP_CONTACT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TOP_CONTACT.md) (conclusion taken as given per instructions), [FIRST_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FIRST_GLOBAL.md), [verify_first_global.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_first_global.cpp), [FIRST_GLOBAL_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FIRST_GLOBAL_REVIEW.md), [HYBRID.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HYBRID.md), [PREFIX_INTEGRAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/PREFIX_INTEGRAL.md), [INACTIVE_TRANSFER.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/INACTIVE_TRANSFER.md), [SPLIT_JOINT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_JOINT.md), [SPLIT_LEAF.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SPLIT_LEAF.md), [TAIL_MOTION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TAIL_MOTION.md), [PROJECTION_AND_VARIATION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/prover/PROJECTION_AND_VARIATION.md).
+Checked against: [TOP_CONTACT.md](TOP_CONTACT.md) (conclusion taken as given per instructions), [FIRST_GLOBAL.md](FIRST_GLOBAL.md), [verify_first_global.cpp](verify_first_global.cpp), [FIRST_GLOBAL_REVIEW.md](FIRST_GLOBAL_REVIEW.md), [HYBRID.md](HYBRID.md), [PREFIX_INTEGRAL.md](PREFIX_INTEGRAL.md), [INACTIVE_TRANSFER.md](INACTIVE_TRANSFER.md), [SPLIT_JOINT.md](SPLIT_JOINT.md), [SPLIT_LEAF.md](SPLIT_LEAF.md), [TAIL_MOTION.md](TAIL_MOTION.md), [PROJECTION_AND_VARIATION.md](../../prover/PROJECTION_AND_VARIATION.md).
 
 Method: independent re-derivation of each claimed step; line-by-line code/doc correspondence; corner-wise interval-direction analysis of every new expression; compile and replay in /tmp (no git mutations, no repo writes except this file).
 
@@ -37,7 +37,7 @@ Instrumented run (counters added in /tmp, behavior unchanged, same PASS count):
 
 All new exclusion paths are load-bearing except the prefix-length guard, which never fired on this run (a sound guard; its inactivity means the checked region always satisfied `D·P≤r(1−P)` at P wherever the final test ran).
 
-The retained protocol is the **post-review fixed** verify_first_global.cpp: `d` uses `A.h` and `al` uses `/H.l` with the `H.l>0` guard — the two direction bugs found in [FIRST_GLOBAL_REVIEW.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FIRST_GLOBAL_REVIEW.md) are not present here. Initial box, split weights `{1,3,2,.22}`, cutoff 1e-6, and box limit are identical, as the doc states.
+The retained protocol is the **post-review fixed** verify_first_global.cpp: `d` uses `A.h` and `al` uses `/H.l` with the `H.l>0` guard — the two direction bugs found in [FIRST_GLOBAL_REVIEW.md](FIRST_GLOBAL_REVIEW.md) are not present here. Initial box, split weights `{1,3,2,.22}`, cutoff 1e-6, and box limit are identical, as the doc states.
 
 ## 2. Frozen derivatives (eq. 1) — verified
 

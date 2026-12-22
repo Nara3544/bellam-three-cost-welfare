@@ -2,8 +2,8 @@
   "algorithm": "SHA-256",
   "archived_files": {
     "full-replay.md": {
-      "after": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228",
-      "before": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228"
+      "after": "a03e701fe9ce808277ecb91d8495fe3149b1788d781c102c27916116f9cf5476",
+      "before": "a03e701fe9ce808277ecb91d8495fe3149b1788d781c102c27916116f9cf5476"
     },
     "replay_optimized.py": {
       "after": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb",
@@ -14,7 +14,7 @@
   "driver_sha256": "c6f006959c4131d42ba2d471b39a9e950f0eefdcde7a7e5e2e5db1f3a8ca7c28",
   "full_coverage_source_sha256": "925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44",
   "logs": {
-    "driver.log": "e43f6335b69c69b2bd29c0d794d7986384761e6d270258c27a380e646d9f222f",
+    "driver.log": "24c370b8b25a2484893b22e63ccb897037ab494b48eeb04806fb118dbfb2abd9",
     "piece-00.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "piece-00.json": "b21370966d72782a55806f8cfa83a4a52a8e97b22be3af377abe8a7e1655409c",
     "piece-00.log": "757c61c7611bf7d923034f43baaee2bc4d16b25d19e51b2c6ab29cc9ccbec2be",
@@ -311,10 +311,10 @@
     "piece-97.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "piece-98.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "piece-99.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "status.json": "58e7a192c41df09fc7a31b27dd28ecd7f749625cc55194d6d0a81753bcc7d3a1"
+    "status.json": "a05d06a267db8b15af5cffaf38756fe3e9b83d10ac43e2c47135dd4b74ed14d7"
   },
   "optimized_source_sha256": "d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043",
-  "parent_source": "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
+  "parent_source": "unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
   "parent_source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
   "pieces": [
     {

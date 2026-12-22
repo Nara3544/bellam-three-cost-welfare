@@ -1,11 +1,11 @@
 # TERMINAL_GLOBAL.md / verify_terminal.py 独立監査
 
-対象: [TERMINAL_GLOBAL.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/TERMINAL_GLOBAL.md)  
+対象: [TERMINAL_GLOBAL.md](TERMINAL_GLOBAL.md)  
 対象 SHA-256: `5376ee96a215f2f13705a91fbb3c477f924f0d7993c726f213b6dffe143209cd`  
-対象: [verify_terminal.py](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_terminal.py)  
+対象: [verify_terminal.py](verify_terminal.py)  
 対象 SHA-256: `b0c42637d6f31395f881c5586da45dea3c479c46af39d431a66b01aefcdc565b`
 
-照合先: [finite-support/THEOREM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/finite-support/THEOREM.md) (B)–(F)、[continuous/ADJACENT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/continuous/ADJACENT.md) §2、[EXPOSURE.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/EXPOSURE.md)、[HOLE_VARIATION.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HOLE_VARIATION.md)、[HAZARD_ROWS.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HAZARD_ROWS.md)、[HYBRID.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/HYBRID.md)、[UNIFORM.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/UNIFORM.md)、[ENDPOINT.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/ENDPOINT.md)
+照合先: [finite-support/THEOREM.md](../../../finite-support/THEOREM.md) (B)–(F)、[continuous/ADJACENT.md](../../../continuous/ADJACENT.md) §2、[EXPOSURE.md](EXPOSURE.md)、[HOLE_VARIATION.md](HOLE_VARIATION.md)、[HAZARD_ROWS.md](HAZARD_ROWS.md)、[HYBRID.md](HYBRID.md)、[UNIFORM.md](UNIFORM.md)、[ENDPOINT.md](ENDPOINT.md)
 
 ## 判定
 

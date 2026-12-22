@@ -251,7 +251,7 @@ In the 5-link inductive architecture of [PROJECTION_AND_VARIATION.md](PROJECTION
 ## 4. Exact Replay Commands (Pure Python 3.12 Stdlib, Assertions Enabled)
 
 ```sh
-PY=/Users/narakensei/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+PY=python3.12
 "$PY" -B unified-k/prover/verify_identities.py
 "$PY" -B unified-k/prover/verify_synthesis.py
 "$PY" -B unified-k/breaker/verify_witnesses_k8_9_10.py

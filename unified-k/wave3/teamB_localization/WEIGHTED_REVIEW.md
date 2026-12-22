@@ -5,10 +5,10 @@
 Reviewed, as the review sub-agent for the weighted-penalty upgrade of the
 central-interval check at k=8 (N = k−2 = 6 suffix ranks), the analytic
 correction, tie term, deep term, interval directions and k=8 conclusion of
-[WEIGHTED_PENALTY.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/WEIGHTED_PENALTY.md)
-and [verify_weighted.cpp](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/verify_weighted.cpp)
-against [FINITE_GAIN.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/FINITE_GAIN.md)
-and [SHARED_RECORD.md](/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/wave3/teamB_localization/SHARED_RECORD.md),
+[WEIGHTED_PENALTY.md](WEIGHTED_PENALTY.md)
+and [verify_weighted.cpp](verify_weighted.cpp)
+against [FINITE_GAIN.md](FINITE_GAIN.md)
+and [SHARED_RECORD.md](SHARED_RECORD.md),
 with the predecessor checkers verify_tied.cpp / verify_shared.cpp and the cited
 notes STRICT_RECORD, INACTIVE_STATIONARY, INACTIVE_BYPASS, DEEP_WEIGHT,
 RECORD_CAP, FIRST_GLOBAL, HAZARD_ROWS, TERMINAL_GLOBAL, UNIFORM_REVIEW and
