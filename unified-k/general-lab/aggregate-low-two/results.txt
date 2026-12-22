@@ -1,0 +1,28 @@
+=== Aggregate low-two exact replay (nine-cost sellers, K=T1) ===
+PASS pair-nine: k=9, h<c, high contact at b, ranks 1-2 inactive, six live cutoffs >= b with positive score, L(1)=0
+PASS capped-nine-peak: k=9, h<c, high contact at b, ranks 1-2 inactive, six live cutoffs >= b with positive score, L(1)=0
+PASS nine-sign: k=9, h<c, high contact at b, ranks 1-2 inactive, six live cutoffs >= b with positive score, L(1)=0
+PASS pair-nine regime grid (24 parents): {'c': 12, 'bpos': 4, 'bzero': 8}
+PASS nine-sign regime grid (24 parents): {'c': 5, 'bpos': 11, 'bzero': 8}; v*=0.580178173719376 vz=0.833115142204814
+PASS capped-nine-peak: all 12 b-regime grid parents are zero-branch (D<=0)
+PASS nine-sign b-regime exact charges at 7 parents (D=bF-Hv affine); psi(v)=K+(L(v)-M)/E(v) exact at 3/5, 5/8
+PASS pair-nine b-regime exact charges at 7 parents
+PASS nine-sign zero branch: L=0 exactly at 17/20, 9/10 (formula negative), 19/20 (D=0), 1 (D<0); zero parents excluded from Jensen
+PASS nine-sign c-regime split at 1/2, 11/20, 29/50: exact L1 <= (sqrt(Kqc)-sqrt(M))^2, 0 <= L2 <= s(v-b) N_b
+PASS pair-nine c-regime split at 1/4, 3/10, 2/5: zero-width L2, below-c formula K-M/(q*theta_b) fails exactly on (c,b)
+PASS capped-nine-peak c-regime: L1=0 (theta_c<=h) at 5 parents, L2>0 bounded by s(v-b) N_b
+PASS nine-sign b-family equal weights: W=7 Dbar=0.115714285714286 aggregate=1.61769578509249 <= W*Lmax=1.88486810454146 deficit=0.254268302782677
+PASS nine-sign b-family weights 1..7: W=28 Dbar=0.100848214285714 aggregate=6.40398213187987 <= W*Lmax=7.53947241816582 deficit=1.05651564185929
+PASS nine-sign b-family two parents 3:1: W=4 Dbar=0.1434375 aggregate=0.872209816640996 <= W*Lmax=1.0770674883094 deficit=0.0550510948000599
+PASS nine-sign c1-family equal weights: W=3 Dbar=0.166456666666667 aggregate=0.00193115888860674 <= W*Lmax=0.430315923754869 deficit=2.78237027668933e-08
+PASS nine-sign c1-family weights 2:3:5: W=10 Dbar=0.166445 aggregate=0.00679461739364549 <= W*Lmax=1.43438641251623 deficit=7.87946282506793e-08
+PASS 20 random b-family + 10 random c1-family weight trials: exact identity and uniform bound hold for every parent set and weights
+PASS pair-nine b-family equal weights: W=7 Dbar=0.0431033468507277 aggregate=0.369579803998617 <= W*Lmax=0.647683463347744 deficit=0.0236310348334189
+  pair-nine aggregate=0.369579803998617 Dbar=0.0431033468507277 deficit=0.0236310348334189
+PASS denominator absorption: sum w L/E(v) = W' L(Dbar') - MA J' exactly (W'=12.1243141324501); denominator reweights, bound survives
+PASS pair-nine mixed aggregate: 3 c-parents, 3 b-positive, 3 b-zero; sum w L in [0.496861401921289, 0.496861401921289] <= bound 0.536900795884044 <= uniform 0.76267872243244
+PASS nine-sign mixed aggregate: 2 c-parents, 2 b-positive, 2 b-zero; sum w L in [1.36340941689495, 1.36340941689495] <= bound 1.38955265760755 <= uniform 1.89307018538327
+PASS pair-nine v* jump: v*=0.626315789473684 theta_b 0.1 -> 0.093420802631579; L jumps down by exactly 0.0111655964184893
+PASS nine-sign v* jump: v*=0.580178173719376 theta_b 0.333333333333333 -> 0.332838743652561; L jumps down by exactly 0.000122615410965015
+PASS capped-nine running-max obstruction: raw 3.56104001664839 (earlier) > 3.53307939460862 (at vb) but engine n(vb) >= 3.57396164278754; L2 at parent v2=0.194564458029427 has no endpoint closed form
+ALL EXACT CHECKS PASSED

@@ -1,0 +1,10 @@
+SOURCE strict parent=a5a24f2a9bab08bd9f38b89812602268441ad1d0b2f0927b7a7896ce0e1ae578 adapted=299f165892f744ae5fccb563a7c8f6065e3e87330ebda759a62d491523f04465
+SOURCE shared parent=ecbe656556a33d8bc7f30913c8328c3c26e0d75baa80f003efa9daf1e95781f2 adapted=02f0f40e135a8627dbc2ac470f3794c9cb625d1b2da331181fc258497a17c2c5
+SOURCE weighted parent=005135d3c9c93d36059f58867bfbb49ae3e579a84e04bfc7e867df92982f7c50 adapted=9a12e73dc30fc1f1f2dc5f997ef94dbf5876166aa1c40188a2231bb938702ba9
+PASS source diffs: only approved cap, N, finite-gain, rounding, and diagnostic changes
+PASS exact cap chain and cap-dependent box margins
+PASS c_7=92125/571056, D_7=5/49; exact finite-gain falsification trials=1500
+PASS L tail, exp(t) padding, and N=7 central completed square
+PASS closed t-interval seams and conservative c/u/H/yy boxes
+COVERAGE strict=[7/32,9/16]; shared=[7/32,45/128]+[13/32,9/16]; weighted=[45/128,13/32]
+ALL CONSTANT CHECKS PASS

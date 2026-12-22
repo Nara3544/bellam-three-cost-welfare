@@ -1,0 +1,22 @@
+{
+  "compile_log": "logs/reverse-replay-256/piece-210.compile.log",
+  "compile_returncode": 0,
+  "ended_utc": "2026-12-21T14:26:07.452824+00:00",
+  "execution_runtime_seconds": 1.031792124999999,
+  "log": "logs/reverse-replay-256/piece-210.log",
+  "nodes": 74761,
+  "piece": {
+    "hi_decimal": "0.396636962890625",
+    "hi_fraction": "12997/32768",
+    "hi_hex": "0x1.9628000000000p-2",
+    "index": 210,
+    "lo_decimal": "0.39642333984375",
+    "lo_fraction": "6495/16384",
+    "lo_hex": "0x1.95f0000000000p-2"
+  },
+  "returncode": 0,
+  "runtime_seconds": 1.0319471250000003,
+  "source_sha256": "40833053c9f2c0d44adb521abf5d9ca4184fae699b6daed5e8586a6da28bdb8c",
+  "started_utc": "2026-12-21T14:26:06.420883+00:00",
+  "status": "PASS"
+}

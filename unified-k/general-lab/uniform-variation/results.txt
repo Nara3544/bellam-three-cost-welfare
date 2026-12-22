@@ -1,0 +1,18 @@
+PASS exact dual tree identities 500
+PASS exact rate linearity 500
+PASS exact proportional-prefix identities 500
+PASS exact reentry step and quadratic-surd optimizer
+  x_* diagnostic 0.3675444679663241 c_* diagnostic 0.2251482265544138
+  c_* lower bound exceeds 9/40; exact gain-ratio checks pass
+PASS strict raw-branch derivative margins count= 8 min= 0.19610803588636783
+PASS strict root activity margins count= 14 min= 0.008376901417988709
+PASS canonical obstruction ell= 2 k= 9 S= 1.0014801355075666 S_coll= 0.997092724726966 S_sha256= 52215b9101779811d2a1b8d99f30d529346dab95a89a67ff979df7c2609443a6 S_coll_sha256= 4baeb903e87e00e24722a00272d79d8c548d3881a47ce11a46cb0794ce022b94
+PASS canonical obstruction ell= 3 k= 10 S= 1.0014859473910303 S_coll= 0.997092724726966 S_sha256= 6fdec33a667aec94a8a168286b968d9a19fb0c0a89cde8aa9836070fcb0dbf95 S_coll_sha256= 4baeb903e87e00e24722a00272d79d8c548d3881a47ce11a46cb0794ce022b94
+PASS canonical obstruction ell= 4 k= 11 S= 1.0014878786845154 S_coll= 0.997092724726966 S_sha256= 7b2b856573c07cdaf2324dd67c5d17fd1f0cf2cae45579786a7b8fc6b715a54e S_coll_sha256= 4baeb903e87e00e24722a00272d79d8c548d3881a47ce11a46cb0794ce022b94
+PASS canonical obstruction ell= 5 k= 12 S= 1.001488843209843 S_coll= 0.997092724726966 S_sha256= 939a3801f51b69d0d227b91f62cf805ebe04d953466d6c29026e59b18703c699 S_coll_sha256= 4baeb903e87e00e24722a00272d79d8c548d3881a47ce11a46cb0794ce022b94
+PASS canonical obstruction ell= 8 k= 15 S= 1.0014900822170492 S_coll= 0.997092724726966 S_sha256= 03d0d1838c7a6ce28c352cb9b4eb41b8b1b126777dd26affc07530f8cf1614c0 S_coll_sha256= 4baeb903e87e00e24722a00272d79d8c548d3881a47ce11a46cb0794ce022b94
+PASS exact split mass, root-threshold, and collapsed-seller invariants
+PASS exact negative control at cited target cap
+  original 0.8274426239960747 collapsed 0.8298876853866975 cap 224073/50000
+  cap premises are cited, not reproved; no target-range counterexample claimed
+ALL UNIFORM-VARIATION CHECKS PASS

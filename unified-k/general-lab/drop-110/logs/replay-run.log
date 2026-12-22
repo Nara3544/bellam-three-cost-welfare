@@ -1,0 +1,84 @@
+=== Part 1: source integrity ===
+  PASS source SHA-256 c50862312c8a77d5...; equals drop-uniform source plus exactly
+       two edits (header comment, cap initializer 448146/100000 -> 4071/1000);
+       inv7/inv8/powp absent; drop-uniform source untouched
+  PASS original eight-lab source untouched (inv7 definition + 3 call sites, cap K+)
+=== Part 2: cap value mirror (binary64; exact rational bounds) ===
+  cap binary64 = 4.0710000000000015  bits=0x401048b439581064
+  exact value   = 4.07100000000000150635
+  PASS K_bin >= 4071/1000 exactly (margin 0.0000000000000015063505 > 0),
+       K_bin < 4.36 (margin 0.288999), < 91/20, < 7, > 0
+=== Part 3: exact odds-cap chain for k >= 110 (zero floats) ===
+  PASS pinned cap-chain sources untouched (activation-bridge verifier,
+       wave3 verify_chord.py, verify_cubic_chord.py)
+  PASS FAMILY bracket; A_lo = g0/(1-g0) = 4.037878172045 > 4.037
+  parsed 30 activation windows from the pinned verifier
+  (activation-bridge prose says '31'; the table has 30 rows and the
+   contiguity check below confirms they tile [110, inf) with no hole)
+  PASS all 30 windows: direction m+1=k_lo, contiguity from 110, cap fits,
+       chord-witness replay with positive excess (linear work, exact)
+  PASS max window cap == 4071/1000 exactly; tightest cap margin
+       cap-(A_lo+delta) = 0.0000444085998876336242 > 0
+  PASS every window cap <= 4.36 (SPLIT_JOINT regime (4.36,inf), k >= 13)
+       and <= 91/20 (TOP_FLOOR / FULL_ORDER checker cap)
+  CONCLUSION (conditional on cited theorems: chord-witness semantics
+  CHORD_WITNESS/DIAGONAL_TELESCOPING, strict decrease of gamma_k ADJACENT):
+  for every k >= 110, kappa_k < A_lo+delta_w <= cap_w <= 4071/1000 <= K_bin,
+  so the binary64 cap upper-bounds the true odds at every k >= 110.
+  PASS box containment: 1/(K+1) = 0.197199763360 > 1/8;
+       H <= 2K(K+1) < 41.288082 < 128;
+       ln(1+K) < 2 (1+K < e^2 via 10-term series); r < 4 from K < 91/20.
+  info: slices entirely below 1/(K+1) (a priori infeasible, still covered): [0]
+=== Part 4: cap-use monotonicity inventory ===
+  PASS inventory unchanged: 24 cap-variable lines (1 initializer + 23 uses, 'kl.l>k.h' twice), all tagged U (upper-bound use);
+       4 frexp-exponent lines (different variable) and 3 comment lines as expected.
+  Direction arguments and positivity side conditions: README section 3.
+  Every use is an upper-bound use, so tightening 448146/100000 -> 4071/1000
+  preserves soundness wherever 4071/1000 still upper-bounds the true odds
+  (Part 3: every k >= 110). No use requires k <= K.
+=== Part 5: count-free exp bounds sound at m = 109 (exact) ===
+  PASS m=109: one-floor  2.225601164314 <= true 1/q 2.232116467700
+       two-floor 2.225661404055 <= true 1/q (distinct floored coordinates exist:
+       m = 109 >= 2, and chamber P >= .03(1+r) > 0 forces j >= 2)
+  CONCLUSION: with inv7 removed, every 1/q lower bound in the source is
+  count-free and sound at the k >= 110 hazard counts (m = k-1 >= 109).
+=== Part 6: transcript ===
+  PASS all 30 slices present in TRANSCRIPT.md and cover-summary.txt,
+       counts match the pinned record; total 6601778 outer nodes
+  no missing slices: CLOSED cover (all 30 slices PASS)
+=== Part 7: rebuild, cap probe, rerun (single core, one slice at a time) ===
+  PASS cap probe compiled from the source's own helpers reproduces bits 0x401048b439581064
+  PASS 0 5141423
+  PASS 1 805779
+  PASS 2 293543
+  PASS 3 132225
+  PASS 4 37053
+  PASS 5 43081
+  PASS 6 43797
+  PASS 7 33169
+  PASS 8 30053
+  PASS 9 18605
+  PASS 10 8359
+  PASS 11 4709
+  PASS 12 2897
+  PASS 13 1321
+  PASS 14 1121
+  PASS 15 1021
+  PASS 16 955
+  PASS 17 459
+  PASS 18 427
+  PASS 19 311
+  PASS 20 277
+  PASS 21 249
+  PASS 22 249
+  PASS 23 121
+  PASS 24 103
+  PASS 25 103
+  PASS 26 95
+  PASS 27 91
+  PASS 28 91
+  PASS 29 91
+  RERUN OK: 30 slices reproduced exactly from a fresh build
+=== ALL CHECKS PASS ===
+Scope: all 30 slices certified at cap 4071/1000; the count-free first-drop
+cover is CLOSED for every k >= 110 (conditional on the cited theorems).

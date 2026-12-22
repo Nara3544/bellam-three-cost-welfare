@@ -1,0 +1,78 @@
+{
+  "algorithm": "SHA-256",
+  "archived_files": {
+    "full-replay.md": {
+      "after": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228",
+      "before": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228"
+    },
+    "replay_optimized.py": {
+      "after": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb",
+      "before": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb"
+    }
+  },
+  "driver": "deeper_replay.py",
+  "driver_provenance": "Superseded schema-1 driver; exact run-time driver bytes were not hashed. C++ source-stream and raw-log hashes are the run-time records.",
+  "finalization_driver_sha256": "c6f006959c4131d42ba2d471b39a9e950f0eefdcde7a7e5e2e5db1f3a8ca7c28",
+  "full_coverage_source_sha256": "925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44",
+  "logs": {
+    "driver.log": "4de7a09ff678adc4bfbd1abbea14708b0e69937e451e95fb736d865ccf07c952",
+    "piece-00.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "piece-00.log": "6940d0816ca26cebbd8ea6825eb8fa9cb07485c4b59c651bbf62c6421ec53c56",
+    "piece-01.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "piece-01.log": "460965d51b00e0d1edee05d3de0ec6c75e177e15caa44f462a2ec9e0c1a24cb0",
+    "piece-02.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "piece-02.log": "78cd445de9e9f764f75a8183f896b2b00706986a9f0189b91e9b8a5c4d65873f",
+    "piece-03.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "piece-03.log": "0e10288791120a42a7a1d88ccd5cb6031fca498681f04d5902c153679d41064f",
+    "piece-04.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "piece-04.log": "5838ee9c2e6449eb9997bae269092940c45f4c1229daa62e2bcb58594ec23cf6",
+    "piece-05.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status.json": "b87f1c2f1bebb9ababeba194d35bc0cfd77b64c181843cbde745acc30c0f3b96"
+  },
+  "optimized_source_sha256": "d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043",
+  "parent_source": "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
+  "parent_source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
+  "pieces": [
+    {
+      "checker_log": "logs/deeper-replay-16/piece-00.log",
+      "checker_log_sha256": "6940d0816ca26cebbd8ea6825eb8fa9cb07485c4b59c651bbf62c6421ec53c56",
+      "compile_log": "logs/deeper-replay-16/piece-00.compile.log",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage_source_sha256": "4974e9a1c6c0c7c29ad46d0279167a60cefd73073446ce34636a823c98ecaa5a",
+      "piece_index": 0
+    },
+    {
+      "checker_log": "logs/deeper-replay-16/piece-01.log",
+      "checker_log_sha256": "460965d51b00e0d1edee05d3de0ec6c75e177e15caa44f462a2ec9e0c1a24cb0",
+      "compile_log": "logs/deeper-replay-16/piece-01.compile.log",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage_source_sha256": "7b0d0783d0ce268f80b0d95cf186d195186b6f6d79eb5a84023da92873f6835c",
+      "piece_index": 1
+    },
+    {
+      "checker_log": "logs/deeper-replay-16/piece-02.log",
+      "checker_log_sha256": "78cd445de9e9f764f75a8183f896b2b00706986a9f0189b91e9b8a5c4d65873f",
+      "compile_log": "logs/deeper-replay-16/piece-02.compile.log",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage_source_sha256": "2f1afd0950d2512f209b8493f301a8fecc379d6a857d202d649c7b0706c47028",
+      "piece_index": 2
+    },
+    {
+      "checker_log": "logs/deeper-replay-16/piece-03.log",
+      "checker_log_sha256": "0e10288791120a42a7a1d88ccd5cb6031fca498681f04d5902c153679d41064f",
+      "compile_log": "logs/deeper-replay-16/piece-03.compile.log",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage_source_sha256": "2106ed8c20c502ae8ee877b531d2af8e20de1f501185ff90670852acde3611a3",
+      "piece_index": 3
+    },
+    {
+      "checker_log": "logs/deeper-replay-16/piece-04.log",
+      "checker_log_sha256": "5838ee9c2e6449eb9997bae269092940c45f4c1229daa62e2bcb58594ec23cf6",
+      "compile_log": "logs/deeper-replay-16/piece-04.compile.log",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage_source_sha256": "18a0202c919ddc8f5daefe582b0013846c10dacdac1a96156ae4b7bb75be32a9",
+      "piece_index": 4
+    }
+  ],
+  "run_driver_sha256": null
+}

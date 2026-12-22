@@ -1,0 +1,37 @@
+=== Stopped low-two: retained-set high-test identity replay (K=T1) ===
+PASS pair-nine: k=9, h<c, high contact at b, ranks 1-2 inactive at root, six live root cutoffs in [b, c_8) with qualifier r_i>=2 and score>0
+PASS pair-nine tree+flow: 33 nodes (nonroot 32), max depth 5, zero-score live edges 0, no boundary nodes (v_min=0.25 > b=0.2); flow identity exact; H_R=0.937270909292362 < M1/h=4.93992887951356 <= Z_live/h=5.46467672311073; M1=0.317803565462402 <= Z_live=0.3515625
+PASS pair-nine identity EXACT: S=0.775973240112809 = sources 0.728828633660804 + inactive 0.0471446064520048 + gap sum 0; all 32 retained nodes have zero-width engine n=psi=n_rec (maximizing arguments); S_rec == S
+PASS pair-nine telescoping EXACT: discarded rank-2 subtree below v=0.25 (2 nodes): incoming edge contribution 0.00425302529259846 = signed local sources 0.00425302529259846 + gap/clipping brackets 0
+PASS pair-nine uniform bound: sources 0.728828633660804 <= 1.15143283119241 <= 1.2737446923451; inactive 0.0471446064520048 <= 0.391497446402947 <= 0.530985366569068 <= 0.73423713270345; total uniform 2.00798182504855 vs actual 0.775973240112809 (slack x2.58769467972457)
+  float cross-check pair-nine: S_float=0.775973240113 vs sources+inactive=0.775973240112809 diff=1.110e-16
+PASS capped-nine-peak: k=9, h<c, high contact at b, ranks 1-2 inactive at root, six live root cutoffs in [b, c_8) with qualifier r_i>=2 and score>0
+PASS capped-nine-peak tree+flow: 64 nodes (nonroot 63), max depth 6, zero-score live edges 0, no boundary nodes (v_min=0.110807406064781 > b=0.0909090909090909); flow identity exact; H_R=0.00031107538338257 < M1/h=0.00141981360815664 <= Z_live/h=0.00251041553869106; M1=3.45625597945304e-05 <= Z_live=6.11111111111111e-05
+PASS capped-nine-peak identity EXACT: S=9.03856800269154e-05 = sources 8.72476665871142e-05 + inactive 3.13801343980116e-06 + gap sum 0; all 63 retained nodes have zero-width engine n=psi=n_rec (maximizing arguments); S_rec == S
+PASS capped-nine-peak telescoping EXACT: discarded rank-2 subtree below v=0.110807406064781 (1 nodes): incoming edge contribution 5.17692591578013e-07 = signed local sources 5.17692591578013e-07 + gap/clipping brackets 0
+PASS capped-nine-peak uniform bound: sources 8.72476665871142e-05 <= 0.000147375131159314 <= 0.000260578442940348; inactive 3.13801343980116e-06 <= 0.000170376126034922 <= 0.000170836319216149 <= 0.000368176410526047; total uniform 0.000628754853466394 vs actual 9.03856800269154e-05 (slack x6.9563547375996)
+  float cross-check capped-nine-peak: S_float=0.000090385679 vs sources+inactive=9.03856800269154e-05 diff=-1.007e-12
+PASS nine-sign: k=9, h<c, high contact at b, ranks 1-2 inactive at root, six live root cutoffs in [b, c_8) with qualifier r_i>=2 and score>0
+PASS nine-sign tree+flow: 64 nodes (nonroot 63), max depth 6, zero-score live edges 0, no boundary nodes (v_min=0.633479532163743 > b=0.45); flow identity exact; H_R=0.0391378394100737 < M1/h=0.246031229072586 <= Z_live/h=0.316867708406986; M1=0.0258815927009917 <= Z_live=0.0333333333333333
+PASS nine-sign algebraic identity EXACT: S_rec=0.0753976365110052 = sources 0.0655527442029192 + inactive 0.00984489230808594
+  root rank 3 theta=0.633479532163743: n_rec=4.47642504293075 engine=[4.47642504293075,4.47642592319397] w=8.80263219638059e-07 lo==n_rec:True time=0.0s
+  root rank 4 theta=0.643594202898551: n_rec=4.49697602193073 engine=[4.49697602193073,4.4975067124954] w=0.000530690564671274 lo==n_rec:True time=0.0s
+  root rank 5 theta=0.653706896551724: n_rec=4.51547803499188 engine=[4.51547803499188,4.51608774760907] w=0.000609712617187449 lo==n_rec:True time=0.6s
+  root rank 6 theta=0.673903133903134: n_rec=4.54537305742941 engine=[4.54537305742941,4.54637073538988] w=0.000997677960467993 lo==n_rec:True time=13.9s
+  root rank 7 theta=0.684011299435028: exact engine intractable (see note); n_rec=4.55638090383619 float-diagnostic only
+  root rank 8 theta=0.694117647058824: exact engine intractable (see note); n_rec=4.56494392589734 float-diagnostic only
+    float diagnostic rank 7: n_float=4.556380903 vs n_rec=4.55638090383619 diff=-6.109e-10 (gain 0.00261111111111111)
+    float diagnostic rank 8: n_float=4.564943921 vs n_rec=4.56494392589734 diff=-5.048e-09 (gain 0.00252777777777778)
+  per-node containment below c_3=0.636666666666667: 32 nodes, max interval width 7.51982477808675e-09; nodes >= c_3: 31 (exact engine intractable there; float cross-check below)
+  residual bound from feasible root cutoffs: S_true - S_rec in [0, 5.99789750782773e-06] (rigorous on attempted cutoffs; 2 intractable cutoffs float-diagnostic)
+  float cross-check: S_float=0.075397635889 vs S_rec=0.0753976365110052 diff=-6.221e-10 (float noise; true diff = gap sum >= 0)
+PASS nine-sign telescoping EXACT: discarded rank-1 subtree below v=0.633479532163743 (1 nodes): incoming edge contribution 6.4310273699522e-06 = signed local sources 6.4310273699522e-06 + gap/clipping brackets 0
+PASS nine-sign uniform bound: sources 0.0655527442029192 <= 0.0825464546484858 <= 0.106312950677778; inactive 0.00984489230808594 <= 0.0493612854971682 <= 0.0515285623195814 <= 0.093423438120798; total uniform 0.199736388798576 vs actual 0.0753976365110052 (slack x2.64910676304054)
+  float cross-check nine-sign: S_float=0.075397635889 vs sources+inactive=0.0753976365110052 diff=-6.221e-10
+
+Summary (S = sources + inactive + gap sum):
+  pair-nine: S=0.775973240112809 sources=0.728828633660804 inactive=0.0471446064520048 uniform-bound=2.00798182504855
+  capped-nine-peak: S=9.03856800269154e-05 sources=8.72476665871142e-05 inactive=3.13801343980116e-06 uniform-bound=0.000628754853466394
+  nine-sign: S=0.0753976365110052 sources=0.0655527442029192 inactive=0.00984489230808594 uniform-bound=0.199736388798576
+ALL CHECKS PASSED
+EXIT=0

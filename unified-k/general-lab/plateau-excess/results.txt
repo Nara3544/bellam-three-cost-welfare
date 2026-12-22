@@ -1,0 +1,21 @@
+=== Plateau excess: §9 audit and affine supersolution ===
+PASS pair-nine §9 replay [EXACT engine + zero-gap]: nodes=33 plateau=0 zero-live=0 S=0.775973240112809; first=second=Hform exact
+  certificate pair-nine: N=3.05857180963942 u=-0.586119959505438 lambda=17.0357881030244 pieces=7
+  bounds pair-nine: S=0.775973240112809 Upw=0.908627567931195 Uglob=1.25735976348148 Uold=2.00798182504855 old-Upw=1.09935425711735 Upw/Uold=0.452507864661188 Uglob-Upw=0.348732195550281
+  conditional ceiling arithmetic pair-nine: Uceil=1.04668605665211 Umin=0.908627567931195 (Umin is conditional on n<=K+1)
+PASS capped-nine-peak §9 replay [EXACT engine + zero-gap]: nodes=64 plateau=0 zero-live=0 S=9.03856800269154e-05; first=second=Hform exact
+  certificate capped-nine-peak: N=3.70725659498208 u=0.756108155434651 lambda=0 pieces=7
+  bounds capped-nine-peak: S=9.03856800269154e-05 Upw=0.000116390403454103 Uglob=0.000116390403454103 Uold=0.000628754853466394 old-Upw=0.000512364450012291 Upw/Uold=0.185112532829656 Uglob-Upw=0
+  conditional ceiling arithmetic capped-nine-peak: Uceil=0.000121810222222222 Umin=0.000116390403454103 (Umin is conditional on n<=K+1)
+PASS nine-sign §9 replay [ALGEBRAIC recursive only]: nodes=64 plateau=0 zero-live=0 S=0.0753976365110052; first=second=Hform exact
+  certificate nine-sign: N=3.43596234582628 u=0.149034746771381 lambda=6.82741942115202 pieces=7
+  bounds nine-sign: S=0.0753976365110052 Upw=0.0968712438823859 Uglob=0.101342542846478 Uold=0.199736388798576 old-Upw=0.10286514491619 Upw/Uold=0.484995470605387 Uglob-Upw=0.00447129896409187
+  conditional ceiling arithmetic nine-sign: Uceil=0.0913576666666667 Umin=0.0913576666666667 (Umin is conditional on n<=K+1)
+PASS rational plateau: K=1404/25 x0=1/8 N=1404/25 N-K=0 t=38/75 S=12987/2500 (5.1948); root P=G=37/400, nonroot sum empty
+PASS rational catch-up endpoint: v=33/64, raw=n=N=1404/25; t=b equality also stops
+PASS rational plateau: K=3744/25 x0=5/32 N=4368/25 N-K=624/25 t=38/75 S=10101/625 (16.1616); root P=G=37/400, nonroot sum empty
+PASS nonmaximizing cutoff obstruction: v=7/16, raw=54, n=60, E=5/64, omitted gap=15/32; §9 correctly excludes this placement
+PASS exact non-universal K+1 ceiling witness: v=17/32, raw=64 > K+1=61
+PASS synthetic nonroot-P fixture (not a seller): K=5 N=2 S=28.125; root and nonroot plateau terms cancel exactly
+PASS synthetic nonroot-P fixture (not a seller): K=2 N=3 S=23.375; root and nonroot plateau terms cancel exactly
+ALL EXACT CHECKS PASSED (nine-sign tree is algebraic only; floats are diagnostics)

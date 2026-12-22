@@ -1,0 +1,32 @@
+{
+ "n_cells": 323,
+ "checks": {
+  "scalar_brute_force": {
+   "passed": true,
+   "max_formula_minus_grid": 2.894391999531027e-09
+  },
+  "directed_intervals": {
+   "passed": true,
+   "n_intervals": 23
+  },
+  "point_directions": {
+   "passed": true,
+   "lower": 0.001028026556981398,
+   "diagnostic": 0.0010280265569815549,
+   "upper": 0.0010280265569816973
+  },
+  "sqrt_enclosures": {
+   "passed": true,
+   "n": 100
+  },
+  "unquantized_envelope_comparison": {
+   "passed": true,
+   "n_cells": 5
+  },
+  "separable_reoptimized_dominance": {
+   "passed": true,
+   "joint_at_check_kappa_fixed": 1028026.5569815548,
+   "separable_fixed": 1112655.2709931165
+  }
+ }
+}

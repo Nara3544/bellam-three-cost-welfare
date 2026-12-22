@@ -1,0 +1,13 @@
+=== Low two-envelope exact replay ===
+PASS derivative, discriminant, root ordering, and kink continuity: 60 exact cases
+PASS simple exact interior peak: raw 45,60,54,55 but n(b)=60 at K=60
+PASS capped k=9 two-inactive/six-live nonmonotone raw source at K=T1
+  earlier raw 3.56104001664839 > later raw 3.53307939460862 ; engine n(lower) at later point 3.57396164278754
+PASS pair-nine low raw source is monotone on [c,b]; Q(Y)>0
+PASS low cutoffs on 21 pair-nine parents and the qualifier-tie jump at v*=0.626315789473684
+PASS pair-nine b-regime charge identities/AM-GM and c-regime low-only bound
+PASS same capped seller has positive L and opposite tangent-sign thresholds at two parents
+  tangent v=3/5 derivative=-0.163963222143837; four exact two-sided finite replays passed
+  tangent v=29/40 derivative=0.0587602275382874; four exact two-sided finite replays passed
+PASS exact signed mean-preserving tangent finite differences; no universal sign
+ALL EXACT CHECKS PASSED

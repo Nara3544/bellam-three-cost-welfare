@@ -1,0 +1,21 @@
+=== slice 9 probe, cap 4071/1000, budget 300s, 2026-12-21T09:31:05Z ===
+PASS 9 18605
+        7.26 real         7.23 user         0.02 sys
+             1425408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 249  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1348  involuntary context switches
+        135515004043  instructions retired
+         30420950882  cycles elapsed
+              966968  peak memory footprint
+rc=0

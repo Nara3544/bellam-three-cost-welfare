@@ -1,0 +1,85 @@
+{
+ "leaf": {
+  "p": 20969373267,
+  "P": 20969861837,
+  "k": 430612371,
+  "K": 430631494,
+  "l": 388389314,
+  "L": 388408202,
+  "r": 0,
+  "R": 2195,
+  "box_mass": 1935868610,
+  "box_x": 335350223,
+  "box_w": 1809295841,
+  "beta": 393353031,
+  "price": 870000000,
+  "error": 80870000
+ },
+ "w_H": 1211087589,
+ "w_A": 1809295841,
+ "box_w": 1809295841,
+ "box_x": 335350223,
+ "baseline": {
+  "2048": {
+   "linear_gap": 353425,
+   "exp_gap": 350354
+  },
+  "4096": {
+   "linear_gap": 353456,
+   "exp_gap": 350336
+  }
+ },
+ "monotone_grid": {
+  "W": [
+   1809295841,
+   1909295841,
+   2109295841,
+   2409295841,
+   2809295841,
+   3309295841,
+   3809295841
+  ],
+  "totals": [
+   7894257,
+   7814309,
+   7654305,
+   7414138,
+   7093867,
+   6694089,
+   6295532
+  ],
+  "monotone": true
+ },
+ "W_star": {
+  "N2048_fullsum": 2247212663,
+  "N2048_earlystop": 2247212663,
+  "N4096_fullsum": 2247057415,
+  "gap_at_Wstar_2048": -1,
+  "gap_below_2048": 0
+ },
+ "W_star_compounded": {
+  "N2048_fullsum": 2031359235,
+  "gap_at": -1,
+  "gap_below": 0
+ },
+ "needed": {
+  "W_star": 2247212663,
+  "naive_raise": 437916822,
+  "sound_dW2": 1036125074,
+  "absorption": 598208252
+ },
+ "certifiable_source_faithful": {
+  "dW2_lo": 62409172,
+  "W_new": 1809295841,
+  "gap_at_W_new": 350354,
+  "naive_whatif_gap": 300452,
+  "coverage_pct_of_sound_need": 6.023324168680431
+ },
+ "certifiable_deep_survival": {
+  "dW2_lo": 105015154,
+  "W_new": 1809295841,
+  "gap_at_W_new": 350354,
+  "naive_whatif_gap": 266396,
+  "coverage_pct_of_sound_need": 10.135374255019718
+ }
+}

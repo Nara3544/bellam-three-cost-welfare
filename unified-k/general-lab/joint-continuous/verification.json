@@ -1,0 +1,43 @@
+{
+ "n_cells": 323,
+ "checks": {
+  "directed_exp": {
+   "passed": true,
+   "count": 120
+  },
+  "full_box_envelopes": {
+   "passed": true,
+   "count": 100
+  },
+  "positive_part_activation": {
+   "passed": true,
+   "count": 300
+  },
+  "scalar_seller_maximum": {
+   "passed": true,
+   "count": 60,
+   "max_upper_minus_grid": 0.0009130849344096692
+  },
+  "result_arithmetic_and_feasibility": {
+   "passed": true,
+   "excess_fixed": "25.35660388082450200641915216692723333835601806640625",
+   "S": "31.000144768840894478",
+   "bridge_first_lhs_upper": "3.794528402042627089952106561409841088530757217049538553907385325518842",
+   "bridge_second_margin": "8.5913226168556226359"
+  },
+  "recorded_upper_interval_replay": {
+   "passed": true,
+   "scaled_integer": "1190141891612178",
+   "kappa_interval": [
+    "27/200",
+    "2701/20000"
+   ]
+  },
+  "conditional_accounting": {
+   "passed": true,
+   "old_upper_reduction_percent": "24.78762771948394362440125125465053009925767853950932485429023216518150",
+   "continuous_reduction_at_most_percent": "24.78039029565523765786271618664304988400728721585770213840858103518156",
+   "continuous_reduction_at_least_percent": "23.57400241996811573977275146339683537747197861715735192119970087397318"
+  }
+ }
+}

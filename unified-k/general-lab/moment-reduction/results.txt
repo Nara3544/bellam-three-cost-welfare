@@ -1,0 +1,73 @@
+Moment reduction of the inactive prefix: exact verification
+============================================================
+Pair-nine aggregates: Q=4/5, w=39/1000, I=21/20, s=1/4
+Global: xi=0.040582726326743, a_al=0.860340196956133, H_al=0.189486875897273
+Odds caps: T0=4.54362, T1=4.48146
+
+=== Part A: 2-atom admissibility at fixed (Q, w, I) ===
+  Q = 4/5, w = 39/1000, I = 21/20 = 1.05
+  I_min (Cauchy-Schwarz) = 40/39 = 1.02564102564103
+  strict CS: I > I_min: 21/20 > 40/39  OK
+  (1-Q)/I = 4/21 = 0.19047619047619
+  w/(1-Q) = 39/200 = 0.195
+  Valid 2-atom splits found: 92
+  Original split satisfies hyperbola: OK
+  Original: p1=1/100, c1=1/10, p2=19/100, c2=1/5
+  c2(c1->0) ≈ 0.195000452426195 (target w/(1-Q)=0.195)
+  c2(c1->(1-Q)/I) ≈ 45.4285714285714 (should be large)
+  Part A: PASS
+
+=== Part B: Low-to-live invariance at fixed (Q, w, I) ===
+  U_1 = 0.25: LowNum = 0.0471117970462484 (invariant across 93 splits)
+  U_2 = 0.296875: LowNum = 0.0731589067130969 (invariant across 93 splits)
+  U_3 = 0.3408203125: LowNum = 0.0975780720257673 (invariant across 93 splits)
+  U_4 = 0.38201904296875: LowNum = 0.120471039506396 (invariant across 93 splits)
+  U_5 = 0.420642852783203: LowNum = 0.141933196519485 (invariant across 93 splits)
+  U_6 = 0.456852674484253: LowNum = 0.162053968719256 (invariant across 93 splits)
+  All 6 live cutoffs x 93 splits: LowNum bit-for-bit identical
+  Part B: PASS
+
+=== Part C: Low-to-low obstruction at fixed (Q, w, I) ===
+  R_min = 0
+  R_max = 0.131558285809811
+  R_original = 0.00768606760678891 (t1=0.723871933545538, g1=1.23745688469301)
+  R_min at c1=0.0019047619047619, c2=0.195045695045695, t1=38.0032765111407
+  R_max at c1=0.175238095238095, c2=0.24702380952381, t1=0.413079092512399
+  R_min = 0 confirmed (clipped coefficient vanishes when t1 >= 1)
+  R_max / R_original = 17.1164622197194
+
+  Total bound LowNum + p2*R at U_1=0.25:
+    LowNum (invariant) = 0.0471117970462484
+    total range = [0.0471117970462484, 0.0551874165773631]
+    variation = 0.00807561953111466
+
+  OBSTRUCTION CONFIRMED: R varies from 0 to 0.131558285809811 at the SAME (Q,w,I)
+  No function of (Q,w,I) alone can upper-bound R.
+  Part C: PASS
+
+=== Part D: Integrated-gain aggregate Delta(v) ===
+  v = 0.25 >= s: Delta(v) = 0.039 (invariant, = w)
+  v = 0.3 >= s: Delta(v) = 0.039 (invariant, = w)
+  v = 0.5 >= s: Delta(v) = 0.039 (invariant, = w)
+
+  For v < s = 0.25:
+    v = 0.05: Delta range [0.00997954055994257, 0.01], variation = 2.045944005743e-05
+      -> varies across splits at fixed (Q,w,I)
+    v = 0.1: Delta range [0.0198758169934641, 0.02], variation = 0.000124183006535948
+      -> varies across splits at fixed (Q,w,I)
+    v = 0.15: Delta range [0.0294411764705882, 0.03], variation = 0.000558823529411765
+      -> varies across splits at fixed (Q,w,I)
+    v = 0.2: Delta range [0.0363809523809524, 0.039], variation = 0.00261904761904762
+      -> varies across splits at fixed (Q,w,I)
+  Part D: PASS
+
+=== Part E: Clipped-vanishing regime (t1 >= 1 => R = 0) ===
+  t1 = 1 at c1 = H_al/(T*q*a) = 0.0723871933545538
+  Splits with t1 >= 1 (R=0): 38
+  Splits with t1 < 1 (R>0):  54
+  Threshold c1* = 0.0723871933545538
+  All splits with c1 <= threshold have R = 0: OK
+  Part E: PASS
+
+============================================================
+ALL PARTS PASS

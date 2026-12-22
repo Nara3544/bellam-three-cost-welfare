@@ -1,0 +1,16 @@
+{
+  "algorithm": "SHA-256",
+  "driver_sha256": "c6f006959c4131d42ba2d471b39a9e950f0eefdcde7a7e5e2e5db1f3a8ca7c28",
+  "full_coverage_source_sha256": "925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44",
+  "known_box_source_sha256": "7b33caefacd55571318bc23a3531b40d75302cfad3e5c05942d6a340e1f07eaf",
+  "logs": {
+    "archived-box-midpoint.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archived-box-midpoint.log": "3827c0f460db8c69cb9a121e7b533e2023743cf0c3fc4574a16cabca2bc44d8b",
+    "archived-box.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archived-box.log": "9ee1e18383069a3c0c2ae1195b5ff88c1f07a1aab871907bcc2015d0ae820314",
+    "status.json": "ebc9f0c177a8bef738cb1ffd0cbe4fadf60aa6c0d0435a9418a0c0ecd7187d13"
+  },
+  "midpoint_source_sha256": "c3b038a4048b291787ab71731c617ee58b0b11165523e1db82d288bd49428610",
+  "optimized_source_sha256": "d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043",
+  "parent_source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc"
+}

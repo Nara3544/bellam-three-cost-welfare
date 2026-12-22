@@ -1,0 +1,29 @@
+PASS Part A: signed-charge identity, variance identity, sign pattern
+  xi = 39/961  a_al = 961/1117  H_al = 813839935/4294967296
+  tbar(T1) = 4545296036975/12244330607886 diagnostic 0.371216376177199
+PASS Part B: tbar invariant across j=1..4 re-splits at fixed (Q,w)
+  tbar = 4545296036975/12244330607886 diagnostic 0.371216376177199
+  variances: ['0', '0.00327278795112563', '0.00215314996784581', '0.00337942014000942']
+PASS Part C: LowNum split-dependence is exactly the inverse moment
+  LowNum across splits: ['0.0494079988564675', '0.0471117970462484', '0.0478973397707971', '0.0470369834534343']
+  single-parameter bound (invariant): 0.0494079988564675
+PASS Part C: per-rank AM-GM worst case leaves exact slack
+  uv/(Q+u) = 19/8100 diagnostic 0.00234567901234568
+  (1-sqrt Q)^2 in [ 0.0111456180001682 , 0.0111456180001684 ]
+  slack ratio >= 4.75155293691382
+PASS Part D: obstruction satisfies physical/activation/scalar
+  but fails high equality: B(T1,2) = 0.883569311492202 < 1; S_high(T1) = 0.775973240112809 < 1
+  B(T0,1) = 0.876610028208339  score SHA-256 matches pair-nine pinned value
+  all six brackets positive; averaged bracket = 0.00695928328386284 > 0
+PASS Part E: exact grid search over the equal family
+  grid points: 5040  physical+activation+scalar: 1217
+  max B(T1,2) over physical points: 0.990888617018568
+  physical with positive averaged bracket: 246  (of which B(T1,2)<1: 246 )
+  physical with B(T1,2)>=1 (high-equality necessary): 0
+    of which averaged bracket > 0: 0  <= 0: 0
+PASS Part F: random exact search over general families
+  samples: 4000  physical+activation+scalar: 454
+  max B(T1,2) over physical points: 0.693019844729821
+  with B(T1,2)>=1 (high-equality necessary): 0
+    of which averaged bracket > 0: 0
+ALL PREFIX-CDF CHECKS PASS

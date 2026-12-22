@@ -1,0 +1,56 @@
+=== uniform-single-replay: 10-11 band substitution verification ===
+
+[1] Exact c_N, D_N constants:
+  c_7 = 92125/571056 = 0.1613239332
+  D_7 = 5/49 = 0.1020408163
+  c_7*D_7 = 0.0164616258
+  c_8 = 1284876/7478051 = 0.1718196359
+  D_8 = 7/64 = 0.1093750000
+  c_8*D_8 = 0.0187927727
+  c_9 = 366424499/2034453824 = 0.1801095187
+  D_9 = 28/243 = 0.1152263374
+  c_9*D_9 = 0.0207533602
+PASS exact c_N, D_N values and monotonicity on {7,8,9}
+
+[2] Monotonicity on N in {8,9}:
+PASS all N-dependent quantities monotone on {8,9}
+
+[3] Worst-case direction analysis:
+
+Worst-case direction summary (all conservative at N=9):
+  L_N (S upper bound)                        UB    increasing  worst=N=9
+  t-L_N (delta correction to d)              LB+   decreasing  worst=N=9
+  alpha (G upper bound coeff)                UB    increasing  worst=N=9
+  beta (G upper bound coeff)                 UB    increasing  worst=N=9
+  gamma (H lower bound denominator)          DEN   increasing  worst=N=9
+  I^2/(2N) (rectangle correction)            LB+   decreasing  worst=N=9
+  c_N (G upper bound coeff)                  UB    increasing  worst=N=9
+  D_N (G upper bound coeff)                  UB    increasing  worst=N=9
+  A (tie square coeff)                       see bonus  decreasing  worst=N=9
+  lambda cap a/(N-1)                         cap   decreasing  worst=N=9
+  bonus (tie square addition to H)           LB+   decreasing  worst=N=9
+
+PASS all worst cases occur at N=9; single N=9 enclosure is valid for N in {8,9}
+
+[4] Cap chain and box margins (T=4.433):
+PASS cap chain: T=4.433000 < T_9=4.481460 < 568/125 < 91/20
+PASS box margins: yy<2.493562<3, H<43.6700<128
+PASS central exp floor: N=8: 0.949219, N=9: 0.954861, both > 9/10
+
+[5] L_N alternating series bound:
+  N=8: tail ratio t/(4N) <= 0.017578 < 1
+  N=9: tail ratio t/(4N) <= 0.015625 < 1
+PASS L_N alternating series upper bound valid at N=8,9
+
+[6] Source reconstruction:
+  SOURCE verify_strict.cpp: sha256=f4c9ba544d832cc04b493329e73f67b27b12edfdb070d8e85e24fb81578f917e
+  SOURCE verify_shared.cpp: sha256=dccdaca7d424f4054e809db42beeed3d3134e7dc4cad4d6c141d598ba1b4e24d
+  SOURCE verify_weighted.cpp: sha256=ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc
+PASS source diffs: only approved cap, N, and finite-gain constant changes
+
+=== ALL SUBSTITUTION CHECKS PASS ===
+
+Conclusion: a single conservative enclosure at N=9 with cap T=4.433
+is valid for both N=8 and N=9 in the 10-11 cost band.
+All N-dependent quantities achieve their most conservative
+(weakest-bound) values at N=9. No separate per-N controls needed.

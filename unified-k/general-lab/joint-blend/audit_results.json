@@ -1,0 +1,59 @@
+{
+ "checks": {
+  "baseline": {
+   "total": 7894257,
+   "rhs": 7543903,
+   "gap": 350354,
+   "reproduced": true
+  },
+  "cell_split": {
+   "opt_cells": 323,
+   "opt_sum": 1114876,
+   "slope_cells": 1725,
+   "slope_sum": 6779381,
+   "disjoint_and_complete": true,
+   "note": "joint_continuous.py asserts the 350,354 gap and the 1725..2047 index range but does NOT assert OPT_SUM_FIXED or the slope sum against cell_params; verified here"
+  },
+  "results_json_arithmetic": {
+   "L_fixed": 1028056.91138356,
+   "U_fixed": 1032283.5395615449,
+   "U_old_fixed": 1028031.5547796793,
+   "L_minus_U_old": 25.3566038808245,
+   "U_minus_L": 4226.62817798486,
+   "red_L_pct": 24.780390295655238,
+   "red_U_pct": 23.574002419968117,
+   "red_U_old_pct": 24.787627719483943,
+   "all_match_results_json": true
+  },
+  "conditional_gap_identity": {
+   "form_a": "350354 + V - 1114876",
+   "form_b": "6779381 + V - 7543903",
+   "agree_for": [
+    "U_old",
+    "L",
+    "U"
+   ],
+   "gap_at_U_old": 263509.5547796792,
+   "gap_at_L": 263534.91138356004,
+   "gap_at_U": 267761.5395615449,
+   "no_double_counting": "opt cells 1725..2047 and slope cells 0..1724 are disjoint; each cell counted once"
+  },
+  "direction_logic": {
+   "L_gt_U_old": true,
+   "red_U_le_red_L_lt_red_U_old": true,
+   "readme_chain_holds": "23.574002419968% <= reduction(V_opt) <= 24.780390295655% follows from L <= V_opt <= U",
+   "old_figure_not_carryover": "reduction(U_old)=24.7876% > reduction(L)=24.7804% and V_opt >= L"
+  },
+  "lower_pilot_feasibility": {
+   "kappa_in_01": true,
+   "budget_exact": true,
+   "theta_inside_box": true,
+   "note": "L is a feasible point of the continuous replacement relaxation, not of the actual problem (kappa_max uncertified) - as scoped in the README"
+  }
+ },
+ "findings": [
+  "OPT_SUM_FIXED=1,114,876 and the slope sum 6,779,381 are inherited constants in joint_continuous.py; they are not asserted there against the per-cell computation.  Both reproduce exactly (audit_accounting.py check cell_split).",
+  "The upper pilot stopped at the 200-iteration cap, not at a tolerance; the README scopes this and the partition argument keeps it a valid global upper (verified by recorded-interval replay in ../joint-continuous/verification.json).",
+  "No arithmetic or direction error found in the conditional accounting; all README table values reproduce exactly.  The carry-over of reduction(V_opt) to the actual problem remains conditional on actual_opt <= V_theta (relaxation direction) and the inherited lemmas, as the README scopes."
+ ]
+}

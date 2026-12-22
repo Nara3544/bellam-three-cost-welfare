@@ -1,0 +1,21 @@
+=== slice 6 start 2026-12-21T09:32:20Z ===
+PASS 6 43797
+       11.10 real        11.02 user         0.04 sys
+             1392640  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 246  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                5561  involuntary context switches
+        188204460634  instructions retired
+         42335457079  cycles elapsed
+              950584  peak memory footprint
+rc=0 end 2026-12-21T09:32:31Z

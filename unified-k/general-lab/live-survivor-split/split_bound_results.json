@@ -1,0 +1,40 @@
+{
+ "test1_points": 7989,
+ "test2_sets": 400,
+ "test3_sound": 600,
+ "test3_naive_violations": 111,
+ "leaf": {
+  "n_star_hi": 108145688,
+  "mass_below_hi": 126572769,
+  "alpha": 18874485,
+  "E_pre_alpha": 6706025008,
+  "diag_source_faithful": {
+   "w_used": 1211087589,
+   "d_lo": 154634127,
+   "den": 290665613,
+   "rejected": false,
+   "N_lo": 330414850
+  },
+  "diag_deep_survival": {
+   "w_used": 1809295841,
+   "d_lo": 233271989,
+   "den": 406920165,
+   "rejected": false,
+   "N_lo": 546640210
+  },
+  "w_H": 1211087589,
+  "w_A": 1809295841,
+  "box_w": 1809295841,
+  "box_x": 335350223,
+  "box_mass": 1935868610,
+  "absorption_capacity": 598208252,
+  "dN_lo_source_faithful": 316726550,
+  "dW2_lo_source_faithful": 62409172,
+  "W_new_source_faithful": 1809295841,
+  "effective_raise_source_faithful": 0,
+  "dN_lo_deep_survival": 532951910,
+  "dW2_lo_deep_survival": 105015154,
+  "W_new_deep_survival": 1809295841,
+  "effective_raise_deep_survival": 0
+ }
+}

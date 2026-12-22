@@ -1,0 +1,12 @@
+{
+ "verdict": "exact_obstruction",
+ "moment_used": 0.000774015339916036,
+ "moment_budget": 2.5131053224930997,
+ "moment_ratio": 0.0003079916042468854,
+ "max_used_slope": 1.0000527306573417,
+ "n_opt_cells": 323,
+ "n_cap_limited": 164,
+ "opt_contrib": 1114876,
+ "total_sum": 7894257,
+ "gap": 350354
+}

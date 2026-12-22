@@ -1,0 +1,146 @@
+=== Part A: signed-charge identity re-derivation ===
+  xi = 39/961 = 0.040582726326743
+  a_al = 961/1117 = 0.860340196956133
+  H_al = 813839935/4294967296 = 0.189486875897273
+  q = 11390625/16777216 = 0.678934156894684
+  w = 39/1000 = 0.039
+  M = 84070787/536870912 = 0.156594043597579
+  mp = 84070787/364500000 = 0.230646877914952
+  A = 211/250 = 0.844
+  s = 1/4 = 0.25
+  PASS: xi/w = 1+xi = 1000/961
+  lambda = ['0.0256410256410256', '0.974358974358974']
+  t_vals = ['0.723871933545538', '0.361935966772769']
+  tbar = 0.371216376177199 (formula match: True)
+  Rank 1: LowNum=0.0471117970462484, charge=0.0471117970462484, single=0.0494079988564675
+    var=0.00327278795112563, B_i=3.85772658199674
+  PASS Part A: all identities verified
+
+=== Part B: scope correction -- t_ell > 1 sign reversal ===
+  t(c) > 1 when c < 0.0723871933545538
+  c_tiny = 0.0361935966772769
+  p_tiny=0.001, c_tiny=0.0361935966772769
+  p_other=0.199, c_other=0.19579802212725
+  t_vals = ['2', '0.369703394181934']
+  Using U_2 = 0.296875 > s = 0.25
+  Term-by-term inequality check (unclipped):
+    term 0: c=0.0361935966772769, t=2, 1-t=-1, lhs=7.96006213175273, rhs=8.16210063224226, term_ok=False
+      SIGN REVERSAL: multiplier=-0.00016878268029693 < 0
+    term 1: c=0.19579802212725, t=0.369703394181934, 1-t=0.630296605818065, lhs=0.656282691095001, rhs=0.693629850788206, term_ok=True
+  LowNum_b = 0.0738176321258214
+  charge_b = 0.0780607364753394
+  LowNum_b <= charge_b: True
+  CONFIRMED: unclipped inequality fails term-by-term when t>1
+  The scope correction is necessary.
+
+  Exact gap formula: charge - LowNum = 0.004243104349518
+  Direct computation: charge_b - LowNum_b = 0.004243104349518
+  Bracket (1-Q) - (H_al/(Tqa))*sum(p/c) = 0.124429024557795
+  Bracket nonnegative: unclipped inequality holds at this point.
+  Attempting to construct a failing case with tinier c_1...
+  LowNum_clipped = 0.0751611527477487
+  LowNum_unclipped <= LowNum_clipped: True
+  clipped_bound = 0.0794383576969026
+  LowNum_clipped <= clipped_bound: True
+  LowNum_unclipped <= clipped_bound: True
+
+  --- Part B2: unclipped sum inequality failure ---
+  p = ['0.01', '0.19']
+  c = ['0.001', '0.205210526315789']
+  t = ['72.3871933545538', '0.352746005061945']
+  bracket = -0.590893674507307
+  LowNum_fail = -1.00796724782629
+  charge_fail = -1.02811707644799
+  gap (charge - LowNum) = -0.0201498286216981
+  *** UNCLIPPED INEQUALITY FAILS: LowNum > charge ***
+  LowNum_fail > charge_fail: True
+  LowNum_clipped_fail = 0.0682946143325396
+  clipped_bound_fail = 0.0724882467079095
+  LowNum_unclipped <= clipped_bound: True
+  Clipped bound still valid: True
+  PASS Part B: scope correction verified
+
+=== Part C: clipped addendum prefactor ===
+  xi*T*(p*c/w) = (1+xi)*T*w*(p*c/w) = 0.00466332986472425
+  PASS Part C: prefactor consistency verified
+
+=== Part D: symbol collision audit ===
+  PAIR_TRANSFER vs prefix-cdf coordinate comparison:
+  ---
+  t (PAIR_TRANSFER) = tbar (prefix-cdf) = 0.371216376177199
+  PASS: u+v = 1-Q, formulas agree
+  Two-atom variance identity: 0.00327278795112563
+  PASS: PAIR_TRANSFER variance = prefix-cdf variance for j=2
+  ---
+  SYMBOL COLLISION WITH PREFIX_SCORE_LEAKAGE:
+  PREFIX_SCORE_LEAKAGE uses:
+    B = L(b) = b - mu  (low prefix denominator at last inactive cost)
+    U = (C+dW-KG^+)_+  (score lower bound)
+    d = M/F            (normalized seller mean)
+    Q = q/F = f_0/F    (normalized zero-cost mass) -- SAME as prefix-cdf
+  prefix-cdf uses:
+    B_i = T*q*U_i/(M+xi)  (aligned charge coefficient) -- COLLISION with B
+    U_i = 1-P_{i-1}Y_i    (aligned live cutoff) -- COLLISION with U
+    D_i = E_align(U_i)/q  (aligned denominator)
+    M = seller mean       (unnormalized)
+  ---
+  COLLISION: 'B' means different things in the two documents.
+  COLLISION: 'U' means different things in the two documents.
+  CAUTION: 'D_i' (prefix-cdf) vs 'd' (PREFIX_SCORE_LEAKAGE) --
+           different case but potentially confusing.
+  OK: 'Q', 'w', 's', 'q', 'M', 'xi', 'a', 'H_al', 'z_i', 't'
+      are consistent between PAIR_TRANSFER and prefix-cdf.
+  PASS Part D: symbol audit complete
+
+=== Part E: low-to-low obstruction at fixed (Q,w) ===
+  Claim: the low-to-low transfer charge is NOT determined by (Q,w).
+  Construction: two splits at same (Q,w) with different transfers.
+
+  Split A (j=1): p=['0.2'], c=['0.195']
+  Split B (j=2): p=['0.1', '0.1'], c=['0.15', '0.24']
+  Split C (j=2): p=['0.05', '0.15'], c=['0.18', '0.2']
+
+  Low-to-low transfer R at T=T1:
+    Split A (j=1): R = 0
+    Split B (j=2, unbalanced): R = 0.103826474169941
+    Split C (j=2, balanced): R = 0.0166412176835508
+
+  OBSTRUCTION CONFIRMED:
+    Same (Q,w) = (0.8, 0.039)
+    R_A = 0, R_B = 0.103826474169941, R_C = 0.0166412176835508
+    Ratio R_C/R_B = 0.160279137056247
+    => No function of (Q,w) alone can upper-bound R for all splits
+       unless it equals sup over all splits, which depends on s.
+
+  Supremum analysis (c_2 -> s):
+    c_1 = 0.0001, p_1_max = 0.0440176070428171
+    c_2 = 0.25, p_2 = 0.155982392957183
+    w check: 0.039 vs 0.039
+    R_sup = 0
+    R_sup depends on s=0.25 -- not just (Q,w)!
+    Structural note: R_sup = f(Q, w, s, M, q, T, c_1) --
+    at minimum depends on s and the split parameter c_1.
+
+  CONCLUSION: low-to-low charge depends on (Q,w,s,M,q,T) --
+  not (Q,w) alone. Exact obstruction established.
+  PASS Part E: low-to-low obstruction verified
+
+=== Part F: score domination check ===
+  For the signed-charge comparison to apply to the canonical score,
+  we need g_ell >= n(c_ell) at every low rank (domination).
+  For inactive ranks, n(c_ell) = 0, so domination holds iff g_ell >= 0.
+  g_ell = T*(1-t_ell) >= 0 iff t_ell <= 1.
+
+  Pair-nine seller low ranks:
+    c_1=0.1: t=0.723871933545538, g=1.23745688469301, g>=0: True
+    c_2=0.2: t=0.361935966772769, g=2.85945844234651, g>=0: True
+
+  Tiny-cost split (t>1 case):
+    c=0.0361935966772769: t=2, g=-4.48146, g>=0: False
+      DOMINATION FAILS: g<0 but n(c)>=0 always.
+      Clipping restores nonnegativity. Domination of n(c) requires a separate bound.
+    c=0.19579802212725: t=0.369703394181934, g=2.82464902710943, g>=0: True
+
+  PASS Part F: coefficient sign checks complete
+
+=== ALL BRIDGE CHECKS COMPLETE ===

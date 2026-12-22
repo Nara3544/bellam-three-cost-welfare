@@ -1,0 +1,75 @@
+{
+ "scope": "323 optimize-active cells; inherited mult/lam/cap weights; capmid BRIDGE kernel parameters; finite-cell relaxation, not a band-level or C++-replacement proof",
+ "leaf": {
+  "p": "1310601097/62500000",
+  "k": "172248773/400000000",
+  "L": "194199379/500000000",
+  "r": "0",
+  "q": "1310601097/62500000",
+  "J": "216039461900703981/25000000000000000",
+  "N": 2048,
+  "baseline_total_fixed": 7894257,
+  "baseline_rhs_fixed": 7543903,
+  "baseline_gap_fixed": 350354,
+  "optimize_sum_fixed": 1114876,
+  "slope_sum_fixed": 6779381
+ },
+ "diagnostic": {
+  "buyer_separable_fixed_g": 2234466.2460917896,
+  "seller_penalty_fixed_g": 1121812.580797663,
+  "separable_full_fixed_g": 1112653.6652941264,
+  "joint_full_fixed_g": 905519.7435894473,
+  "joint_full_fixed_g_kappa": 0.1034392168454869,
+  "joint_full_reoptimized_g": 1028026.5569815548,
+  "joint_full_reoptimized_g_kappa": 0.13323810900848349,
+  "fixed_g_gap_B": 207133.92170467903,
+  "reoptimization_giveback": 122506.81339210755,
+  "net_reduction_separable_to_reoptimized": 84627.10831257146
+ },
+ "directed": {
+  "scale": 1152921504606846976,
+  "taylor_degree": 12,
+  "stopped_at_requested_tolerance": true,
+  "iterations": 2370,
+  "intervals_evaluated": 4772,
+  "tolerance_fixed_units": 5,
+  "upper": {
+   "scaled_integer": "1185239686919904",
+   "fixed_units_exact": "72341289484857421875/70368744177664",
+   "fixed_units_decimal": "1028031.5547796792241541652401792816817760467529296875"
+  },
+  "lower": {
+   "scaled_integer": "1185233924850790",
+   "fixed_units_exact": "1157455004737099609375/1125899906842624",
+   "fixed_units_decimal": "1028026.55698139809581359571666325791738927364349365234375"
+  },
+  "upper_minus_lower": {
+   "scaled_integer": "5762069114",
+   "fixed_units_exact": "5627020619140625/1125899906842624",
+   "fixed_units_decimal": "4.99779828112834056952351602376438677310943603515625"
+  },
+  "upper_minus_diagnostic": {
+   "scaled_integer": "5762068934",
+   "fixed_units_exact": "5627020443359375/1125899906842624",
+   "fixed_units_decimal": "4.99779812500322773161087752669118344783782958984375"
+  },
+  "diagnostic_minus_lower": {
+   "scaled_integer": "180",
+   "fixed_units_exact": "87890625/562949953421312",
+   "fixed_units_decimal": "1.561251128379126384970732033252716064453125E-7"
+  },
+  "lower_kappa": "2400204392328623/18014398509481984",
+  "point_upper": {
+   "scaled_integer": "1185233924851135",
+   "fixed_units_exact": "2314910009474873046875/2251799813685248",
+   "fixed_units_decimal": "1028026.556981697335613201715887043974362313747406005859375"
+  }
+ },
+ "relaxation_accounting": {
+  "rigorous_upper_leaf_gap": "263509.5547796792241541652401792816817760467529296875",
+  "diagnostic_leaf_gap": 263504.5569815547,
+  "rigorous_upper_reduction_from_opt_sum": "86844.4452203207758458347598207183182239532470703125",
+  "diagnostic_reduction_from_opt_sum": 86849.44301844516,
+  "warning": "Accounting only for the stated finite-cell relaxation; no inherited source or certificate was changed."
+ }
+}

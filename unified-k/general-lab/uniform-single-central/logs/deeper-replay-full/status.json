@@ -1,0 +1,87 @@
+{
+  "active_piece_indices_at_stop": [
+    0
+  ],
+  "archived_files": {
+    "full-replay.md": {
+      "after": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228",
+      "before": "6b81091eba512bc4fee642552044fcc5ac89d7542dba76e373e503da8af8a228"
+    },
+    "replay_optimized.py": {
+      "after": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb",
+      "before": "b11efab1791b46d55cdf98c93fede50d0b9420677ce726629032e710e0afcabb"
+    }
+  },
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "-u",
+    "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-central/deeper_replay.py",
+    "--full",
+    "--label",
+    "deeper-replay-full"
+  ],
+  "compile_flags": [
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-DDIRECTED_REPLAY",
+    "-x",
+    "c++",
+    "-"
+  ],
+  "coverage": {
+    "all_central_domain_covered": false,
+    "domain_t": [
+      "45/128",
+      "13/32"
+    ],
+    "error_piece_indices": [],
+    "meaning": "PASS excludes the directed checker predicates on that closed piece. An UNRESOLVED, ERROR, or not-run piece is not covered; no actual feasible-point claim is made.",
+    "not_run_piece_indices": [
+      0
+    ],
+    "partition": "exact dyadic closed pieces; adjacent endpoints are shared",
+    "passed_closed_t_pieces": [],
+    "passed_piece_indices": [],
+    "piece_count": 1,
+    "unresolved_piece_indices": []
+  },
+  "ended_utc": null,
+  "finalized_utc": "2026-12-21T14:17:36.705814+00:00",
+  "full_coverage_source_sha256": "925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44",
+  "jobs": 1,
+  "optimized_source_sha256": "d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043",
+  "pieces": [
+    {
+      "hi_decimal": "0.40625",
+      "hi_fraction": "13/32",
+      "hi_hex": "0x1.a000000000000p-2",
+      "index": 0,
+      "lo_decimal": "0.3515625",
+      "lo_fraction": "45/128",
+      "lo_hex": "0x1.6800000000000p-2"
+    }
+  ],
+  "replacements": [
+    {
+      "new": "9*I(a.l)/(10*(N-1))",
+      "old": "I(a.l)/(N-1)"
+    },
+    {
+      "new": "if(w<1e-10){",
+      "old": "if(w<1e-6){"
+    }
+  ],
+  "results": [],
+  "runtime_end_precision": "External stop recorded at this snapshot; no checker PASS or UNRESOLVED output was received.",
+  "schema": 2,
+  "source": "/Users/narakensei/.t3/scratch/2026-12-19-github-bellam-b83e801c/bellam-three-cost-welfare/unified-k/general-lab/uniform-single-replay/verify_weighted.cpp",
+  "source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
+  "started_utc": "2026-12-21T13:35:08.676556+00:00",
+  "state": "STOPPED_INCOMPLETE",
+  "stop_reason": "Externally stopped after an extended runtime blocker; the active checker had not printed PASS or UNRESOLVED.",
+  "stop_recorded_utc": "2026-12-21T14:17:36.705814+00:00"
+}

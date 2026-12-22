@@ -1,0 +1,18 @@
+{
+  "compile_log": "logs/deeper-replay-256/piece-10.compile.log",
+  "compile_returncode": 0,
+  "log": "logs/deeper-replay-256/piece-10.log",
+  "nodes": 7301,
+  "piece": {
+    "hi_decimal": "0.353912353515625",
+    "hi_fraction": "11597/32768",
+    "hi_hex": "0x1.6a68000000000p-2",
+    "index": 10,
+    "lo_decimal": "0.35369873046875",
+    "lo_fraction": "5795/16384",
+    "lo_hex": "0x1.6a30000000000p-2"
+  },
+  "returncode": 0,
+  "source_sha256": "d39240d5d631c97b2e718f0cf1226ce30ad47f6fcaefb00f9a9f9316ced81896",
+  "status": "PASS"
+}

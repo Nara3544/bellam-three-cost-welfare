@@ -1,0 +1,16 @@
+{
+ "gap": 350354,
+ "total": 7894257,
+ "rhs": 7543903,
+ "n_opt": 323,
+ "n_slope": 1725,
+ "opt_sum": 1114876,
+ "slope_sum": 6779381,
+ "moment_used": 0.000774015339916036,
+ "moment_budget": 2.5131053224930997,
+ "moment_ratio": 0.00030799160424688536,
+ "regularity_violations": 163,
+ "regularity_max_excess": 10,
+ "whatif_gap": -1197344,
+ "verdict": "exact_obstruction"
+}

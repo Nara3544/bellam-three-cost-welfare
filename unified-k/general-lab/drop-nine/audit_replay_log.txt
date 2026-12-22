@@ -1,0 +1,75 @@
+# Independent replay log — drop-nine inv8 cover
+# Auditor: independent, one core, Apple clang 21.0.0 (arm64)
+# Date: 2026-12-21
+# Build: g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fno-pie -no-pie
+#   verify_order_split_witness_cap_inv8.cpp -o /tmp/bellam-drop-nine-order-split
+# Build warnings (expected, benign on arm64):
+#   clang++: warning: argument unused during compilation: '-no-pie'
+#   ld: warning: -no_pie is deprecated when targeting new OS versions
+#   ld: warning: -no_pie ignored for arm64
+
+## Source SHA-256
+5e7db4e738974a8e50b84cfbf9eb00785afebbeac5b9398afa586457c1d5aa3f  verify_order_split_witness_cap_inv8.cpp
+(matches README claim)
+
+## Slice results (all 30 independently executed)
+PASS 0 6643703
+PASS 1 820911
+PASS 2 303647
+PASS 3 150911
+PASS 4 64091
+PASS 5 79353
+PASS 6 85471
+PASS 7 81931
+PASS 8 76443
+PASS 9 38233
+PASS 10 11839
+PASS 11 4827
+PASS 12 2001
+PASS 13 1255
+PASS 14 1061
+PASS 15 981
+PASS 16 475
+PASS 17 435
+PASS 18 409
+PASS 19 295
+PASS 20 269
+PASS 21 121
+PASS 22 109
+PASS 23 103
+PASS 24 95
+PASS 25 91
+PASS 26 91
+PASS 27 39
+PASS 28 39
+PASS 29 39
+
+## Totals
+Total: 8369268 (README: 8369268) — MATCH
+Subtotal 0-4:   7983263 (README: 7983263) — MATCH
+Subtotal 5-8:    323198 (README: 323198) — MATCH
+Subtotal 9-15:    60197 (README: 60197) — MATCH
+Subtotal 16-29:    2610 (README: 2610) — MATCH
+
+## Upstream replay.py
+Command: python3 -B ../drop/replay.py
+Result: === ALL PARTS PASS === (exit 0)
+  Part 1: exact odds-cap transfer chain (k=8 and k=9 constants, witness tree values)
+  Part 2: CE-1/CE-3 inv7 unsound at m=8, inv8 strictly weaker, load-bearing
+  Part 3: exact k=9 tests (raw telescoping at m=8, CE-2 first-drop profile, dual-number adjoint)
+
+## README standalone exact check
+Command: python3 -B - <<'PY' ... (the heredoc from README.md)
+Result: PASS exact cap, inv8, and logarithm premises
+
+## Water-filling falsification
+Command: python3 -B audit_waterfilling.py
+Result: 2062/2062 passed, 0 failures
+  - Systematic grid: 1045/1045
+  - Branch boundary edge cases: 17/17
+  - Random fuzz: 1000/1000
+  NO COUNTEREXAMPLE FOUND: inv8 is consistent with being a valid lower bound
+
+## Slice seam check
+30 slices cover [1/8, 2] = [0.125, 2.0], adjacent, no gaps.
+C++ float boundaries .125+j/16. match exact rational 1/8+j/16 for all j=0..29.

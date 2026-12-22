@@ -1,0 +1,140 @@
+{
+  "archived_box": [
+    {
+      "coordinate": "t",
+      "decimal": [
+        "0.37428310513496399",
+        "0.3742833137512207"
+      ],
+      "hex": [
+        "0x1.7f4412p-2",
+        "0x1.7f442p-2"
+      ]
+    },
+    {
+      "coordinate": "c",
+      "decimal": [
+        "0.035026531666517258",
+        "0.035026589408516884"
+      ],
+      "hex": [
+        "0x1.1eeff6p-5",
+        "0x1.1ef015p-5"
+      ]
+    },
+    {
+      "coordinate": "u",
+      "decimal": [
+        "0.022786490619182587",
+        "0.022786553949117661"
+      ],
+      "hex": [
+        "0x1.755578p-6",
+        "0x1.7555bcp-6"
+      ]
+    },
+    {
+      "coordinate": "H",
+      "decimal": [
+        "1.9533885419368744",
+        "1.9533923268318176"
+      ],
+      "hex": [
+        "0x1.f411458p+0",
+        "0x1.f41185p+0"
+      ]
+    },
+    {
+      "coordinate": "yy",
+      "decimal": [
+        "1.2871856689453125",
+        "1.2872314453125"
+      ],
+      "hex": [
+        "0x1.4985p+0",
+        "0x1.4988p+0"
+      ]
+    }
+  ],
+  "full_central_covered": false,
+  "full_coverage_source_sha256": "925c52e145d85ddcdebf513f0dd7c5b2a8e590f755b25603541c41f5e1655a44",
+  "known_box_result": {
+    "compile_log": "logs/deeper-replay-preflight/archived-box.compile.log",
+    "log": "logs/deeper-replay-preflight/archived-box.log",
+    "nodes": 3,
+    "returncode": 0,
+    "source_sha256": "7b33caefacd55571318bc23a3531b40d75302cfad3e5c05942d6a340e1f07eaf",
+    "status": "PASS"
+  },
+  "midpoint_diagnostic": {
+    "compile_log": "logs/deeper-replay-preflight/archived-box-midpoint.compile.log",
+    "interpretation": "Directed predicate diagnostic only; neither result is an actual feasible-point witness or a cover of the stop box.",
+    "log": "logs/deeper-replay-preflight/archived-box-midpoint.log",
+    "midpoint": [
+      {
+        "coordinate": "t",
+        "decimal": [
+          "0.37428320944309235",
+          "0.37428320944309235"
+        ],
+        "hex": [
+          "0x1.7f4419p-2",
+          "0x1.7f4419p-2"
+        ]
+      },
+      {
+        "coordinate": "c",
+        "decimal": [
+          "0.035026560537517071",
+          "0.035026560537517071"
+        ],
+        "hex": [
+          "0x1.1ef0058p-5",
+          "0x1.1ef0058p-5"
+        ]
+      },
+      {
+        "coordinate": "u",
+        "decimal": [
+          "0.022786522284150124",
+          "0.022786522284150124"
+        ],
+        "hex": [
+          "0x1.75559ap-6",
+          "0x1.75559ap-6"
+        ]
+      },
+      {
+        "coordinate": "H",
+        "decimal": [
+          "1.953390434384346",
+          "1.953390434384346"
+        ],
+        "hex": [
+          "0x1.f411654p+0",
+          "0x1.f411654p+0"
+        ]
+      },
+      {
+        "coordinate": "yy",
+        "decimal": [
+          "1.2872085571289062",
+          "1.2872085571289062"
+        ],
+        "hex": [
+          "0x1.49868p+0",
+          "0x1.49868p+0"
+        ]
+      }
+    ],
+    "returncode": 0,
+    "root_rejected": 1,
+    "source_sha256": "c3b038a4048b291787ab71731c617ee58b0b11165523e1db82d288bd49428610",
+    "status": "COMPLETED"
+  },
+  "note": "MIDPOINT_ROOT_REJECTED is a directed predicate test result, not an actual feasible-point witness or a cover of the box.",
+  "optimized_source_sha256": "d0268b2c72ced52904ee6a2db6ab2f7701a6b8bd4ef8a3ebb2e1a884321e4043",
+  "scope": "Previously archived NEW stop box only; not full central coverage.",
+  "source_sha256": "ff301b0704e8c3697e0f5b3c8a548ebd5a4bc29853edfad176ddd5df5f9b36bc",
+  "state": "PREFLIGHT_PASS"
+}

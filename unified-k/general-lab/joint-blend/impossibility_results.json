@@ -1,0 +1,114 @@
+{
+ "rhs": 7543903,
+ "candidates_nsub1": [
+  {
+   "k0": "4/25",
+   "nsub": 1,
+   "LB_fixed_exact": "8702450845052862808963/1125899906842624",
+   "LB_fixed_floor": 7729329,
+   "LB_minus_rhs": 185426,
+   "slope_part_floor": 6741445,
+   "opt_part_floor": 987883,
+   "cells_with_Clo_below_S": 659
+  },
+  {
+   "k0": "81/500",
+   "nsub": 1,
+   "LB_fixed_exact": "8709268800211288765943/1125899906842624",
+   "LB_fixed_floor": 7735384,
+   "LB_minus_rhs": 191481,
+   "slope_part_floor": 6753878,
+   "opt_part_floor": 981505,
+   "cells_with_Clo_below_S": 602
+  },
+  {
+   "k0": "41/250",
+   "nsub": 1,
+   "LB_fixed_exact": "544561851249066123979/70368744177664",
+   "LB_fixed_floor": 7738689,
+   "LB_minus_rhs": 194786,
+   "slope_part_floor": 6763934,
+   "opt_part_floor": 974755,
+   "cells_with_Clo_below_S": 544
+  },
+  {
+   "k0": "33/200",
+   "nsub": 1,
+   "LB_fixed_exact": "4356834523622544779837/562949953421312",
+   "LB_fixed_floor": 7739292,
+   "LB_minus_rhs": 195389,
+   "slope_part_floor": 6768049,
+   "opt_part_floor": 971243,
+   "cells_with_Clo_below_S": 514
+  },
+  {
+   "k0": "83/500",
+   "nsub": 1,
+   "LB_fixed_exact": "17427099394585941938863/2251799813685248",
+   "LB_fixed_floor": 7739186,
+   "LB_minus_rhs": 195283,
+   "slope_part_floor": 6771543,
+   "opt_part_floor": 967643,
+   "cells_with_Clo_below_S": 482
+  },
+  {
+   "k0": "21/125",
+   "nsub": 1,
+   "LB_fixed_exact": "4355438549605705531905/562949953421312",
+   "LB_fixed_floor": 7736813,
+   "LB_minus_rhs": 192910,
+   "slope_part_floor": 6776635,
+   "opt_part_floor": 960177,
+   "cells_with_Clo_below_S": 417
+  },
+  {
+   "k0": "17/100",
+   "nsub": 1,
+   "LB_fixed_exact": "17409784530427347005073/2251799813685248",
+   "LB_fixed_floor": 7731497,
+   "LB_minus_rhs": 187594,
+   "slope_part_floor": 6779126,
+   "opt_part_floor": 952370,
+   "cells_with_Clo_below_S": 350
+  }
+ ],
+ "best_nsub1": {
+  "k0": "33/200",
+  "nsub": 1,
+  "LB_fixed_exact": "4356834523622544779837/562949953421312",
+  "LB_fixed_floor": 7739292,
+  "LB_minus_rhs": 195389,
+  "slope_part_floor": 6768049,
+  "opt_part_floor": 971243,
+  "cells_with_Clo_below_S": 514
+ },
+ "best_k0_nsub4": {
+  "k0": "33/200",
+  "nsub": 4,
+  "LB_fixed_exact": "8709912975519298393767/1125899906842624",
+  "LB_fixed_floor": 7735956,
+  "LB_minus_rhs": 192053,
+  "slope_part_floor": 6767246,
+  "opt_part_floor": 968710,
+  "cells_with_Clo_below_S": 522
+ },
+ "lower_le_upper_check": {
+  "nsub1_passed": true,
+  "nsub1_tightest_gap": [
+   1,
+   0
+  ],
+  "nsub4_passed": true,
+  "nsub4_tightest_gap": [
+   4,
+   0
+  ]
+ },
+ "verdict": {
+  "LB_fixed_floor": 7739292,
+  "rhs": 7543903,
+  "LB_minus_rhs": 195389,
+  "no_fixed_weight_blend_closes_leaf": true,
+  "scope": "envelope family of ../joint-continuous at the tested refinements, seller coefficient <= sigma_lo=lm/U, conditional on inherited lemmas"
+ }
+}

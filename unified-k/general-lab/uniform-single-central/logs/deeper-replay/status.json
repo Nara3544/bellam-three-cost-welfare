@@ -1,0 +1,6 @@
+{
+  "checker_ran": false,
+  "ended_utc": "2026-12-21T14:17:22.427864+00:00",
+  "error": "Path-label ValueError before status initialization or compilation; empty log directory from the first launch.",
+  "state": "ERROR"
+}

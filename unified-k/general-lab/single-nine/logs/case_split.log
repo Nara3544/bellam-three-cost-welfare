@@ -1,0 +1,4 @@
+PASS shared-maximum second-block cutoff: 2059 exact patterns
+PASS strict-first-record block sanity: 128 exact patterns
+PASS raw bypass forces l>=2: 2059 exact patterns
+ALL CASE-SPLIT CHECKS PASS; analytic hypotheses remain external

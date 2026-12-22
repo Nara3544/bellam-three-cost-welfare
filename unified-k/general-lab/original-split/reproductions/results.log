@@ -1,0 +1,82 @@
+# Recorded reproduction log — original-split audit
+
+Machine: Apple M5 (Mac17,3), macOS arm64, Apple clang 21.0.0 (clang++ = g++),
+IEEE binary64 round-to-nearest. Single core: one slice process at a time.
+Sources are the archived read-only files; SHAs verified before building:
+
+- teamb   = wave3/teamB_localization/verify_order_split.cpp
+            SHA-256 5daec4c2c32393c0db3d2399890d1a8c16e43da876c700965400c49cf697c335
+            flags: clang++ -std=c++17 -O3 -ffp-contract=off
+- dropuni = general-lab/drop-uniform/verify_order_split_drop_uniform.cpp
+            SHA-256 a3b3b14556ee66da3d5c3b4a656a6efd78907c9ff17adfc16aaee580dcd5e97f
+            flags: g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+- witcap  = eight-lab/order-split-witness-cap/verify_order_split_witness_cap.cpp
+            SHA-256 fd0c8fd9a41499d6c8b7ddc57e70b6f70b07a0349cb1fe68e4c5db2dd24dbe4d
+            flags: g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+- v1      = dropuni source, cap reverted to (I(454362)/100000).h
+            (drop-uniform README section 6 "cap reverted" diagnostic)
+- v4      = dropuni source, cap set to (I(91)/20).h
+            (hardened exp-only arithmetic at the original cap)
+- dropuni_contract = dropuni built WITHOUT -ffp-contract=off (clang default)
+            (contraction check: identical counts on slices 12 and 29)
+
+Documented reference counts:
+- ORDER_SPLIT.md (teamb): slices 0..29 =
+  7907509 1251009 430345 171243 146047 127445 160919 227829 406123 761797
+  814355 100159 8353 3069 1457 1179 1031 769 471 437 315 289 251 249 121 107
+  103 99 91 91; total 12523262.
+- drop-uniform TRANSCRIPT.md: 26 present slices (0-6, 11-29), slices 7-10
+  "missing" (timeouts at 120/300 s, slice 7 also 290 s and 840 s).
+- witness-cap TRANSCRIPT.md: all 30 PASS, total 10169124; slice 7 = 94175,
+  slice 29 = 39.
+
+## Runs (2026-12-21, times UTC; "real/user" from /usr/bin/time -l)
+
+teamb 29   -> PASS 29 91        (0.67 real)   doc 91        MATCH
+teamb 12   -> PASS 12 8353      (0.33 real)   doc 8353      MATCH
+teamb 7    -> PASS 7 227829     (56.65 real, 56.30 user)   doc 227829  MATCH
+teamb 8    -> PASS 8 406123     (214.15 real, 212.44 user) doc 406123  MATCH
+teamb 9    -> PASS 9 761797     (635.03 real, 629.23 user) doc 761797  MATCH
+teamb 10   -> PASS 10 814355    (704.27 real, 699.11 user) doc 814355  MATCH
+dropuni 29 -> PASS 29 91        (0.26 real)   doc 91        MATCH
+dropuni 12 -> PASS 12 6497      (0.89 real)   doc 6497      MATCH
+dropuni 7  -> PASS 7 170335     (221.06 real, 219.75 user) doc "TIMEOUT/missing"  REFUTED
+dropuni 8  -> PASS 8 267115     (1712.23 real, 1085.83 user) doc "missing"  REFUTED
+dropuni 9  -> PASS 9 400573     (2153.47 real, 1679.40 user) doc "missing"  REFUTED
+dropuni 10 -> PASS 10 274363    (1091.13 real, 855.10 user)  doc "missing"  REFUTED
+witcap 29  -> PASS 29 39        doc 39        MATCH
+witcap 7   -> PASS 7 94175      (140.78 real, 116.75 user) doc 94175   MATCH
+v1 29      -> PASS 29 91
+v1 7       -> PASS 7 212997     (324.40 real, 321.74 user) doc diagnostic "TIMEOUT 120 s"  REFUTED
+v4 29      -> PASS 29 91
+v4 7       -> PASS 7 217711     (315.56 real, 314.11 user) (new variant: hardened exp-only at cap (91/20).h)
+dropuni 7 rerun -> PASS 7 170335 (222.42 real, 222.21 user) IDENTICAL to first run — determinism confirmed
+dropuni_contract 12 -> PASS 12 6497   (identical to contracted-off build)
+dropuni_contract 29 -> PASS 29 91     (identical)
+
+## Slice-7 strength ordering (all reproduced on this machine)
+
+| variant | floors | arithmetic | cap | nodes | CPU-s |
+| --- | --- | --- | --- | --- | --- |
+| witcap | inv7+exp | hardened | 454362/100000 | 94175 | 117 |
+| dropuni | exp-only | hardened | 448146/100000 | 170335 | 220 / 222 (two runs, identical) |
+| v1 | exp-only | hardened | 454362/100000 | 212997 | 322 |
+| v4 | exp-only | hardened | (91/20).h | 217711 | 314 |
+| teamb | exp-only | loose margin | I(91)/20 interval | 227829 | 56 |
+
+Monotone in strength everywhere: tighter cap -> fewer nodes (170335 < 212997
+< 217711 for hardened exp-only at 4.48146 < 4.54362 < 4.55); hardened
+arithmetic slightly stronger than loose margin arithmetic at the same cap
+(217711 < 227829); inv7 strongest (94175). Per-node cost: teamb ~4000
+nodes/s (loose) vs hardened ~240-810 nodes/s depending on inner-subdivision
+depth — the ~5x per-node premium of the hardened arithmetic.
+
+Load note: machine load average from unrelated processes ranged 2.4-7.5
+during these runs. Early runs show user ~= real (full core received); the
+dropuni 8/9/10 runs show real substantially larger than user (1712 vs 1086,
+2153 vs 1679, 1091 vs 855) — direct evidence of CPU starvation under load,
+the same mechanism that turns adequate CPU budgets into wall-clock
+"timeouts". dropuni middle-band CPU cost: slice 7 ~220 CPU-s, slice 8
+~1086 CPU-s, slice 9 ~1679 CPU-s, slice 10 ~855 CPU-s (~64 CPU-min total) —
+far above the 120-300 s wall budgets recorded in the drop-uniform
+TRANSCRIPT.md.
