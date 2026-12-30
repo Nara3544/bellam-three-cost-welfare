@@ -1,0 +1,3 @@
+DYAD add=8726752 mul=14855360 div=5993810 sqrt=0 log=36202
+PASS checked endpoints add mul div sqrt log 8726752 14855360 5993810 0 36202
+PASS byte-identical continuum.txt

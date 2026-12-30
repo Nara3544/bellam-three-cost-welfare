@@ -1,0 +1,2 @@
+PASS rectangle (19,12,8) coefficients 2340 minimum 17122826649600
+PASS tensor interpolation by substitution into the rational inequality 2340

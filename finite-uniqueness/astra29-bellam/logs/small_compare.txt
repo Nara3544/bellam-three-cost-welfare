@@ -1,0 +1,5 @@
+PASS direct enclosure for m=2..6 and agreement at k=8
+PASS width bounds, concavity and interlacing m=1..6; minimum scaled margin [0.02608466479660,0.02608466479661]
+PASS g D1, D6 at m=1..6; first step [0.02098437797506,0.02098437797507]
+PASS K D1, D6 at m=1..6; first step [1.07862263245406,1.07862263245407]
+PASS beta decreasing and A increasing at m=1..6; beta_1 [1.03499868815177,1.03499868815178] A_1 [0.36635073772083,0.36635073772084]

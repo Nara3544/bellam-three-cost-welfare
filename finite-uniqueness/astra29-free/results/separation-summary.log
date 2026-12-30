@@ -1,0 +1,5 @@
+PASS all ranks through 8327 are nondecreasing, increments zero or one
+counts 8320 [(0, 26), (1, 4422), (2, 3871), (3, 1)]
+extra degrees [(9, 4326), (18, 801)]
+first gap 3 at 8327 ranks (3753, 25, 468, 3750)
+PASS rank separation

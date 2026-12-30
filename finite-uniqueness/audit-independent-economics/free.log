@@ -1,0 +1,30 @@
+Running general-trials
+Running general-closure
+Running general-top
+Done general-top PASS increasing raw prefix, nodes=3783 depth=23
+Running general-inactive-0
+Done general-closure PASS low closure
+Running general-front-0
+Done general-trials PASS k=26 cap 4.18100000, U-S lower 0.0001682865766
+Running general-inactive-1
+Done general-front-0 PASS case 0, m cap 8, leaves 1322773
+Running general-front-1
+Done general-inactive-1 mode 1 nodes 3517673 depth 56 leaves 1758837 secs 59.708 PASS
+Running general-inactive-2
+Done general-front-1 PASS case 1, m cap 12, leaves 940275
+Running general-front-2
+Done general-inactive-2 mode 2 nodes 2007095 depth 48 leaves 1003548 secs 41.425 PASS
+Running general-inactive-3
+Done general-front-2 PASS case 2, m cap 24, leaves 540807
+Running general-front-3
+Done general-inactive-3 mode 3 nodes 1035783 depth 46 leaves 517892 secs 17.512 PASS
+Done general-front-3 PASS case 3, m cap 0, leaves 259658
+Done general-inactive-0 mode 0 nodes 8446239 depth 72 leaves 4223120 secs 142.334 PASS
+PASS trials, closure, contact and prefix slopes
+PASS mode 0 inactive leaves 4223120, front leaves 1322773
+PASS mode 1 inactive leaves 1758837, front leaves 940275
+PASS mode 2 inactive leaves 1003548, front leaves 540807
+PASS mode 3 inactive leaves 517892, front leaves 259658
+PASS total inactive leaves 7503397, front leaves 3063513
+General source checksum 996014aaffe26890e23aa5a666721d49cc9f92d0aa24c0b4b88e12e7abf66b14
+Elapsed 146.38 s

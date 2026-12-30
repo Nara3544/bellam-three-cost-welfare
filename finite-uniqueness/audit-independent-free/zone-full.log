@@ -1,0 +1,9 @@
+node 100 accepted 44 failures 0, current r 0.070175 Q 0.652500
+node 200 accepted 90 failures 0, current r 0.066950 Q 0.643200
+node 300 accepted 134 failures 0, current r 0.066950 Q 0.624600
+node 400 accepted 179 failures 0, current r 0.065875 Q 0.615300
+node 500 accepted 226 failures 0, current r 0.062650 Q 0.621500
+node 600 accepted 273 failures 0, current r 0.064531 Q 0.612200
+node 700 accepted 323 failures 0, current r 0.061037 Q 0.616075
+node 800 accepted 372 failures 0, current r 0.061037 Q 0.612975
+PASS count=200 subrange=0/1 nodes=824 accepted=386 errors=0 max ratio=0.95827379 max loss=0.7539611 min margin=0.090000048 margin=0x1p-8 time=132.48s

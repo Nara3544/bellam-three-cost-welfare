@@ -1,0 +1,59 @@
+b0c42637d6f31395f881c5586da45dea3c479c46af39d431a66b01aefcdc565b wave3/teamB_localization/verify_terminal.py
+PASS 6363
+316a68791d52756e7632c39e195630c68a1beefd283e419af4956a36817e928e wave3/teamB_localization/verify_low_tail.py
+PASS 169
+72e238d824df3801299ec0ca3a01d7ca4bab425ce9f5450d553ca537ea6a94f3 wave3/teamB_localization/verify_tail.py
+PASS 2645
+487dc4612daa24fe5b03fd789fe8f2fbd925e0d2928df512aeb6a7b3ad171455 wave3/teamB_localization/verify_prefix_cap.py
+PASS 3363
+08d1e715c3fd4e9ad704400907ec1c290a603e48e6efcd5a6de4fc3fe9524e11 wave3/teamB_localization/verify_split_joint.py
+PASS witness 10 444
+PASS witness 13 436
+PASS 2385
+PASS 431
+PASS 811
+96169b17915723d3a484a907375d5fbf173453b05f070db056a4756e71a4e298 wave3/teamB_localization/verify_uniform.py
+PASS 0 3565
+PASS 1/200 5877
+728b34405ee274ee623361204ff9f89e6f90f60dcb8583f7b5d4049eb1c8032e wave3/teamB_localization/verify_wide.py
+PASS 1/10 3007
+PASS 1/8 2283
+PASS 3/20 5085
+a9b5b63327f85d4729b8d4bb36982aa896f0b0cfe7a53fcfe034d7d8cc44471a wave3/teamB_localization/verify_first_global.cpp
+PASS 11181047
+4b5da851c427810af6a8f307f5a4d5c47b27014c89d6dd268560fc39c8ebfcb8 wave3/teamB_localization/verify_top_floor.cpp
+PASS 11001893
+4f7005aab30884d44e994f339c8f761fd71f3c1248ca3f2843f89c50186998c0 wave3/teamB_localization/verify_decline.cpp
+PASS 10255577
+af40197b21f0b9e57b303e05a3c31396c92992eb36455b73102415ce4e211ed5 all-finite-active-replay/verify_order_split_all_finite.cpp
+PASS 0 7907509
+PASS 1 1251009
+PASS 2 430149
+PASS 3 167183
+PASS 4 139823
+PASS 5 122443
+PASS 6 154187
+PASS 7 217711
+PASS 8 386425
+PASS 9 730633
+PASS 10 790309
+PASS 11 97849
+PASS 12 8245
+PASS 13 3055
+PASS 14 1455
+PASS 15 1179
+PASS 16 1031
+PASS 17 769
+PASS 18 471
+PASS 19 437
+PASS 20 315
+PASS 21 289
+PASS 22 251
+PASS 23 249
+PASS 24 121
+PASS 25 107
+PASS 26 103
+PASS 27 99
+PASS 28 91
+PASS 29 91
+PASS first drop 12413588 nodes, 30 slices

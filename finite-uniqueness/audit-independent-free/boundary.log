@@ -1,0 +1,2 @@
+LOCAL positive m=199 parts=1 upper=4.0558193461883203 margin=0x1p-8
+PASS m=199 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1527 57 1 46 21 9 1 0 1 0 subdivisionsAfterWideInterval=0 time=5.601

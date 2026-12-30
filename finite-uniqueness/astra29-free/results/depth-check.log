@@ -1,0 +1,9 @@
+nodes 18 s 0 value 0.06372525064201967 relative error 8.07e-09
+nodes 18 s 1 value 0.002308209917481413 relative error 1.81e-08
+nodes 18 s 2 value 2.163589425813299e-05 relative error 3.49e-08
+nodes 18 s 3 value 7.66243571291886e-08 relative error 6.21e-08
+nodes 32 s 0 value 0.06372525115655633 relative error 1.33e-15
+nodes 32 s 1 value 0.00230820995933201 relative error 3.33e-16
+nodes 32 s 2 value 2.163589501399502e-05 relative error 5.22e-15
+nodes 32 s 3 value 7.662436188899419e-08 relative error 9.33e-15
+PASS numerical cross-check only

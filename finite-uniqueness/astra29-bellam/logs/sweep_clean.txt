@@ -1,0 +1,5 @@
+PASS source-only build, no logs, no tables, no prebuilt programs
+running sweep_all.sh
+PASS sweep plus economic reduction k>=8
+PASS byte-identical 19 files active.txt active_test.txt contact.txt crosscheck.txt domain.txt identity.txt order.txt plateau.txt plateau_test.txt ratio.txt station_domain.txt sweep_all.txt sweep_check.txt sweep_jets.txt sweep_large_curve.txt sweep_large_location.txt sweep_small_curve.txt sweep_small_location.txt sweep_symbolic.txt
+PASS clean rebuild of sweep and economics k>=8

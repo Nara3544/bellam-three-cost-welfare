@@ -1,0 +1,4 @@
+DYAD add=1040960 mul=970136 div=118720 sqrt=0 log=704
+DYAD add=1742706664 mul=2059700546 div=507122682 sqrt=0 log=5453816
+PASS checked endpoints add mul div sqrt log 1743747624 2060670682 507241402 0 5454520
+PASS byte-identical wide_pair.txt wide_sample.txt

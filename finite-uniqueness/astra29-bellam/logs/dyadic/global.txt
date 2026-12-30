@@ -1,0 +1,6 @@
+DYAD add=367416068 mul=599324956 div=266332392 sqrt=5861489 log=3289602
+DYAD add=923183843 mul=1833687004 div=705779216 sqrt=0 log=8156328
+DYAD add=25955957 mul=55501354 div=19102258 sqrt=0 log=188444
+DYAD add=6498183830 mul=13039804628 div=5375705369 sqrt=7271213 log=31690459
+PASS checked endpoints add mul div sqrt log 7814739698 15528317942 6366919235 13132702 43324833
+PASS byte-identical global_check.txt global_close.txt global_domain.txt global_order.txt global_ratio.txt

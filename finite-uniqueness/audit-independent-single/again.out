@@ -1,0 +1,4 @@
+PASS small disjoint interiors 613 positive volume leaves 604 exact union covers full polytope, volume 414678284493277/164900966400000000000
+PASS direct small leaves=613 local=823450 margin=1 det=0.00178873618172 score=0.00019339761157
+PASS large disjoint interiors 962 positive volume leaves 962 exact union covers full polytope, volume 2936561645797/5845014000000000000
+PASS direct large leaves=962 local=486843 margin=1 det=0.092935390318 score=2.17203689985e-05

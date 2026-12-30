@@ -1,0 +1,3 @@
+PASS k=8..9 outer 612759 leaves 306380 depth 35 initial_survivors 576128 prefix 3008501 early 834865
+PASS k=10..12 outer 522917 leaves 261459 depth 35 initial_survivors 491840 prefix 2428193 early 652693
+PASS k=13+ outer 1518941 leaves 759471 depth 39 initial_survivors 1446805 prefix 10170652 early 2967109

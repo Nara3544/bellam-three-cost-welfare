@@ -1,0 +1,17 @@
+PASS mixed derivatives raw terms 0 after clearing denominators 0
+PASS moving first variation raw terms 0 after clearing denominators 0
+PASS second derivative expanded monomials on each side 220
+PASS moving second variation raw terms 0 after clearing denominators 0
+PASS first column I raw terms 4 after clearing denominators 0
+PASS second column U raw terms 45 after clearing denominators 0
+PASS flow of R raw terms 2 after clearing denominators 0
+PASS terminal matrix assembly raw terms 2 after clearing denominators 0
+PASS adjacent two-step derivative raw terms 95 after clearing denominators 0
+PASS adjacent lower expression u raw terms 0 after clearing denominators 0
+PASS adjacent coefficients u raw terms 55 after clearing denominators 0
+PASS root split u raw terms 0 after clearing denominators 0
+PASS adjacent lower expression Z raw terms 0 after clearing denominators 0
+PASS adjacent coefficients Z raw terms 55 after clearing denominators 0
+PASS root split Z raw terms 0 after clearing denominators 0
+PASS divided difference at x raw terms 8 after clearing denominators 0
+PASS divided difference at z raw terms 8 after clearing denominators 0

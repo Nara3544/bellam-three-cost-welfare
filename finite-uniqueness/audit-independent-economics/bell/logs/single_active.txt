@@ -1,0 +1,3 @@
+PASS 0<=p<=1/7 one=0 nodes=5165831 leaves=2582916 depth=46 partial=3460535 tails=24522814
+PASS 0<=p<=1/7 one=1 nodes=4301649 leaves=2150825 depth=51 partial=3150723 tails=24613988
+PASS activation k>=8 by a uniform trial and two five-dimensional covers

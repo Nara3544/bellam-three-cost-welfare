@@ -1,0 +1,1 @@
+PASS continuum exclusion K>=203/50 on (G3) nodes=863 leaves=432 depth=14

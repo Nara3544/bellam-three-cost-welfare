@@ -1,0 +1,2 @@
+PASS four endpoint and four shape certificates, 64 bands, 1893952 accepted time cells
+PASS twelve trial splines and limiting supremum in (.08774244,.088)

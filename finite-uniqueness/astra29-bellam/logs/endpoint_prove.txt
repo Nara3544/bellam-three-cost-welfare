@@ -1,0 +1,10 @@
+band 1 nodes 319 kept 135 excluded 25 kernel_fail 155 depth_fail 0 slices 4091 probes 4942 depth 14 slice_depth 5
+band 2 nodes 3172 kept 1519 excluded 68 kernel_fail 1575 depth_fail 0 slices 42890 probes 50988 depth 17 slice_depth 5
+band 3 nodes 10345 kept 5040 excluded 134 kernel_fail 5144 depth_fail 0 slices 124389 probes 143326 depth 18 slice_depth 5
+band 4 nodes 22200 kept 10895 excluded 207 kernel_fail 11036 depth_fail 0 slices 250162 probes 278580 depth 18 slice_depth 5
+band 5 nodes 39039 kept 19261 excluded 261 kernel_fail 19389 depth_fail 0 slices 399086 probes 432136 depth 18 slice_depth 5
+band 6 nodes 50564 kept 24976 excluded 309 kernel_fail 25096 depth_fail 0 slices 489375 probes 523166 depth 18 slice_depth 5
+band 7 nodes 60099 kept 29727 excluded 326 kernel_fail 29809 depth_fail 0 slices 554931 probes 588754 depth 18 slice_depth 5
+band 8 nodes 64706 kept 32017 excluded 340 kernel_fail 32070 depth_fail 0 slices 583587 probes 617410 depth 18 slice_depth 5
+band 9 nodes 68355 kept 33829 excluded 353 kernel_fail 33857 depth_fail 0 slices 603847 probes 637670 depth 18 slice_depth 5
+PASS arbitrary tails K=403/100,109/25 major and beta=1/4 nodes 68355 kept 33829 excluded 353 slices 603847 depth 18 slice_depth 5

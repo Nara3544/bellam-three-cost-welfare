@@ -1,0 +1,5 @@
+DYAD add=34456032 mul=62812818 div=26072800 sqrt=0 log=139080
+DYAD add=6768572 mul=16149548 div=8135280 sqrt=0 log=54676
+DYAD add=11296067594 mul=20935854608 div=8024992134 sqrt=0 log=19333012
+PASS checked endpoints add mul div sqrt log 11337292198 21014816974 8059200214 0 19526768
+PASS byte-identical fine_check.txt fine_front.txt fine_interior.txt fine_witness.txt

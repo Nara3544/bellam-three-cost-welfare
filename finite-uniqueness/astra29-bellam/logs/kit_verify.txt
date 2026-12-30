@@ -1,0 +1,7 @@
+PASS extracted archive agrees with sources; SHA256SUMS regenerated 118 files
+PASS from ZIP ./together.sh PASS common proof for every k>=8, no individual minimizer calculations
+PASS from ZIP sweep/total.py PASS rational Hessian of T_K versus decomposed two-terminal identity, cases=5 directions=80
+PASS from ZIP ./sweep_replay.sh PASS direct large leaves=962 local=486843 margin=1 det=0.092935390318 score=2.17203689985e-05
+PASS from ZIP ./single_sanity.sh PASS one and many inactive ranks, complete ASan and UBSan replay
+PASS from ZIP ./sweep_sanity.sh PASS sweep sampler sanitizer
+PASS all archive tests and records

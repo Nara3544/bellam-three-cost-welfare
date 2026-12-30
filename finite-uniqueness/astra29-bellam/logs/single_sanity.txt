@@ -1,0 +1,3 @@
+PASS regenerated polynomial certificate is byte-identical
+PASS both exact integer verifiers reproduce logs
+PASS one and many inactive ranks, complete ASan and UBSan replay

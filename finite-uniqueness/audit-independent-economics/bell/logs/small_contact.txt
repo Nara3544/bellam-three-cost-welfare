@@ -1,0 +1,10 @@
+PASS mass m 2 rounds 10 h 1113/250
+PASS slope m 2, contact follows directly for one common block
+PASS mass m 3 rounds 5 h 14257/5000
+PASS slope and contact m 3 intervals 72 max rounds 12
+PASS mass m 4 rounds 4 h 392/125
+PASS slope and contact m 4 intervals 72 max rounds 6
+PASS mass m 5 rounds 3 h 19811/10000
+PASS slope and contact m 5 intervals 72 max rounds 5
+PASS mass m 6 rounds 3 h 3011/1250
+PASS slope and contact m 6 intervals 72 max rounds 4

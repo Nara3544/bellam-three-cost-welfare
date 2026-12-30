@@ -1,0 +1,3 @@
+PASS pairs, endpoint boxes 565, exterior 1227, checks 27154, leaves 27154
+ratio, first and last margins 0.0305377 0.127114 1.28286
+PASS triples, endpoint boxes 565, exterior 1227, checks 171768, leaves 99461

@@ -1,0 +1,5 @@
+PASS source-only build, no logs, no tables, no prebuilt programs
+running together.sh
+PASS common proof for every k>=8, no individual minimizer calculations
+PASS byte-identical 17 files contact.txt order.txt plateau.txt ratio.txt single_active.txt single_check.txt single_interpolate.txt single_trial.txt station_domain.txt sweep_check.txt sweep_jets.txt sweep_large_curve.txt sweep_large_location.txt sweep_small_curve.txt sweep_small_location.txt sweep_symbolic.txt together.txt
+PASS common proof k>=8 without witness.hpp definitions, trial arrays or per-m programs

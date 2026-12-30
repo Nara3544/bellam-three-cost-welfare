@@ -1,0 +1,6 @@
+PASS m 7 nodes 65 predecessor (5, 3, 2, 1) gap 1.356715e-06 normalized excess 7.846942e-17
+PASS m 8 nodes 129 predecessor (7, 5, 4, 3, 2, 1) gap 3.360789e-09 normalized excess 6.647463e-22
+PASS m 9 nodes 257 predecessor (7, 5, 4, 3, 2, 1) gap 1.185550e-09 normalized excess 5.936745e-25
+PASS m 10 nodes 513 predecessor (9, 7, 6, 5, 4, 3, 2, 1) gap 1.739003e-12 normalized excess 1.696434e-30
+PASS m 11 nodes 1025 predecessor (9, 7, 6, 5, 4, 3, 2, 1) gap 5.963102e-13 normalized excess 8.984768e-34
+PASS m 12 nodes 2049 predecessor (11, 9, 8, 7, 6, 5, 4, 3, 2, 1) gap 5.774119e-16 normalized excess 1.091095e-39

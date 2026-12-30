@@ -1,0 +1,5 @@
+DYAD add=18198 mul=21966 div=4832 sqrt=0 log=0
+DYAD add=30013088 mul=47687226 div=18682504 sqrt=0 log=101532
+DYAD add=14941945566 mul=20820852744 div=9201511520 sqrt=5035148 log=202100798
+PASS checked endpoints add mul div sqrt log 14971976852 20868561936 9220198856 5035148 202202330
+PASS byte-identical tilt_continuum.txt tilt_plateau.txt tilt_trial.txt

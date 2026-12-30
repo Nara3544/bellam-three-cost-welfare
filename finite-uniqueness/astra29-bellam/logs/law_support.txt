@@ -1,0 +1,2 @@
+PASS nodes, odd suffix roundings, skipped zero gains 8202 20481 7181
+PASS gap counts and support thresholds 3731 594

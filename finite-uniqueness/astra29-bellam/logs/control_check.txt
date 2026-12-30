@@ -1,0 +1,1 @@
+PASS rational bids and scores, gap and mean comparisons [('bids', 21000), ('extra', 730), ('floating', 2967), ('gaps', 4040), ('hidden', 424), ('initial_gap', 549), ('initial_mean', 758), ('pieces', 4607), ('positive_minimum', 140), ('samples', 989), ('scores', 21000)]

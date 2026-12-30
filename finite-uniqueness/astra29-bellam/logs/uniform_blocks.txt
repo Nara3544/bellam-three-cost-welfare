@@ -1,0 +1,1 @@
+PASS exact averaged loss, cases=2100 open_cells=35458 ranks=6031 jumps=1403 strict=1239

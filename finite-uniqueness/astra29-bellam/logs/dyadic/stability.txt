@@ -1,0 +1,4 @@
+DYAD add=14061254 mul=28607022 div=12622336 sqrt=8192 log=87528
+DYAD add=51345955579 mul=96548949688 div=27394353515 sqrt=1126647 log=125698228
+PASS checked endpoints add mul div sqrt log 51360016833 96577556710 27406975851 1134839 125785756
+PASS byte-identical limit.txt stability.txt stability_check.txt

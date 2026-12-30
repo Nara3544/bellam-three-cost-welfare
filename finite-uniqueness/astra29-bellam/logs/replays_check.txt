@@ -1,0 +1,3 @@
+PASS replay file hashes 11 first drop slices 30 nodes 12413588
+PASS historical activation 8dbd13274c7be079e9461df6931675837646e923cc2336d22af2d66503925e29
+PASS matching output and closed tiling 72 rectangles splits 39593290 evals 160954490 closest -7.98628e-10

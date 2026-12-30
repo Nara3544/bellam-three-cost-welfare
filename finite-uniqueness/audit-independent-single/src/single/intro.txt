@@ -1,0 +1,34 @@
+# Bellam 相対取引モデル　費用8点以上の一括証明
+
+**[定理32](single/PROOF.md) が証明の入口である。** 独立・非負・有限平均、同利潤で最小の受諾確率、最大利潤0で不参加、留保価格を最適化する条件で、有限の \(k\ge8\) に対して最悪の組が共通の正の尺度を除き一意であることを示す計算機援用証明案。買い手は初めから任意分布である。外部査読や形式検証は未了。
+
+## 計算の再現
+
+展開先で、C++20 と POSIX シェル、Python 3.9 以降の標準ライブラリを使う。丸めの前提は [算術](ARITHMETIC.md) §§1–2,6 にある。Python の最適化オプションは使わない。次のコマンドが全ての本検査を行う。過去の記録を読む必要はない。
+
+    ./together.sh
+
+成功時の末尾は PASS common proof for every k>=8, no individual minimizer calculations となる。検証結果は logs に、生成した係数と実行ファイルは scratch に置かれる。あらかじめ収録した [実行記録](logs/together.txt) は再計算によって更新される。保存する場合は別に展開したものを利用する。主検査に使われる49個のファイルを [一覧](sources.txt) にした。
+
+## 読む順番
+
+1. [一般分布](TRANSFER.md) §§1–4 と [階段](BASE.md) §§1–4。ここでは全分布と階段族のオッズの間には片側の不等式だけがある。
+2. [共通の試験分布](single/TRIAL.md) により \(K_m<4.04+3.56/m\)。[補題 I](ACTIVATION.md)、[部分縮小](COLLAPSE.md)、[箱の検査](INACTIVE-BOX.md) §1 後半–§4 を [一括用の置換](single/ACTIVE.md) と合わせて用いる。[接触](CONTACT.md) と [等利潤](PLATEAU.md) から [一般分布](TRANSFER.md) §6 の直接の証明を使う。
+3. [停留点の初期領域](STATIONARY.md) §2、[階段](BASE.md) §6、[幅の順序](ORDER.md)、[相対幅の順序](RATIO.md)、[端点の式](SCALAR.md) §§2–4。ここで幅を単調に並べることが必要条件として導かれる。
+4. [定理31](sweep/PROOF.md) の表とその証明。まず全ての候補を表に収め、次に表全体で二階変分の下限を示す。[二階変分](VARIATION.md) の基本恒等式は [端点を含む比較](sweep/HESSIAN.md) で用いる。[隣接幅](FINITE.md) §§2–3、[補間](WIDTH.md) §1、[格子](TAIL.md) §2 は必要な共通の局所評価である。
+5. [定理32](single/PROOF.md) §§3–4 へ戻り、線分上の二階変分から階段の一意性を、[一般分布](TRANSFER.md) §7 から買い手の一意性を得る。
+
+これは大きい研究記録から今回の主張に対応する部分を抜粋したものである。元の節番号と先行研究への言及を残してある。別経路のプログラムや数表、文献への参照は、同梱の対象外ではリンクを外した。特に個々の段数で使う従来の比較例、有限行列の正定値判定、ほかの定理の数値結果は上記の経路では用いない。
+
+## 補助検査
+
+次は本検査の後に実行できる。最初の3行は Python のみ。最後の2行は Clang のサニタイザを使う。手法は [再検査](sweep/REPLAY.md) に記した。
+
+    python3 -B single/interpolate.py single/certificate.json
+    python3 -B sweep/volume.py logs
+    python3 -B sweep/total.py
+    ./sweep_replay.sh
+    ./single_sanity.sh
+    ./sweep_sanity.sh
+
+[収録ファイルのハッシュ](SHA256SUMS) は展開直後の内容に対するものである。元の実行環境を [環境記録](logs/machine.txt) に示す。

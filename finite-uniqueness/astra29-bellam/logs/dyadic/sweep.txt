@@ -1,0 +1,7 @@
+DYAD add=131342336 mul=206437984 div=1417216 sqrt=0 log=0
+DYAD add=4569709747 mul=10311510506 div=4332899630 sqrt=21292 log=24576502
+DYAD add=36251142059 mul=72032569280 div=27051102218 sqrt=10958133 log=162808845
+DYAD add=42886409583 mul=70934843134 div=7895238396 sqrt=16312104 log=36056230
+DYAD add=26484013977 mul=45132760410 div=6503042610 sqrt=18644952 log=18753028
+PASS checked endpoints add mul div sqrt log 110322617702 198618121314 45783700070 45936481 242194605
+PASS byte-identical sweep_check.txt sweep_jets.txt sweep_large_curve.txt sweep_large_location.txt sweep_small_curve.txt sweep_small_location.txt sweep_symbolic.txt

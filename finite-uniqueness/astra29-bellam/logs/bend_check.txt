@@ -1,0 +1,6 @@
+bend -60.038692765146045 -0.020031213016879375
+first 4.203430496048379 11.176915473805538
+last 0.3416865670254436 0.5378126045851628
+PASS exact adjacent differences 180 cases 1080 enclosures
+PASS numerical moment and row checks 946 nodes at orders 18 and 22, meshes 193 237 513
+PASS cost gaps for all m>=7

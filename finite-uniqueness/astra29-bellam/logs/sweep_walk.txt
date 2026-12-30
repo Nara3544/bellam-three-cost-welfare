@@ -1,0 +1,22 @@
+PASS tree m=7 shift=0.0000 total comparisons=419
+PASS tree m=7 shift=0.0020 total comparisons=838
+PASS tree m=7 shift=-0.0020 total comparisons=1257
+PASS tree m=8 shift=0.0000 total comparisons=1735
+PASS tree m=8 shift=0.0020 total comparisons=2213
+PASS tree m=8 shift=-0.0020 total comparisons=2691
+PASS tree m=9 shift=0.0000 total comparisons=3228
+PASS tree m=9 shift=0.0020 total comparisons=3765
+PASS tree m=9 shift=-0.0020 total comparisons=4302
+PASS tree m=10 shift=0.0000 total comparisons=4898
+PASS tree m=10 shift=0.0020 total comparisons=5494
+PASS tree m=10 shift=-0.0020 total comparisons=6090
+PASS tree m=11 shift=0.0000 total comparisons=6745
+PASS tree m=11 shift=0.0020 total comparisons=7400
+PASS tree m=11 shift=-0.0020 total comparisons=8055
+PASS tree m=12 shift=0.0000 total comparisons=8769
+PASS tree m=12 shift=0.0020 total comparisons=9483
+PASS tree m=12 shift=-0.0020 total comparisons=10197
+PASS tree m=14 shift=0.0000 total comparisons=11029
+PASS tree m=16 shift=0.0000 total comparisons=11979
+PASS tree m=20 shift=0.0000 total comparisons=13165
+PASS two terminal laws, time/position graphs, strip estimates, original differentiated trees through order four, cases=21 overlaps=13165

@@ -1,0 +1,4 @@
+DYAD add=475840 mul=375324 div=17408 sqrt=0 log=304
+DYAD add=2609514816 mul=2211722398 div=139436316 sqrt=0 log=1953464
+PASS checked endpoints add mul div sqrt log 2609990656 2212097722 139453724 0 1953768
+PASS byte-identical endpoint_prove.txt endpoint_sample.txt

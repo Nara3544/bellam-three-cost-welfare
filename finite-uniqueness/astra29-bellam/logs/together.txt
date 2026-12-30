@@ -1,0 +1,5 @@
+PASS one staircase for all m>=7, K<(101+89/m)/25
+PASS one cap, j=1 and j>=2, activation nodes 9467480
+PASS nested bounds 4.55, 4.44, 4.36 and equal profits for k>=8
+PASS all stationary points with K<=91/20 covered by two parameter ranges
+PASS common proof for every k>=8, no individual minimizer calculations

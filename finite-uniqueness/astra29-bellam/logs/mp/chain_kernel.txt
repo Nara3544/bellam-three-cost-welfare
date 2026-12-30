@@ -1,0 +1,1 @@
+PASS limit 5.5 weight 0.1875 nodes 762893 cuts 381446 leaves 367102 depth 41 squared 30.24999728549189

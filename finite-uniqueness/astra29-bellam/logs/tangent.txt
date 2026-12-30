@@ -1,0 +1,8 @@
+PASS m 2 supports 3 to 3
+PASS m 3 supports 5 to 7
+PASS m 4 supports 9 to 15
+PASS m 5 supports 17 to 31
+PASS m 6 supports 33 to 63
+PASS m 7 supports 65 to 127
+PASS 42 boundary derivatives, 40 positive cutoff corrections, 1242 zero-weight nodes
+PASS 240 seller responses, 15762 positive edges, bids and R6 derivatives

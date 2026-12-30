@@ -1,0 +1,18 @@
+PASS exact full-prefix derivative tests 42 rational steps 24
+PASS m 1 insertions 2 -m*df in 1e-6 units 9757924 14318383
+PASS m 2 insertions 3 -m*df in 1e-6 units 10959350 18592452
+PASS m 3 insertions 4 -m*df in 1e-6 units 11025872 20450134
+PASS m 4 insertions 5 -m*df in 1e-6 units 10945088 21488006
+PASS m 5 insertions 6 -m*df in 1e-6 units 10849398 22133703
+PASS m 6 insertions 7 -m*df in 1e-6 units 10763054 22563782
+PASS m 7 insertions 8 -m*df in 1e-6 units 10689374 22864841
+PASS all insertion derivatives 35
+binary64 examples only
+m 1 steps 98 K 6.729031537981 sigma 9.42e-08
+m 2 steps 119 K 5.650408905527 sigma 9.84e-08
+m 3 steps 157 K 5.169624337709 sigma 9.4e-08
+m 4 steps 205 K 4.905012431834 sigma 9.28e-08
+m 5 steps 271 K 4.739053492897 sigma 9.75e-08
+m 6 steps 352 K 4.625729558015 sigma 9.56e-08
+m 7 steps 446 K 4.543614636234 sigma 9.6e-08
+PASS examples from r=2, a=(0,...,0,.98)

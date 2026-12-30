@@ -1,0 +1,2 @@
+PASS 11 phase intervals; 18 sample ratios and logarithm convention
+PASS 256/384-bit constants and 72 independent finite interval overlaps

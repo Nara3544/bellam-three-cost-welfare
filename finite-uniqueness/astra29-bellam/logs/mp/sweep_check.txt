@@ -1,0 +1,4 @@
+PASS small location survivors 394 curve trials=1146 leaves=613 depth=13 det=0.00178873619614 score=0.000193397630915 margin=1
+PASS arcs in accepted leaves 486843
+PASS large location survivors 505 curve trials=1834 leaves=962 void=0 arcs=781553 depth=12 det=0.092935390324 score=2.17203747691e-05 margin=1
+PASS 0<p<=1/20 and 1/20<=p<=1/7, both endpoints and all widths

@@ -1,0 +1,4 @@
+PASS endpoints K 4.030000 beta 0.00000000 major 1 nodes 3177 discarded 113 kept 1476 depth 15 lower 5.7995655 diagonal 4.385553
+PASS endpoints K 4.030000 beta 0.91226000 major 0 nodes 3609 discarded 120 kept 1685 depth 15 lower 1.3045626e-05 diagonal 0.20497556
+PASS endpoints K 4.360000 beta 0.00000000 major 1 nodes 3177 discarded 113 kept 1476 depth 15 lower 5.2808432 diagonal 4.1069216
+PASS endpoints K 4.360000 beta 0.91226000 major 0 nodes 3817 discarded 128 kept 1781 depth 15 lower 5.5194597e-05 diagonal 0.16818832

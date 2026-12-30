@@ -1,0 +1,2 @@
+PASS one staircase for all m>=7, K<(101+89/m)/25
+PASS one cap, j=1 and j>=2, activation nodes 9467480

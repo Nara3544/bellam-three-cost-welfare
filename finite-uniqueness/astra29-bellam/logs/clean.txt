@@ -1,0 +1,11 @@
+PASS source-only build, no logs, no tables, no prebuilt programs
+running run.sh
+PASS contiguous support coverage k=8..192 and k>=193
+running station.sh
+PASS stationary sublevel K<=91/20 k=8..192 and k>=193
+running global.sh
+PASS global extension, combine with station and m=1 formula
+running small.sh
+PASS economic extension k=3..7, combine with global and k=2 formula
+PASS byte-identical 26 files active.txt active_test.txt check.txt contact.txt crosscheck.txt domain.txt finite.txt global_check.txt global_close.txt global_domain.txt global_order.txt global_ratio.txt identity.txt order.txt plateau.txt plateau_test.txt ratio.txt small_active.txt small_check.txt small_contact.txt small_plateau.txt station_check.txt station_domain.txt station_finite.txt station_uniform.txt uniform.txt
+PASS clean rebuild k>=2, all economic and stationary uniqueness certificates

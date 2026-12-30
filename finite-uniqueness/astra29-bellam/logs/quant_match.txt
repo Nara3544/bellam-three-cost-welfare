@@ -1,0 +1,2 @@
+PASS rational bids and deadline matching, cases=64 reserves=4216 pieces=1036 corrections=119 upward=8 partial=53
+PASS adjusted merger, exact change in loss and denominator, reserve evaluations=624

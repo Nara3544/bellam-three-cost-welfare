@@ -1,0 +1,2 @@
+PASS exact original double sum vs split, n=1..8 polarizations 432
+PASS exact lower bound with margin 1/10 vs dense, points 18 pivots 154 minimum >= 6006182/1000000

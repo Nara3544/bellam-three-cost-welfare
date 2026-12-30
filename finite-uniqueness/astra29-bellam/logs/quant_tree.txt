@@ -1,0 +1,4 @@
+PASS exact trees m=2..11, two width families, nodes=4112
+PASS smallest ratio of remaining weight to m^2 times deepest weight 0.24375
+PASS both orientations=10668, DP sizes=264, exhaustive sets=1098
+PASS largest observed cost ratios, two ends 3.5851795, optimal 1.8571429

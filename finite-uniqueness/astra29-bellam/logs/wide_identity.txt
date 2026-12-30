@@ -1,0 +1,2 @@
+PASS exact suffix and position formulas M3-M7, synthetic continuous rows, lengths 0..8, cases 72
+PASS signed integral error, old reversed upper bound excluded at r=1/10 B=2/5

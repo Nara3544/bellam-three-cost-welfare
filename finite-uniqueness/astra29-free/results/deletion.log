@@ -1,0 +1,6 @@
+PASS m 7 positive nodes 65 retained 64 extras 0 slack False direct reserve cases 4096
+PASS m 7 positive nodes 128 retained 64 extras 6 slack False direct reserve cases 4096
+PASS m 7 positive nodes 128 retained 64 extras 6 slack True direct reserve cases 4096
+PASS m 8 positive nodes 129 retained 128 extras 0 slack False direct reserve cases 16384
+PASS m 8 positive nodes 256 retained 128 extras 7 slack False direct reserve cases 16384
+PASS m 8 positive nodes 256 retained 128 extras 7 slack True direct reserve cases 16384

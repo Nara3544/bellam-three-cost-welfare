@@ -1,0 +1,4 @@
+PASS ordered=0 position=0 nodes=14547 leaves=7274 inside=1887 depth=29
+PASS ordered=0 position=1 nodes=31231 leaves=15616 inside=4063 depth=32
+PASS ordered=0 position=2 nodes=230983 leaves=115492 inside=26313 depth=38
+PASS ordered=1 position=1 nodes=46501 leaves=23251 inside=6836 depth=35

@@ -1,0 +1,2 @@
+PASS exact balance, strict dual, direct bid inequalities, cases=16 comparisons=21760 extra-gains=8
+PASS forward weight derivative vs adjoint formula and exact strict comparisons in 12 perturbations

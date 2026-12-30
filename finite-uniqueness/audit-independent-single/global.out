@@ -1,0 +1,11 @@
+PASS ordered=1 position=1 nodes=46501 leaves=23251 inside=6836 depth=35
+PASS 978065 nodes maxdepth 48
+PASS 48471 nodes maxdepth 40
+PASS direct m=2..6 and exclude K>=91/20 for all m>=7
+PASS stationary region all positions, then ordered, nodes 323262
+order PASS 978065 nodes maxdepth 48
+ratio PASS 48471 nodes maxdepth 40
+PASS exclude m>=36 nodes=4175 leaves=2088 depth=18
+PASS direct m=2..6, minimum scaled pivot 10.9481398384
+PASS exclusion m=7..35, nodes 71791
+PASS global extension, combine with station and m=1 formula

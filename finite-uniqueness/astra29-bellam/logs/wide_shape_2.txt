@@ -1,0 +1,9 @@
+band 1 boxes 11117 kept 5040 work 433496 peak 48 depth 18
+band 2 boxes 59976 kept 28272 work 3011921 peak 64 depth 20
+band 3 boxes 125723 kept 59985 work 7453176 peak 96 depth 21
+band 4 boxes 198774 kept 94883 work 12801029 peak 96 depth 21
+band 5 boxes 249953 kept 119579 work 16805542 peak 96 depth 21
+band 6 boxes 287248 kept 137271 work 19711019 peak 96 depth 21
+band 7 boxes 315445 kept 150617 work 21770172 peak 96 depth 21
+band 8 boxes 362806 kept 173328 work 25133923 peak 96 depth 21
+PASS shape K 4.36000000 beta 0.25000000 boxes 362806 excluded 8079 kept 173328 depth 21 peak 96 cells 18301216 work 25133923 h 1.00018060928 gap 3.52417913074e-07

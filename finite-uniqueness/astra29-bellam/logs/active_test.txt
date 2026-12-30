@@ -1,0 +1,2 @@
+PASS direct auctions 80 live edges 356 descendants above root bound 116
+PASS partial collapse 64 sellers 256 transformed auctions

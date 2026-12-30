@@ -1,0 +1,4 @@
+DYAD add=298241201 mul=486865622 div=190564220 sqrt=0 log=2296068
+DYAD add=11080005234 mul=15675469306 div=6979916698 sqrt=4063062 log=159218466
+PASS checked endpoints add mul div sqrt log 11378246435 16162334928 7170480918 4063062 161514534
+PASS byte-identical small_active.txt small_check.txt small_contact.txt small_plateau.txt

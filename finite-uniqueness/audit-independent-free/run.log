@@ -1,0 +1,32 @@
+Running .build/activation
+Done activation PASS activation n=591 M bound 0.999691819431
+Running .build/coarse
+Done coarse m=9+ n=85587 r A Q [0.0147099609375,0.340637207031] [0.3375,0.9921875] [0.352209960937,1.24890332031] 
+Running .build/metric
+Done metric PASS mode=1 range=0.540..0.710 lower=0.0750 nodes=5981 depth=18
+Running .build/region
+Done region m 200..0 nodes 3173 r Q A a B d/k [0.0446875,0.1140625] [0.52125,0.7284375] [0.465,0.63890625] [0,0.0829809740641] 
+Running .build/cone
+Done cone PASS r 0.16000..0.18000 P<=3.3122766 |P'|<=4.0912754 R>=0.52600976 ratio<=0.46390144
+Running .build/prelude
+Done prelude PASS m>=200, boxes=11847, r Q beta J X [0.04974609375,0.09599609375] [0.57603515625,0.7105078125] [1.04986758964,1.
+Running .build/outer
+Done outer PASS m>=200 boxes=8661
+Running .build/adverse
+Done adverse PASS m>=200, lower bound for U_m'(1)-1 0.02948064196, upper bound for sigma*(1-P_m) 0.60765983687
+Running .build/finite 7 199 3
+Running .build/finite 8 199 3
+Running .build/finite 9 199 3
+Done finite-9 PASS m=198 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1527 57 1 46 21 9 1 0 1 0 subdivisionsAf
+Running .build/zone 0 3
+Done zone-0 PASS count=200 subrange=0/3 nodes=607 accepted=294 errors=0 max ratio=0.95909382 max loss=0.75924583 min margin=0.0
+Running .build/zone 1 3
+Done zone-1 PASS count=200 subrange=1/3 nodes=191 accepted=83 errors=0 max ratio=0.93886582 max loss=0.74009577 min margin=0.09
+Running .build/zone 2 3
+Done zone-2 PASS count=200 subrange=2/3 nodes=92 accepted=42 errors=0 max ratio=0.71197634 max loss=0.47828581 min margin=0.090
+Done finite-8 PASS m=197 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1527 57 1 46 21 9 1 0 1 0 subdivisionsAf
+Done finite-7 PASS m=199 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1527 57 1 46 21 9 1 0 1 0 subdivisionsAf
+PASS finite m=7..199 (193), 780673 nodes, 390240 splits, 390433 leaves, 653 local inclusions, 233 Hessian boxes, 38 retries
+PASS m>=200, 419 accepted endpoint boxes, printed maximum ratio 0.95909382
+Source checksum e125309b8fe5fec566c87be60843bc6f4269bf41a0465b5bbf094acf9f146efb
+Elapsed 1274.18 s

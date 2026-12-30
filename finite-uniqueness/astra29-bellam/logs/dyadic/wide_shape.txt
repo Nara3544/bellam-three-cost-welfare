@@ -1,0 +1,4 @@
+DYAD add=65873849989 mul=119304494530 div=37213960944 sqrt=0 log=366935292
+DYAD add=55103398095 mul=99801020302 div=31134184446 sqrt=0 log=307085304
+PASS checked endpoints add mul div sqrt log 120977248084 219105514832 68348145390 0 674020596
+PASS byte-identical wide_shape_1.txt wide_shape_2.txt

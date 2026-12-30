@@ -1,0 +1,3 @@
+DYAD add=21888162 mul=24282638 div=97702 sqrt=0 log=14
+PASS checked endpoints add mul div sqrt log 21888162 24282638 97702 0 14
+PASS byte-identical example.txt

@@ -1,0 +1,23 @@
+Value-only secants
+Welfare ratio
+  through k=31, 12 atoms. Last lower pivots B and C +9.4876770736e-19, +1.96124795361e-19
+  obstruction at k=32. Last Schur complement in [-1.52094705285e-20, -1.52094705285e-20]
+Odds
+  through k=63, 28 atoms. Last lower pivots B and C +1.11915664261e-36, +1.37850066505e-37
+  obstruction at k=64. Last Schur complement in [-1.31570513047e-37, -1.3154509949e-37]
+  (2-11t)^2 (1-t)^50 -2.72824827776e-14 -2.72824827776e-14
+  alternating difference at k=8, order 69 +5.62368453013e-15 +5.62368453013e-15
+  alternating difference at k=8, order 70 -1.99622022781e-15 -1.99622022781e-15
+  all odds differences positive through order 70 within k=8..78
+Gradient estimate
+Welfare ratio
+  through k=31, 12 atoms. Last lower pivots B and C +9.4876770736e-19, +1.96124795361e-19
+  obstruction at k=32. Last Schur complement in [-1.52094705285e-20, -1.52094705285e-20]
+Odds
+  through k=63, 28 atoms. Last lower pivots B and C +1.11916116549e-36, +1.37856413559e-37
+  obstruction at k=64. Last Schur complement in [-1.31558188004e-37, -1.31557414538e-37]
+  (2-11t)^2 (1-t)^50 -2.72824827776e-14 -2.72824827776e-14
+  alternating difference at k=8, order 69 +5.62368453013e-15 +5.62368453013e-15
+  alternating difference at k=8, order 70 -1.99622022781e-15 -1.99622022781e-15
+  all odds differences positive through order 70 within k=8..78
+PASS both calculations agree on all 142 enclosures

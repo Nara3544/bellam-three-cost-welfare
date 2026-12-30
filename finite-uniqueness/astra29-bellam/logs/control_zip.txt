@@ -1,0 +1,9 @@
+PASS control archive 24 files 45393 bytes ce3803b15b88cc5560e85ed2e4bed90f66dfc27f7e802acb804e651e04aacaa3
+PASS from ZIP block byte-identical
+PASS from ZIP augmented byte-identical
+PASS from ZIP prefix byte-identical
+PASS from ZIP interval byte-identical
+PASS from ZIP check byte-identical
+PASS from ZIP variation byte-identical
+PASS from ZIP arithmetic byte-identical
+PASS all control archive checks

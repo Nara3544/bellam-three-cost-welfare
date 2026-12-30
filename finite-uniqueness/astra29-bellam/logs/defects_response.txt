@@ -1,0 +1,1 @@
+PASS response and state intervals 15420 components on 3 dyadic staircases

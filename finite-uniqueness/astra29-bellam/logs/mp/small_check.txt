@@ -1,0 +1,4 @@
+PASS finite mass bound m=2..6 and contact m=3..6
+PASS 5 trial odds and 9 activation cases, nodes 594241
+PASS plateau m=2..6 outer nodes 2162349
+PASS economic extension k=3..7, combine with global and k=2 formula

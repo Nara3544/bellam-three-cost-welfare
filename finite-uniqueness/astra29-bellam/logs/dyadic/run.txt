@@ -1,0 +1,12 @@
+DYAD add=41752 mul=90608 div=43080 sqrt=200 log=512
+DYAD add=1245600 mul=1807868 div=7200 sqrt=0 log=0
+DYAD add=4288478 mul=6659390 div=232324 sqrt=0 log=840
+DYAD add=2189652 mul=4502440 div=1862460 sqrt=0 log=29754
+DYAD add=1719924894 mul=2828963942 div=1074452236 sqrt=0 log=12041772
+DYAD add=14687881826 mul=20594024036 div=9151867472 sqrt=5029546 log=201796624
+DYAD add=363963136 mul=729918356 div=280100502 sqrt=0 log=3213732
+DYAD add=25359599 mul=54736934 div=18847966 sqrt=0 log=114668
+DYAD add=7494242247 mul=11865058640 div=372161056 sqrt=74845 log=2289112
+DYAD add=36997113750 mul=73974308320 div=26862878651 sqrt=1051522 log=122759266
+PASS checked endpoints add mul div sqrt log 61296250934 110060070534 37762452947 6156113 342246280
+PASS byte-identical active.txt active_test.txt check.txt contact.txt crosscheck.txt domain.txt finite.txt identity.txt order.txt plateau.txt plateau_test.txt ratio.txt uniform.txt

@@ -1,0 +1,4 @@
+PASS uniform margins and constants
+PASS J2 constants, from the coarse parameter box
+PASS level counts and suffix budgets through m=300, exact spacings of uniform subsets through n=14
+PASS exact path weights, spacings and suffix diameters for m=7..11, 1989 nodes

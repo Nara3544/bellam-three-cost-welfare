@@ -1,0 +1,2 @@
+PASS position comparison both K and both d endpoints, nodes 780958 accepted 372995 cells 40208824
+PASS mixed Hessian with two final widths, nodes 115036 accepted 54234

@@ -1,0 +1,1 @@
+PASS laws finite m=1..2500, 3126250 cells, atom differences and m>=2500, both W1 constants

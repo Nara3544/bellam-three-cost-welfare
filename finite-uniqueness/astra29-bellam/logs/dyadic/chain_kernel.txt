@@ -1,0 +1,4 @@
+DYAD add=147684 mul=297644 div=91250 sqrt=0 log=1024
+DYAD add=1628251024 mul=3254230588 div=1235649588 sqrt=4364449 log=13405240
+PASS checked endpoints add mul div sqrt log 1628398708 3254528232 1235740838 4364449 13406264
+PASS byte-identical chain_kernel.txt chain_sample.txt

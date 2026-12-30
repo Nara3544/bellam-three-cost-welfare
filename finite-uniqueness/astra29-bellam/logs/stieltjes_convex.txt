@@ -1,0 +1,4 @@
+PASS (S41) tiles 32 max tile 31 max upper 371657236824743531801/557812500000000000000
+PASS counterexample (S34) unrestricted widths .99 x 5, t=1.98, interval in units 1e-12 -15289277718 -15289277717
+PASS operator (S38) tests 500
+PASS comparisons (S34),(S36),(S37),(S40) systems 47 of which Y>1 5 inherited atoms 1082 hinge endpoints excluding zero 2170 gain recursions 141

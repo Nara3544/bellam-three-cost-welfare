@@ -1,0 +1,16 @@
+single/active.cpp:30 K=((101+89*I(p.h))/25).h
+single/active.cpp:68 zl=max(zl,(I(zl)+(I(zh)-zl)*(-fl)/(I(fh)-fl)).l)
+single/active.cpp:69 zh=min(zh,(I(zh)-(I(zh)-zl)*(-fh)/(I(fl)-fh)).h)
+single/active.cpp:72 bmax=min(zh,bmax)
+single/active.cpp:80 z0=max(z0,b0)
+single/active.cpp:81 b1=min(b1,z1)
+single/active.cpp:104 v[0]=lo
+single/active.cpp:105 (hi-lo)*i
+single/active.cpp:105 (hi-lo)*i/k
+single/active.cpp:105 hi-lo
+single/active.cpp:105 lo+(hi-lo)*i/k
+single/active.cpp:105 v[i]=std::clamp(lo+(hi-lo)*i/k,v[i-1],hi)
+single/active.cpp:106 v[k]=hi
+single/active.cpp:124 v=x.wid()*c
+single/active.cpp:124 x.wid()*c
+single/active.cpp:128 a->h=m

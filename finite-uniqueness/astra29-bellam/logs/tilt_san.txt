@@ -1,0 +1,1 @@
+PASS ASan and UBSan, three byte-identical tilted certificates

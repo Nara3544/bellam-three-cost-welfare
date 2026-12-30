@@ -1,0 +1,13 @@
+PASS integer coefficients D 10 equivalent mixed derivatives 169 powers of t nonnegative 10165
+0 0 4
+1 2 12
+2 0 11
+3 -2 11
+4 0 20
+5 0 1
+6 -180600 190260
+R terms 1404 H and G 48
+S terms 1329 H and G 86
+E terms 2380 H and G 111
+F terms 2392 H and G 207
+T terms 2660 H and G 231

@@ -1,0 +1,5 @@
+lower mass 4519/5000
+lower mass 774/625
+lower mass 213/125
+PASS B < 2.718
+PASS 18 closed intervals, updates 0 0 1 1 2 4 6 9 10 9 8 7 6 5 4 3 2 2

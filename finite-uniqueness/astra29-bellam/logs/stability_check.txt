@@ -1,0 +1,4 @@
+error factors {1.0625: 1, 1.125: 1, 1.25: 183}
+largest residual 3.66636582205e-12
+PASS m>=192 checks=72 leaves=40 pivot=0.0051651303788
+PASS all m>=7 unit margin, limiting stationary point and coefficient

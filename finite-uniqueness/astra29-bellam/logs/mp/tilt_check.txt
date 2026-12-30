@@ -1,0 +1,3 @@
+PASS same 14 activation bands, stronger witnesses and 3 plateau caps
+PASS 3 tilted plateau covers, outer nodes 2657505
+PASS tilted global sublevel and continuous initial score

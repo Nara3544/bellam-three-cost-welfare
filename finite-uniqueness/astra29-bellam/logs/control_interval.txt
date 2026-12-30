@@ -1,0 +1,2 @@
+PASS no singular point K <= 101/25 strengthened False m 8 leaves 622 depth 23 reasons [('Jensen', 454), ('alpha', 6), ('basic', 162)]
+PASS no singular point K <= 41/10 strengthened True m 4 leaves 471 depth 22 reasons [('Jensen', 344), ('alpha', 6), ('basic', 22), ('improved', 99)]

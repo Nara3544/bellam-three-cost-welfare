@@ -1,0 +1,2 @@
+PASS exact tie-rule comparisons, trees 21 reserves 888 bidding problems 35940
+PASS five mixtures per tree, tests 105

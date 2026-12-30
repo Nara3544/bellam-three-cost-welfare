@@ -1,0 +1,4 @@
+DYAD add=3541038279 mul=6256672660 div=2433575474 sqrt=0 log=28421400
+DYAD add=6507565488 mul=10433385044 div=4113699840 sqrt=533457524 log=9841160
+PASS checked endpoints add mul div sqrt log 10048603767 16690057704 6547275314 533457524 38262560
+PASS byte-identical packing_rim.txt packing_replace.txt

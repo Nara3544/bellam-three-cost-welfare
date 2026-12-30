@@ -1,0 +1,5 @@
+DYAD add=4967948 mul=7502618 div=1672142 sqrt=0 log=8258
+DYAD add=9311128606 mul=11719934876 div=1111996396 sqrt=174758 log=5861501
+DYAD add=47542336251 mul=93600001756 div=34588054979 sqrt=1276736 log=158216273
+PASS checked endpoints add mul div sqrt log 56858432805 105327439250 35701723517 1451494 164086032
+PASS byte-identical defects_check.txt defects_collect.txt defects_finite.txt defects_identity.txt defects_uniform.txt

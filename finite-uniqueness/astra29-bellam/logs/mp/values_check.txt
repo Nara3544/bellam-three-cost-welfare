@@ -1,0 +1,14 @@
+PASS values contiguous k=8..4001 count 3994
+max width gamma 1.7E-24
+PASS gamma alternating difference order 1 count 3993 minimum lower bound 8.7896824024896137E-9
+PASS gamma alternating difference order 2 count 3992 minimum lower bound 4.3963038297627E-12
+PASS gamma alternating difference order 3 count 3991 minimum lower bound 3.2991501078E-15
+PASS gamma alternating difference order 4 count 3990 minimum lower bound 3.301888E-18
+PASS gamma alternating difference order 5 count 3989 minimum lower bound 4.1098E-21
+max width K 3.98E-23
+PASS K alternating difference order 1 count 3993 minimum lower bound 2.231630941754911925E-7
+PASS K alternating difference order 2 count 3992 minimum lower bound 1.116384643321628E-10
+PASS K alternating difference order 3 count 3991 minimum lower bound 8.37925126423E-14
+PASS K alternating difference order 4 count 3990 minimum lower bound 8.38769417E-17
+PASS K alternating difference order 5 count 3989 minimum lower bound 1.044507E-19
+PASS decimal value enclosures and difference signs

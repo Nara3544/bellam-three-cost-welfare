@@ -1,0 +1,5 @@
+220 boxes 111 leaves max depth 10
+slope 0 3 minimum 0.905177006 location [0.06743,0.0761084375] 
+slope 1 10 minimum 0.154674367 location [0.073215625,0.10214375] 
+slope 2 12 minimum 0.0415621796 location [0.2577925,0.31045] 
+PASS adjacent changes in second differences

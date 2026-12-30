@@ -1,0 +1,7 @@
+band 1 nodes 34469 kept 15127 tests 30829 excluded 2108 depth 25
+band 2 nodes 59172 kept 27059 tests 54608 excluded 2528 depth 25
+band 3 nodes 77179 kept 35817 tests 72167 excluded 2774 depth 25
+band 4 nodes 92374 kept 43232 tests 87100 excluded 2957 depth 25
+band 5 nodes 104807 kept 49278 tests 99304 excluded 3128 depth 25
+band 6 nodes 115036 kept 54234 tests 109324 excluded 3287 depth 25
+PASS two final widths K=403/100 and 109/25 major and beta=1/4 nodes 115036 kept 54234 tests 109324 excluded 3287 depth 25

@@ -1,0 +1,130 @@
+LOCAL positive m=7 parts=3 upper=4.5436146362509762 margin=0x1p-8
+PASS m=7 n=31087 depth=23 split=15543 fail=0 flow=25286 newton=84438 stages 0 68 1400 519 27 294 2280 4346 280 6199 131 0 subdivisionsAfterWideInterval=25 time=827.836
+LOCAL positive m=10 parts=3 upper=4.3937278437048208 margin=0x1p-8
+PASS m=10 n=10627 depth=21 split=5313 fail=0 flow=5926 newton=10915 stages 0 68 1365 365 11 181 1338 1845 114 0 27 0 subdivisionsAfterWideInterval=0 time=135.798
+LOCAL positive m=13 parts=1 upper=4.3121311520282948 margin=0x1p-8
+PASS m=13 n=6897 depth=20 split=3448 fail=0 flow=2586 newton=3539 stages 0 68 1393 275 15 143 911 600 36 0 8 0 subdivisionsAfterWideInterval=0 time=42.692
+LOCAL positive m=16 parts=1 upper=4.2608986173471175 margin=0x1p-8
+PASS m=16 n=5729 depth=19 split=2864 fail=0 flow=1625 newton=1580 stages 0 68 1413 230 16 120 669 325 16 0 8 0 subdivisionsAfterWideInterval=0 time=17.825
+LOCAL positive m=19 parts=1 upper=4.2257646573897096 margin=0x1p-8
+PASS m=19 n=4859 depth=19 split=2429 fail=0 flow=877 newton=1728 stages 0 68 1431 206 8 112 300 269 30 0 6 0 subdivisionsAfterWideInterval=0 time=14.680
+LOCAL positive m=22 parts=1 upper=4.2001804226993933 margin=0x1p-8
+PASS m=22 n=4429 depth=19 split=2214 fail=0 flow=553 newton=1248 stages 0 68 1440 179 9 104 213 180 16 0 6 0 subdivisionsAfterWideInterval=0 time=13.278
+LOCAL positive m=25 parts=1 upper=4.1807218476992789 margin=0x1p-8
+PASS m=25 n=4173 depth=18 split=2086 fail=0 flow=362 newton=587 stages 0 68 1445 169 7 98 196 95 4 0 5 0 subdivisionsAfterWideInterval=0 time=8.852
+LOCAL positive m=28 parts=1 upper=4.1654258395760015 margin=0x1p-8
+PASS m=28 n=4039 depth=17 split=2019 fail=0 flow=280 newton=346 stages 0 68 1452 163 8 84 177 61 4 0 3 0 subdivisionsAfterWideInterval=0 time=6.678
+LOCAL positive m=31 parts=1 upper=4.1530866426792521 margin=0x1p-8
+PASS m=31 n=3925 depth=16 split=1962 fail=0 flow=209 newton=208 stages 0 68 1461 137 11 91 151 41 2 0 1 0 subdivisionsAfterWideInterval=0 time=5.017
+LOCAL positive m=34 parts=1 upper=4.1429229369302805 margin=0x1p-8
+PASS m=34 n=3863 depth=16 split=1931 fail=0 flow=180 newton=157 stages 0 68 1462 143 3 84 136 34 0 0 2 0 subdivisionsAfterWideInterval=0 time=4.231
+LOCAL positive m=37 parts=1 upper=4.1344062706058686 margin=0x1p-8
+PASS m=37 n=3799 depth=16 split=1899 fail=0 flow=152 newton=115 stages 0 68 1466 130 4 84 119 27 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.046
+LOCAL positive m=40 parts=1 upper=4.1271664589455437 margin=0x1p-8
+PASS m=40 n=3759 depth=16 split=1879 fail=0 flow=138 newton=85 stages 0 68 1469 123 4 80 110 25 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.400
+LOCAL positive m=43 parts=1 upper=4.1209364820654351 margin=0x1p-8
+PASS m=43 n=3725 depth=15 split=1862 fail=0 flow=122 newton=60 stages 0 68 1477 112 7 77 100 20 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.981
+LOCAL positive m=46 parts=1 upper=4.115518898547009 margin=0x1p-8
+PASS m=46 n=3711 depth=15 split=1855 fail=0 flow=113 newton=46 stages 0 68 1481 117 3 74 94 16 1 0 2 0 subdivisionsAfterWideInterval=0 time=2.755
+LOCAL positive m=49 parts=1 upper=4.1107645747081873 margin=0x1p-8
+PASS m=49 n=3685 depth=15 split=1842 fail=0 flow=102 newton=37 stages 0 68 1485 107 3 78 85 15 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.669
+LOCAL positive m=52 parts=1 upper=4.1065587655729727 margin=0x1p-8
+PASS m=52 n=3661 depth=15 split=1830 fail=0 flow=95 newton=35 stages 0 68 1483 108 1 76 77 16 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.620
+LOCAL positive m=55 parts=1 upper=4.1028117452085544 margin=0x1p-8
+PASS m=55 n=3645 depth=15 split=1822 fail=0 flow=89 newton=31 stages 0 68 1485 103 5 73 71 16 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.541
+LOCAL positive m=58 parts=1 upper=4.0994523416197257 margin=0x1p-8
+PASS m=58 n=3627 depth=15 split=1813 fail=0 flow=83 newton=29 stages 0 68 1486 104 3 70 65 17 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.607
+LOCAL positive m=61 parts=1 upper=4.0964233775247703 margin=0x1p-8
+PASS m=61 n=3619 depth=15 split=1809 fail=0 flow=80 newton=25 stages 0 68 1485 103 2 72 65 14 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.622
+LOCAL positive m=64 parts=1 upper=4.0936783923304372 margin=0x1p-8
+PASS m=64 n=3601 depth=15 split=1800 fail=0 flow=74 newton=22 stages 0 68 1487 95 2 75 61 12 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.496
+LOCAL positive m=67 parts=1 upper=4.0911792441224932 margin=0x1p-8
+PASS m=67 n=3593 depth=15 split=1796 fail=0 flow=70 newton=21 stages 0 68 1491 91 5 72 57 12 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.467
+LOCAL positive m=70 parts=1 upper=4.0888943278905758 margin=0x1p-8
+PASS m=70 n=3583 depth=15 split=1791 fail=0 flow=68 newton=22 stages 0 68 1494 89 5 68 53 13 1 0 1 0 subdivisionsAfterWideInterval=0 time=2.518
+LOCAL positive m=73 parts=1 upper=4.0867972328473661 margin=0x1p-8
+PASS m=73 n=3579 depth=15 split=1789 fail=0 flow=66 newton=22 stages 0 68 1497 91 2 66 51 14 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.519
+LOCAL positive m=76 parts=1 upper=4.0848657175938516 margin=0x1p-8
+PASS m=76 n=3567 depth=15 split=1783 fail=0 flow=63 newton=22 stages 0 68 1500 85 5 63 48 14 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.486
+LOCAL positive m=79 parts=1 upper=4.0830809186896939 margin=0x1p-8
+PASS m=79 n=3565 depth=15 split=1782 fail=0 flow=61 newton=17 stages 0 68 1503 86 3 62 49 11 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.487
+LOCAL positive m=82 parts=1 upper=4.0814267328855109 margin=0x1p-8
+PASS m=82 n=3559 depth=15 split=1779 fail=0 flow=59 newton=15 stages 0 68 1503 89 2 59 48 10 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.630
+LOCAL positive m=85 parts=1 upper=4.0798893301327492 margin=0x1p-8
+PASS m=85 n=3551 depth=15 split=1775 fail=0 flow=56 newton=16 stages 0 68 1503 88 1 60 44 10 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.611
+LOCAL positive m=88 parts=1 upper=4.078456766175524 margin=0x1p-8
+PASS m=88 n=3549 depth=15 split=1774 fail=0 flow=53 newton=16 stages 0 68 1504 86 3 61 41 10 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.490
+LOCAL positive m=91 parts=1 upper=4.0771186717526051 margin=0x1p-8
+PASS m=91 n=3541 depth=15 split=1770 fail=0 flow=53 newton=16 stages 0 68 1504 86 4 56 41 10 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.556
+LOCAL positive m=94 parts=1 upper=4.0758660013006125 margin=0x1p-8
+PASS m=94 n=3537 depth=15 split=1768 fail=0 flow=51 newton=15 stages 0 68 1505 86 0 59 40 9 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.637
+LOCAL positive m=97 parts=1 upper=4.074690828279909 margin=0x1p-8
+PASS m=97 n=3531 depth=15 split=1765 fail=0 flow=49 newton=15 stages 0 68 1504 84 0 61 38 9 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.782
+LOCAL positive m=100 parts=1 upper=4.0735861773355939 margin=0x1p-8
+PASS m=100 n=3521 depth=15 split=1760 fail=0 flow=48 newton=15 stages 0 68 1506 75 1 63 37 9 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.736
+LOCAL positive m=103 parts=1 upper=4.0725458857851287 margin=0x1p-8
+PASS m=103 n=3523 depth=15 split=1761 fail=0 flow=48 newton=17 stages 0 68 1508 75 0 63 35 12 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.834
+LOCAL positive m=106 parts=1 upper=4.0715644886236166 margin=0x1p-8
+PASS m=106 n=3515 depth=15 split=1757 fail=0 flow=48 newton=17 stages 0 68 1508 70 3 61 35 12 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.906
+LOCAL positive m=109 parts=1 upper=4.0706371225170841 margin=0x1p-8
+PASS m=109 n=3509 depth=15 split=1754 fail=0 flow=46 newton=16 stages 0 68 1508 71 4 58 34 11 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.902
+LOCAL positive m=112 parts=1 upper=4.0697594452237835 margin=0x1p-8
+PASS m=112 n=3507 depth=15 split=1753 fail=0 flow=45 newton=16 stages 0 68 1509 72 1 59 33 11 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.935
+LOCAL positive m=115 parts=1 upper=4.068927567626786 margin=0x1p-8
+PASS m=115 n=3507 depth=15 split=1753 fail=0 flow=44 newton=15 stages 0 68 1511 71 1 59 32 10 0 0 2 0 subdivisionsAfterWideInterval=0 time=2.963
+LOCAL positive m=118 parts=1 upper=4.0681379961338431 margin=0x1p-8
+PASS m=118 n=3505 depth=15 split=1752 fail=0 flow=43 newton=13 stages 0 68 1512 70 2 58 33 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.901
+LOCAL positive m=121 parts=1 upper=4.0673875836452575 margin=0x1p-8
+PASS m=121 n=3501 depth=15 split=1750 fail=0 flow=43 newton=13 stages 0 68 1510 72 1 57 33 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=2.935
+LOCAL positive m=124 parts=1 upper=4.0666734876390667 margin=0x1p-8
+PASS m=124 n=3493 depth=15 split=1746 fail=0 flow=42 newton=13 stages 0 68 1508 70 2 57 32 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.000
+LOCAL positive m=127 parts=1 upper=4.0659931341966367 margin=0x1p-8
+PASS m=127 n=3493 depth=15 split=1746 fail=0 flow=41 newton=12 stages 0 68 1509 72 0 57 32 8 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.004
+LOCAL positive m=130 parts=1 upper=4.0653441870093081 margin=0x1p-8
+PASS m=130 n=3493 depth=15 split=1746 fail=0 flow=41 newton=13 stages 0 68 1513 68 0 57 31 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.132
+LOCAL positive m=133 parts=1 upper=4.0647245205794356 margin=0x1p-8
+PASS m=133 n=3491 depth=15 split=1745 fail=0 flow=40 newton=13 stages 0 68 1513 67 3 55 30 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.154
+LOCAL positive m=136 parts=1 upper=4.0641321969683268 margin=0x1p-8
+PASS m=136 n=3489 depth=15 split=1744 fail=0 flow=40 newton=13 stages 0 68 1514 68 2 53 30 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.189
+LOCAL positive m=139 parts=1 upper=4.0635654455553221 margin=0x1p-8
+PASS m=139 n=3487 depth=15 split=1743 fail=0 flow=38 newton=13 stages 0 68 1516 67 2 53 28 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.234
+LOCAL positive m=142 parts=1 upper=4.0630226453625431 margin=0x1p-8
+PASS m=142 n=3487 depth=15 split=1743 fail=0 flow=38 newton=13 stages 0 68 1518 66 2 52 28 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.256
+LOCAL positive m=145 parts=1 upper=4.0625023095737385 margin=0x1p-8
+PASS m=145 n=3483 depth=15 split=1741 fail=0 flow=37 newton=13 stages 0 68 1517 66 2 52 27 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.335
+LOCAL positive m=148 parts=1 upper=4.0620030719362781 margin=0x1p-8
+PASS m=148 n=3481 depth=15 split=1740 fail=0 flow=36 newton=13 stages 0 68 1516 68 0 53 26 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.389
+LOCAL positive m=151 parts=1 upper=4.0615236747839685 margin=0x1p-8
+PASS m=151 n=3481 depth=15 split=1740 fail=0 flow=36 newton=13 stages 0 68 1517 67 0 53 26 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.486
+LOCAL positive m=154 parts=1 upper=4.0610629584595674 margin=0x1p-8
+PASS m=154 n=3479 depth=15 split=1739 fail=0 flow=35 newton=13 stages 0 68 1518 66 0 53 25 9 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.652
+LOCAL positive m=157 parts=1 upper=4.0606198519506318 margin=0x1p-8
+PASS m=157 n=3481 depth=15 split=1740 fail=0 flow=35 newton=14 stages 0 68 1520 64 0 54 24 10 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.708
+LOCAL positive m=160 parts=1 upper=4.0601933645783213 margin=0x1p-8
+PASS m=160 n=3483 depth=15 split=1741 fail=0 flow=35 newton=14 stages 0 68 1522 64 0 53 24 10 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.795
+LOCAL positive m=163 parts=1 upper=4.0597825786043922 margin=0x1p-8
+PASS m=163 n=3479 depth=15 split=1739 fail=0 flow=35 newton=14 stages 0 68 1523 60 0 54 24 10 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.837
+LOCAL positive m=166 parts=1 upper=4.0593866426394687 margin=0x1p-8
+PASS m=166 n=3473 depth=15 split=1736 fail=0 flow=33 newton=14 stages 0 68 1519 60 0 57 22 10 0 0 1 0 subdivisionsAfterWideInterval=0 time=3.912
+LOCAL positive m=169 parts=1 upper=4.0590047657540502 margin=0x1p-8
+PASS m=169 n=3471 depth=15 split=1735 fail=0 flow=33 newton=13 stages 0 68 1518 60 3 54 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.035
+LOCAL positive m=172 parts=1 upper=4.0586362122051662 margin=0x1p-8
+PASS m=172 n=3469 depth=15 split=1734 fail=0 flow=34 newton=12 stages 0 68 1519 60 3 51 24 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=3.990
+LOCAL positive m=175 parts=1 upper=4.0582802967058118 margin=0x1p-8
+PASS m=175 n=3467 depth=15 split=1733 fail=0 flow=34 newton=12 stages 0 68 1520 61 2 49 24 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.066
+LOCAL positive m=178 parts=1 upper=4.0579363801728769 margin=0x1p-8
+PASS m=178 n=3467 depth=15 split=1733 fail=0 flow=33 newton=12 stages 0 68 1520 63 0 50 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.065
+LOCAL positive m=181 parts=1 upper=4.0576038658976605 margin=0x1p-8
+PASS m=181 n=3467 depth=15 split=1733 fail=0 flow=33 newton=12 stages 0 68 1523 60 2 48 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.228
+LOCAL positive m=184 parts=1 upper=4.0572821960910685 margin=0x1p-8
+PASS m=184 n=3463 depth=15 split=1731 fail=0 flow=33 newton=12 stages 0 68 1523 59 2 47 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.225
+LOCAL positive m=187 parts=1 upper=4.0569708487618126 margin=0x1p-8
+PASS m=187 n=3463 depth=15 split=1731 fail=0 flow=33 newton=12 stages 0 68 1523 60 2 46 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.259
+LOCAL positive m=190 parts=1 upper=4.0566693348897012 margin=0x1p-8
+PASS m=190 n=3461 depth=15 split=1730 fail=0 flow=33 newton=12 stages 0 68 1523 61 1 45 23 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.344
+LOCAL positive m=193 parts=1 upper=4.0563771958630213 margin=0x1p-8
+PASS m=193 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1524 59 1 47 22 8 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.463
+LOCAL positive m=196 parts=1 upper=4.0560940011513145 margin=0x1p-8
+PASS m=196 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1526 57 1 47 21 9 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.422
+LOCAL positive m=199 parts=1 upper=4.0558193461883203 margin=0x1p-8
+PASS m=199 n=3461 depth=15 split=1730 fail=0 flow=32 newton=12 stages 0 68 1527 57 1 46 21 9 1 0 1 0 subdivisionsAfterWideInterval=0 time=4.604

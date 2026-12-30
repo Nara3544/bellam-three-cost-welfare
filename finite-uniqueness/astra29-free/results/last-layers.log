@@ -1,0 +1,7 @@
+PASS m 7 all paths and L29 65 cuts 17 directed edges 1072
+PASS m 8 all paths and L29 129 cuts 33 directed edges 4192
+PASS m 9 all paths and L29 257 cuts 8 directed edges 2041
+PASS m 10 all paths and L29 513 cuts 9 directed edges 4600
+PASS m 11 all paths 1025 neighbor identities and L29
+PASS m 12 all paths 2049 neighbor identities and L29
+PASS m 13 all paths 4097 neighbor identities and L29

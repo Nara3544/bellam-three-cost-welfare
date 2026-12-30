@@ -1,0 +1,3 @@
+PASS finite m=7..191 cases 185 degrees 12 27 pivots > 3/2
+PASS uniform m>=192 boxes 64 degrees 10 determinants relative > .09 final Schur > .017
+PASS alternate positive Hessian for T m>=7 with delta=2

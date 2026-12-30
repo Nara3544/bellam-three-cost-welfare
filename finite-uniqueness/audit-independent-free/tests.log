@@ -1,0 +1,9 @@
+Checking trans.py
+PASS rational bounds on ln2, exp, log, EiL, grid interpolation, and the metric series
+PASS 760 comparisons of scalar enclosures with high-precision reference values
+Checking identity.py
+PASS exact tree / transfer / gradient / compensated second variation: 100
+Checking testing.py
+PASS 90 exact comparisons of tree, transfer and second variation, 270 boxes, 15390 interval comparisons
+Checking test_values.py
+PASS exact rational tree, 48 profiles, moment orders 2 9 23, 936 checks of odds, denominator and derivatives

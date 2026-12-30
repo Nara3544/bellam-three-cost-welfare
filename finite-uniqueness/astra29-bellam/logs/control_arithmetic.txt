@@ -1,0 +1,3 @@
+PASS integer intervals vs rational endpoints 12800, rational jet components 3200
+PASS independent Decimal series, center equations, h and G inside intervals
+PASS all nine Jacobian components vs 240-digit central differences, tolerance 1e-148

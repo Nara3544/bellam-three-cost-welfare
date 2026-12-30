@@ -1,0 +1,4 @@
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+g++-16 (Homebrew GCC 16.2.0) 16.2.0
+PASS family 14 logs 453 lines, after removing timings e18ba32610b6bda8d2d634389ce03ca84fce7d8b051be318b93dd86982ad5291
+PASS reduction 11 logs 76 lines, after removing timings 8b3fa8f44553946d4cceb15fbf424ed2c54586a406f79de2c13dc3fdfada862a

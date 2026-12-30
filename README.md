@@ -1,5 +1,7 @@
 # Welfare guarantees in bilateral trade
 
+**Research update** — [Finite-support uniqueness for all k ≥ 2](finite-uniqueness/README.md) includes two proof candidates, reproduction instructions and three AI audit reports. Earlier results follow below.
+
 Computer-assisted results on Saurav Bellam’s [Conjecture 8 (Appendix B)](https://arxiv.org/html/2612.03036v2#A2) and related sharp welfare guarantees for buyer-offering with a reserve.
 
 ## Current status: welfare guarantees

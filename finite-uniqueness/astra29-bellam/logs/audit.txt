@@ -1,0 +1,123 @@
+logs PASS contiguous support coverage k=8..192 and k>=193
+logs PASS cost gaps for all m>=7
+logs PASS all m>=7 unit margin, limiting stationary point and coefficient
+logs PASS decimal value enclosures and difference signs
+logs PASS stationary sublevel K<=91/20 k=8..192 and k>=193
+logs PASS global extension, combine with station and m=1 formula
+logs PASS economic extension k=3..7, combine with global and k=2 formula
+logs PASS continuum exclusion K>=203/50 on (G3) nodes=863 leaves=432 depth=14
+logs PASS solver box m>=2048 nondecreasing r=[.0665,.0695] A=[.568,.575] K=[4.025,4.041]
+PASS CSV matches decimal bounds 3994
+PASS 425 ordered projections with exact KKT conditions, 420 exhaustive chord checks on random linear objectives
+PASS 240 seller responses, 15762 positive edges, bids and R6 derivatives
+mp PASS contiguous support coverage k=8..192 and k>=193
+mp PASS cost gaps for all m>=7
+mp PASS all m>=7 unit margin, limiting stationary point and coefficient
+mp PASS decimal value enclosures and difference signs
+mp PASS stationary sublevel K<=91/20 k=8..192 and k>=193
+mp PASS global extension, combine with station and m=1 formula
+mp PASS economic extension k=3..7, combine with global and k=2 formula
+mp PASS continuum exclusion K>=203/50 on (G3) nodes=863 leaves=432 depth=14
+mp PASS solver box m>=2048 nondecreasing r=[.0665,.0695] A=[.568,.575] K=[4.025,4.041]
+PASS simultaneous rational intersection for both columns 3994 identical rows 3994
+PASS symbolic identities
+PASS archive vs sources, documents, checks and logs 118 d16f01db760c0b4e62d8656289582bd1f700ff23cfa3af9c32ebf58d31f90fb0
+PASS rechecked small_refine
+PASS rechecked small_compare
+PASS rechecked example_integer
+PASS rechecked sweep_total
+PASS rechecked sweep_symbolic
+PASS rechecked single_trial
+PASS rechecked single_interpolate
+PASS direct curvature replay summaries and clean build
+PASS rechecked residual_cap
+PASS rechecked residual_check
+PASS rechecked defects_collect
+PASS rechecked descent
+PASS rechecked transport
+PASS rechecked ties
+PASS rechecked local
+PASS rechecked pair13_check
+PASS rechecked law_support
+PASS rechecked law_sweep
+PASS rechecked law_caps_check
+PASS rechecked wide_direct
+PASS rechecked wide_identity
+PASS rechecked control_zip
+PASS rechecked chain_test
+PASS rechecked packing_tests
+PASS rechecked endpoint_paths
+PASS rechecked stieltjes
+PASS rechecked stieltjes_joint
+PASS rechecked stieltjes_gain
+PASS rechecked stieltjes_convex
+PASS rechecked stieltjes_order
+PASS rechecked stieltjes_cross
+PASS rechecked stieltjes_extra
+PASS rechecked stieltjes_cutoff
+PASS rechecked tilt_contact
+PASS rechecked tilt_motion
+PASS rechecked uniform_profile
+PASS rechecked uniform_blocks
+PASS rechecked quant_tree
+PASS rechecked quant_match
+PASS rechecked quant_dual
+PASS rechecked quant_check
+PASS rechecked mp/quant_check
+PASS diagnostic record, 28 trial Hessian systems
+logs PASS 0<p<=1/20 and 1/20<=p<=1/7, both endpoints and all widths
+logs PASS large disjoint interiors 962 positive volume leaves 962 exact union covers full polytope, volume 2936561645797/5845014000000000000
+logs PASS one cap, j=1 and j>=2, activation nodes 9467480
+logs PASS common proof for every k>=8, no individual minimizer calculations
+logs PASS mixed Hessian with two final widths, nodes 115036 accepted 54234
+logs PASS free initial length, arbitrary remaining widths, nodes 68355 accepted 33829 one-dimensional cells 603847 depth matrices 4830776
+logs PASS kernel bound 11/2, nodes 761285 accepted 366341 excluded 14302 depth 41
+logs PASS both replacements 0 <= p <= 1/7
+logs PASS alternate positive Hessian for T m>=7 with delta=2
+logs PASS four endpoint and four shape certificates, 64 bands, 1893952 accepted time cells
+PASS twelve trial splines and limiting supremum in (.08774244,.088)
+logs PASS tilted global sublevel and continuous initial score
+logs PASS orders 1..6 on both sequences for all k >= 8
+logs PASS normalized differences, beta and A, all m >=7
+logs PASS finite interlacing m=7..2499 cases 28131012 smallest displayed scaled margin 0.067674543081474
+PASS finite residual bounds for seven thresholds, integer intersections with 2 C++ runs
+PASS all-order contraction, limit and adjacent summaries logs
+PASS all-order contraction, limit and adjacent summaries mp
+PASS laws finite m=1..2500, 3126250 cells, atom differences and m>=2500, both W1 constants
+PASS laws finite m=1..2500, 3126250 cells, atom differences and m>=2500, both W1 constants
+PASS common rational enclosures for 6 transport constants
+mp PASS 0<p<=1/20 and 1/20<=p<=1/7, both endpoints and all widths
+mp PASS large disjoint interiors 962 positive volume leaves 962 exact union covers full polytope, volume 2936561645797/5845014000000000000
+mp PASS one cap, j=1 and j>=2, activation nodes 9467480
+mp PASS common proof for every k>=8, no individual minimizer calculations
+mp PASS mixed Hessian with two final widths, nodes 115036 accepted 54234
+mp PASS free initial length, arbitrary remaining widths, nodes 68355 accepted 33829 one-dimensional cells 603847 depth matrices 4830776
+mp PASS kernel bound 11/2, nodes 762893 accepted 367102 excluded 14345 depth 41
+mp PASS both replacements 0 <= p <= 1/7
+mp PASS alternate positive Hessian for T m>=7 with delta=2
+mp PASS four endpoint and four shape certificates, 64 bands, 1893952 accepted time cells
+PASS twelve trial splines and limiting supremum in (.08774244,.088)
+mp PASS tilted global sublevel and continuous initial score
+mp PASS orders 1..6 on both sequences for all k >= 8
+mp PASS normalized differences, beta and A, all m >=7
+mp PASS finite interlacing m=7..2499 cases 28131012 smallest displayed scaled margin 0.067674543081474
+PASS rational intersection of both scalar expansions 108 coefficients, including zero padding
+PASS integer checks run 209467176808 original logs 13
+PASS integer checks stability 175471469989 original logs 3
+PASS integer checks shape 180484029060 original logs 5
+PASS integer checks global 29766434410 original logs 5
+PASS integer checks small 34876639877 original logs 4
+PASS integer checks station 179387911348 original logs 4
+PASS integer checks continuum 29612124 original logs 1
+PASS integer checks defects 198053133098 original logs 5
+PASS integer checks fine 40430836154 original logs 4
+PASS integer checks example 46268516 original logs 1
+PASS integer checks sweep 355012570172 original logs 7
+PASS integer checks single 21405124161 original logs 4
+PASS integer checks tilt 45267975122 original logs 3
+PASS integer checks wide_shape 409104928902 original logs 2
+PASS integer checks wide_pair 4317114228 original logs 2
+PASS integer checks endpoint_prove 4963495870 original logs 2
+PASS integer checks packing_replace 33857656869 original logs 2
+PASS integer checks chain_kernel 6136438491 original logs 2
+PASS stated integer checks 1928078815199

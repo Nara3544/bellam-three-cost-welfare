@@ -1,0 +1,7 @@
+PASS ranks 2 nonroots 18
+PASS ranks 3 nonroots 68
+PASS ranks 4 nonroots 200
+PASS ranks 5 nonroots 508
+PASS ranks 6 nonroots 1234
+PASS ranks 7 nonroots 2808
+PASS 126 trees, first/prefix/suffix exact derivatives

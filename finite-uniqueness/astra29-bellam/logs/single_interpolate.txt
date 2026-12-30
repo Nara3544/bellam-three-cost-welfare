@@ -1,0 +1,1 @@
+PASS nodal identities, 1872 points, bidegree (35,51), positive homogeneous coefficients 112320

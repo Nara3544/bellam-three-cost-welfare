@@ -1,0 +1,1 @@
+PASS exact rational endpoint directional derivatives 512 and two-selection matrix identities 64

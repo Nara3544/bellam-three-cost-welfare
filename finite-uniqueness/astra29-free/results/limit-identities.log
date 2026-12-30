@@ -1,0 +1,4 @@
+PASS ell numerator terms 13
+PASS local quadratic penalty terms 13
+PASS q Bprime = 2(A+B) terms 10
+PASS q Aprime = -D terms 15

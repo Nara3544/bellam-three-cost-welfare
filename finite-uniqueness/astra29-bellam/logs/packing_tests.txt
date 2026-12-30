@@ -1,0 +1,5 @@
+PASS exact bids, interval packing and inverse 2756 1496 1092 adjacent tied edges 55
+PASS mixed value upper tails P10 21024
+PASS exact switch, active prices, low nodes and moved weights 835 83 2505
+PASS new distributions and inequalities P27-P28, including deletion 288
+PASS exact upper tests P32 15120 positive 6006 lower trial tests 4320 positive 2613

@@ -1,0 +1,4 @@
+PASS reduced source count 49
+PASS reduced sources only, no tables, prior examples, logs or binaries
+PASS common proof for every k>=8, no individual minimizer calculations
+PASS reduced build, byte-identical trial and 17 logs contact.txt order.txt plateau.txt ratio.txt single_active.txt single_check.txt single_interpolate.txt single_trial.txt station_domain.txt sweep_check.txt sweep_jets.txt sweep_large_curve.txt sweep_large_location.txt sweep_small_curve.txt sweep_small_location.txt sweep_symbolic.txt together.txt

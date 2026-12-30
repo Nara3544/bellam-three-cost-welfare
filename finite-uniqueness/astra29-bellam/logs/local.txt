@@ -1,0 +1,7 @@
+PASS transverse m 2 directions 1 1e-6 units 385029 385030
+PASS transverse m 3 directions 2 1e-6 units 489521 811622
+PASS transverse m 4 directions 3 1e-6 units 480157 1016276
+PASS transverse m 5 directions 4 1e-6 units 444493 1171640
+PASS transverse m 6 directions 5 1e-6 units 405673 1330201
+PASS transverse m 7 directions 6 1e-6 units 369855 1419452
+PASS two-cost benchmark, loss and high-value slack 528 rational examples

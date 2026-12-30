@@ -1,0 +1,3 @@
+PASS exact value and every Hessian polarization m=1,3,7 D 10 cases 49
+PASS rational matrices vs two interval implementations 16900 entries, including a=0
+PASS projected polynomial vs integral tape D 27 directions 23

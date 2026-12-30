@@ -1,0 +1,6 @@
+PASS H1 exact 1 directions 5 local polarizations 2
+PASS H1 exact 3 directions 12 local polarizations 10
+PASS H1 exact 5 directions 23 local polarizations 36
+PASS H1 exact 7 directions 38 local polarizations 134
+PASS H1 exact 9 directions 2 local polarizations 520
+PASS rational Hessian of T_K versus decomposed two-terminal identity, cases=5 directions=80

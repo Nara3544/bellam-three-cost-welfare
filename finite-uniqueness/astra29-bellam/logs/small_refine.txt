@@ -1,0 +1,8 @@
+PASS m 1 updates 4 inverse defect < 2^ -172 residual step < 2^ -248
+PASS m 2 updates 4 inverse defect < 2^ -171 residual step < 2^ -246
+PASS m 3 updates 4 inverse defect < 2^ -170 residual step < 2^ -246
+PASS m 4 updates 4 inverse defect < 2^ -170 residual step < 2^ -246
+PASS m 5 updates 4 inverse defect < 2^ -169 residual step < 2^ -245
+PASS m 6 updates 4 inverse defect < 2^ -169 residual step < 2^ -245
+PASS m 7 updates 4 inverse defect < 2^ -168 residual step < 2^ -245
+PASS interior solutions by contraction, m=1..7

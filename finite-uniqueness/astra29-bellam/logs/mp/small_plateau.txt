@@ -1,0 +1,5 @@
+PASS m=2 outer 50265 leaves 25133 depth 31 initial_survivors 44770 prefix 150655 early 45730
+PASS m=3 outer 446263 leaves 223132 depth 37 initial_survivors 419613 prefix 2445859 early 822351
+PASS m=4 outer 592237 leaves 296119 depth 36 initial_survivors 558106 prefix 3126842 early 966301
+PASS m=5 outer 564981 leaves 282491 depth 35 initial_survivors 531326 prefix 2739220 early 791628
+PASS m=6 outer 508603 leaves 254302 depth 35 initial_survivors 477718 prefix 2342518 early 654251

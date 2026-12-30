@@ -1,0 +1,5 @@
+PASS source-only build, no logs, no tables, no prebuilt programs
+running defects.sh
+PASS alternate positive Hessian for T m>=7 with delta=2
+PASS byte-identical 5 files defects_check.txt defects_collect.txt defects_finite.txt defects_identity.txt defects_uniform.txt
+PASS clean rebuild of alternate curvature certificate k>=8

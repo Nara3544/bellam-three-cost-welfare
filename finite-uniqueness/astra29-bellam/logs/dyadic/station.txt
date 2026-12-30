@@ -1,0 +1,5 @@
+DYAD add=12877536 mul=29275758 div=13599516 sqrt=0 log=117094
+DYAD add=3240741424 mul=5184407294 div=208939830 sqrt=26306 log=1298853
+DYAD add=45006928777 mul=91102330990 div=34428846367 sqrt=1276736 log=157244867
+PASS checked endpoints add mul div sqrt log 48260547737 96316014042 34651385713 1303042 158660814
+PASS byte-identical station_check.txt station_domain.txt station_finite.txt station_uniform.txt

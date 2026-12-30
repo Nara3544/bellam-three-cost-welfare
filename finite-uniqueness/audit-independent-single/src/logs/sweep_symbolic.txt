@@ -1,0 +1,1 @@
+PASS affine generators, dilation, endpoint terms and root, exact quadratic + cubic remainder, instructions 41

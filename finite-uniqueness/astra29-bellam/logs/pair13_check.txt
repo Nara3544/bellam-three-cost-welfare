@@ -1,0 +1,2 @@
+PASS CSV mass, profit, separation, reserve ties and balance on 2048 edges
+PASS welfare ratio from finite marginals, width below 1e-42

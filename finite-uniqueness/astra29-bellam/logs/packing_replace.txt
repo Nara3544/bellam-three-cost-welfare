@@ -1,0 +1,3 @@
+j=1 nodes=358685 depth=29 z=2540318 live=1497424 late=1100588 tests=19994576
+j=2 nodes=2103091 depth=36 z=21308426 live=12690422 late=4703225 tests=137700842
+PASS both replacements 0 <= p <= 1/7

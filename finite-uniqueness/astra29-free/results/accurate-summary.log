@@ -1,0 +1,20 @@
+PASS 3994 rows, k=8..4001. Both enclosures overlap for K and welfare at every k.
+max radius 68260172155 *10^-36 at k 3819
+maximum width K 96426 *10^-58 at k 14
+positive differences K 1..16 first unresolved forward order 17 first uncertified start 3543
+maximum width welfare 3418 *10^-58 at k 14
+positive differences welfare 1..16 first unresolved forward order 17 first uncertified start 3543
+maximum width r 1365203443110000000000000000000000 *10^-58 at k 3819
+positive differences r 1..6 first unresolved forward order 7 first uncertified start 1941
+maximum width a1 1365203443110000000000000000000000 *10^-58 at k 3819
+positive differences a1 1..6 first unresolved forward order 7 first uncertified start 2118
+maximum width am 1365203443110000000000000000000000 *10^-58 at k 3819
+positive differences am 1..6 first unresolved forward order 7 first uncertified start 2335
+PASS hazard second differences: negative through k=410, then + -
+PASS mass second differences: - + through k=16, then + - +
+width peak range 4 1803 repeats 2194 increases by 1 1799
+hazard first negative range 1 12 repeats 3982 increases by 1 11
+mass first negative range 1 225 repeats 3769 increases by 1 224
+mass last transition range 3 1802 repeats 2194 increases by 1 1799
+width peak minus mass last transition counts [(0, 26), (1, 3244), (2, 724)]
+PASS integer table analysis

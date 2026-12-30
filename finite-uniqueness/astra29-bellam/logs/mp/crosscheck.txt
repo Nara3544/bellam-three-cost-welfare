@@ -1,0 +1,4 @@
+PASS rational brackets and arithmetic 100
+PASS interval jets and cubic enclosures 120
+PASS small staircases 11 adjacent ratios 36 projected Hessian entries 196
+PASS enclosures 6220

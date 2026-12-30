@@ -1,0 +1,6 @@
+tile 1 axis parts 5 coefficients 300 minimum 132100
+tile 2 axis parts 5 coefficients 600 minimum 74665800
+PASS cleared endpoint polynomial degree 11 positive coefficients 12
+floors after multiplying by 1000: 14 1557 16891 82320 232117 418470 503875 410006 222158 76423 14978 1257
+PASS E_12 derivative counterexample, depths 12 55 165 lower numerators 0 587478554043 23548401793
+PASS scaled by 10^12: discrete lower 611026955836 continuum upper 602615735986

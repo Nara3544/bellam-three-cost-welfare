@@ -1,0 +1,3 @@
+DYAD add=6393199149 mul=10822706012 div=4151417144 sqrt=0 log=37801856
+PASS checked endpoints add mul div sqrt log 6393199149 10822706012 4151417144 0 37801856
+PASS byte-identical single_active.txt single_check.txt single_interpolate.txt single_trial.txt

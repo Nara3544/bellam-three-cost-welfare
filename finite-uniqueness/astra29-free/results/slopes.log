@@ -1,0 +1,2 @@
+PASS m=7..199 leaves=19686 prefix=6485 suffix=13201 min=0.31703571263
+PASS m>=200 tested=117 exterior=7 leaves=52 prefix=12 suffix=40 min=0.25432717418

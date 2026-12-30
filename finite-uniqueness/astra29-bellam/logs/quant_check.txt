@@ -1,0 +1,1 @@
+PASS 11 phase intervals; 18 sample ratios and logarithm convention

@@ -1,0 +1,1 @@
+PASS augmented block with positive benefit impossible K <= 101/25 depth 27 leaves 4295 reasons [('B', 366), ('C', 46), ('T', 3862), ('inactive', 21)]

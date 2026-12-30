@@ -1,0 +1,1 @@
+PASS ASan and UBSan, two byte-identical two-tail certificates

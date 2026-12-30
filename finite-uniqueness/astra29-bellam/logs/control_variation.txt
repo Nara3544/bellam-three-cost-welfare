@@ -1,0 +1,2 @@
+PASS direct integral vs adjoint and integrated variation 95 95
+PASS block H lower bound, P derivative and score, five-point differences < 2e-10

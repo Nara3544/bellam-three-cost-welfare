@@ -1,0 +1,8 @@
+PASS plateau, rows 205 degrees [9]
+k 23065 ranks [68, 1296, 10389, 10393] gap 4
+k 23066 ranks [68, 1296, 10390, 10393] gap 3
+k 23067 ranks [68, 1296, 10390, 10394] gap 4
+k 23267 ranks [68, 1308, 10480, 10484] gap 4
+k 23268 ranks [68, 1308, 10480, 10485] gap 5
+k 23269 ranks [68, 1308, 10481, 10485] gap 4
+PASS successive changes -1,+1,200 unchanged,+1,-1

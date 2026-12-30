@@ -1,0 +1,19 @@
+PASS prefix derivatives bands 4 nodes 3542 cuts 1769 depth 17
+PASS band=0 end=0 nodes=656683 depth=38 removed=21047 affine=307295 direct=0
+PASS band=0 end=1 nodes=2909 depth=19 removed=66 affine=0 direct=1389
+PASS band=1 end=0 nodes=1228913 depth=37 removed=14032 affine=600425 direct=0
+PASS band=1 end=1 nodes=10569 depth=20 removed=56 affine=0 direct=5229
+PASS band=2 end=0 nodes=1092313 depth=38 removed=11217 affine=534940 direct=0
+PASS band=2 end=1 nodes=23487 depth=21 removed=144 affine=0 direct=11600
+PASS band=3 end=0 nodes=914219 depth=36 removed=8783 affine=448327 direct=0
+PASS band=3 end=1 nodes=58737 depth=20 removed=532 affine=0 direct=28837
+PASS band=4 end=0 nodes=670871 depth=38 removed=6533 affine=328903 direct=0
+PASS band=4 end=1 nodes=107519 depth=21 removed=799 affine=0 direct=52961
+PASS band=5 end=0 nodes=401711 depth=37 removed=4704 affine=196152 direct=0
+PASS band=5 end=1 nodes=96889 depth=21 removed=456 affine=0 direct=47989
+PASS band=6 end=0 nodes=402255 depth=35 removed=4234 affine=196894 direct=0
+PASS band=6 end=1 nodes=41835 depth=20 removed=326 affine=0 direct=20592
+PASS band=7 end=0 nodes=691787 depth=35 removed=3017 affine=342877 direct=0
+PASS band=7 end=1 nodes=15033 depth=18 removed=99 affine=0 direct=7418
+PASS band=8 end=0 nodes=1084747 depth=35 removed=3757 affine=538617 direct=0
+PASS band=8 end=1 nodes=11065 depth=17 removed=55 affine=0 direct=5478

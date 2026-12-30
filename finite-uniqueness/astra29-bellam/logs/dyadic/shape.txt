@@ -1,0 +1,6 @@
+DYAD add=10736640 mul=17916548 div=72720 sqrt=0 log=0
+DYAD add=8539702 mul=20115236 div=8991262 sqrt=4316 log=43120
+DYAD add=17987573557 mul=32408670538 div=1518402664 sqrt=74201 log=7960410
+DYAD add=33344559279 mul=68334623828 div=26693796584 sqrt=837226 log=121111229
+PASS checked endpoints add mul div sqrt log 51351409178 100781326150 28221263230 915743 129114759
+PASS byte-identical bend_check.txt bend_finite.txt bend_test.txt bend_uniform.txt flow_test.txt

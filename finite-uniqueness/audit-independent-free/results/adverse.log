@@ -1,0 +1,2 @@
+PASS m=7..199, smallest lower bound for U_m'(1)-1 0.26143412495 (m=7), largest upper bound for sigma*(1-P_m) 0.81708574306 (m=7)
+PASS m>=200, lower bound for U_m'(1)-1 0.02948064196, upper bound for sigma*(1-P_m) 0.60765983687

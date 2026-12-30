@@ -1,0 +1,6 @@
+PASS N=5 K=4.6260000 one=1 nodes=161539 leaves=80770 depth=43 partial=115731 tails=814628
+PASS m=6 outer 508603 leaves 254302 depth 35 initial_survivors 477718 prefix 2342518 early 654251
+PASS finite mass bound m=2..6 and contact m=3..6
+PASS 5 trial odds and 9 activation cases, nodes 594241
+PASS plateau m=2..6 outer nodes 2162347
+PASS economic extension k=3..7, combine with global and k=2 formula

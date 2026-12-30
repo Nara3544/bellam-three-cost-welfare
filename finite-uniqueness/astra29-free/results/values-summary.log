@@ -1,0 +1,15 @@
+k=8..4001, rows=3994, max coordinate radius 9.7563614e-10
+odds max printed interval width 8.6955745e-22
+PASS odds, order 1, smallest lower bound 2.2316309e-07, starts at k=4000
+PASS odds, order 2, smallest lower bound 1.1163846e-10, starts at k=3999
+PASS odds, order 3, smallest lower bound 8.3792512e-14, starts at k=3998
+PASS odds, order 4, smallest lower bound 8.3876274e-17, starts at k=3997
+PASS odds, order 5, smallest lower bound 1.022829e-19, starts at k=3995
+odds no uniform sign certified at difference order 6
+welfare max printed interval width 3.424875e-23
+PASS welfare, order 1, smallest lower bound 8.7896824e-09, starts at k=4000
+PASS welfare, order 2, smallest lower bound 4.3963038e-12, starts at k=3999
+PASS welfare, order 3, smallest lower bound 3.2991501e-15, starts at k=3998
+PASS welfare, order 4, smallest lower bound 3.3018625e-18, starts at k=3997
+PASS welfare, order 5, smallest lower bound 4.0256605e-21, starts at k=3995
+welfare no uniform sign certified at difference order 6

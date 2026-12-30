@@ -1,0 +1,2 @@
+PASS C1, C4, first width, moments 297 rational residuals, active 37 of 54
+PASS total, gradient and Hessian 450 rational entries in 10 tests

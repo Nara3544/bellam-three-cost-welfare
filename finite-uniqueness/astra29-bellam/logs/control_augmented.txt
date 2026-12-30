@@ -1,0 +1,1 @@
+PASS augmented singular exclusion K <= 101/25 m 8 leaves 641 depth 23 reasons [('Jensen', 476), ('alpha', 3), ('basic', 162)]

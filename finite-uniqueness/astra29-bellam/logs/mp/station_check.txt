@@ -1,0 +1,5 @@
+PASS common region nodes 21114
+shrunk m>=192 parts=32 touched=654 kept=99 r[0.062595800781249988,0.074981323242187523] A[0.55777506957816192,0.58322707419234332] K[4.0314628957393159,4.0822584273093883] 
+PASS m>=192 checks 22 leaves 15 relative det 0.0821442531094 final pivot 0.0273878947028
+PASS all 185 finite matrices, minimum factor 1.25 maximum residual 3.9701159e-12
+PASS stationary sublevel K<=91/20 k=8..192 and k>=193

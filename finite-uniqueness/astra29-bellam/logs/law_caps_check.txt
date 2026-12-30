@@ -1,0 +1,6 @@
+PASS rational price sweep, n 1 active edges 0 cutoffs 0
+PASS rational price sweep, n 13 active edges 67 cutoffs 67
+PASS rational price sweep, n 64 active edges 211 cutoffs 211
+PASS rational price sweep, n 256 active edges 573 cutoffs 573
+PASS rational price sweep, n 2049 active edges 2048 cutoffs 2048
+PASS 2049 grids, rational rows, full precision gap < 3.74e-45
